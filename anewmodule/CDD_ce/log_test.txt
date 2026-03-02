@@ -1,0 +1,32 @@
+================ (Wed Feb 11 20:43:16 2026) ================
+gpu_ids: [0] project_name: CDD_ce checkpoint_root: anewmodule num_workers: 4 dataset: CDDataset data_name: CDD batch_size: 8 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: bce optimizer: sgd lr: 0.01 max_epochs: 5 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\CDD_ce vis_dir: vis\CDD_ce loading last checkpoint...
+Eval Historical_best_acc = 0.8046 (at epoch 6)
+
+Begin evaluation...
+Is_training: False. [1,13],  running_mf1: 0.71540
+acc: 0.85948 miou: 0.63035 mf1: 0.75188 iou_0: 0.84379 iou_1: 0.41691 F1_0: 0.91528 F1_1: 0.58848 precision_0: 0.97249 precision_1: 0.45769 recall_0: 0.86442 recall_1: 0.82394 
+
+================ (Wed Feb 11 20:45:44 2026) ================
+gpu_ids: [0] project_name: CDD_ce checkpoint_root: anewmodule num_workers: 4 dataset: CDDataset data_name: CDD batch_size: 8 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: bce optimizer: sgd lr: 0.01 max_epochs: 5 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\CDD_ce vis_dir: vis\CDD_ce loading last checkpoint...
+Eval Historical_best_acc = 0.8046 (at epoch 6)
+
+Begin evaluation...
+Is_training: False. [1,13],  running_mf1: 0.71540
+acc: 0.85948 miou: 0.63035 mf1: 0.75188 iou_0: 0.84379 iou_1: 0.41691 F1_0: 0.91528 F1_1: 0.58848 precision_0: 0.97249 precision_1: 0.45769 recall_0: 0.86442 recall_1: 0.82394 
+
+================ (Wed Feb 11 20:55:23 2026) ================
+gpu_ids: [0] project_name: CDD_ce checkpoint_root: anewmodule num_workers: 4 dataset: CDDataset data_name: CDD batch_size: 8 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: bce optimizer: sgd lr: 0.01 max_epochs: 5 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\CDD_ce vis_dir: vis\CDD_ce loading last checkpoint...
+Eval Historical_best_acc = 0.8046 (at epoch 6)
+
+Begin evaluation...
+Is_training: False. [1,13],  running_mf1: 0.71540
+acc: 0.85948 miou: 0.63035 mf1: 0.75188 iou_0: 0.84379 iou_1: 0.41691 F1_0: 0.91528 F1_1: 0.58848 precision_0: 0.97249 precision_1: 0.45769 recall_0: 0.86442 recall_1: 0.82394 
+
+================ (Wed Feb 11 20:58:31 2026) ================
+gpu_ids: [0] project_name: CDD_ce checkpoint_root: anewmodule num_workers: 4 dataset: CDDataset data_name: CDD batch_size: 8 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: bce optimizer: sgd lr: 0.01 max_epochs: 5 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\CDD_ce vis_dir: vis\CDD_ce loading last checkpoint...
+Eval Historical_best_acc = 0.8046 (at epoch 6)
+
+Begin evaluation...
+Is_training: False. [1,13],  running_mf1: 0.71540
+acc: 0.85948 miou: 0.63035 mf1: 0.75188 iou_0: 0.84379 iou_1: 0.41691 F1_0: 0.91528 F1_1: 0.58848 precision_0: 0.97249 precision_1: 0.45769 recall_0: 0.86442 recall_1: 0.82394 
+

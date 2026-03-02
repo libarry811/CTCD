@@ -1,0 +1,69 @@
+================ (Wed Feb 11 21:00:02 2026) ================
+gpu_ids: [0] project_name: CDD_new_test checkpoint_root: anewmodule num_workers: 4 dataset: CDDataset data_name: CDD batch_size: 8 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: bce optimizer: sgd lr: 0.01 max_epochs: 5 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\CDD_new_test vis_dir: vis\CDD_new_test lr: 0.0100000
+Is_training: True. [0,4][1,350], imps: 12.04, est: 2.58h, G_loss: 0.67933, running_mf1: 0.38885
+Is_training: True. Epoch 0 / 4, epoch_mF1= 0.58996
+acc: 0.72975 miou: 0.46050 mf1: 0.58996 iou_0: 0.70849 iou_1: 0.21252 F1_0: 0.82937 F1_1: 0.35055 precision_0: 0.93773 precision_1: 0.24347 recall_0: 0.74347 recall_1: 0.62577 
+
+Begin evaluation（val）...
+Is_training: False. [0,4][1,13], imps: 1.68, est: 18.48h, G_loss: 0.57470, running_mf1: 0.72847
+Is_training: False. Epoch 0 / 4, epoch_mF1= 0.57610
+acc: 0.64685 miou: 0.42568 mf1: 0.57610 iou_0: 0.59907 iou_1: 0.25229 F1_0: 0.74927 F1_1: 0.40293 precision_0: 0.92182 precision_1: 0.27870 recall_0: 0.63114 recall_1: 0.72696 
+
+Lastest model updated. Epoch_acc=0.5761, Historical_best_acc=0.0000 (at epoch 0)
+
+**********Best model updated!
+
+lr: 0.0083333
+Is_training: True. [1,4][1,350], imps: 259.33, est: 0.10h, G_loss: 0.56485, running_mf1: 0.59706
+Is_training: True. Epoch 1 / 4, epoch_mF1= 0.64436
+acc: 0.77992 miou: 0.51507 mf1: 0.64436 iou_0: 0.76046 iou_1: 0.26968 F1_0: 0.86393 F1_1: 0.42479 precision_0: 0.95195 precision_1: 0.30542 recall_0: 0.79081 recall_1: 0.69738 
+
+Begin evaluation（val）...
+Is_training: False. [1,4][1,13], imps: 148.26, est: 0.17h, G_loss: 0.49028, running_mf1: 0.59796
+Is_training: False. Epoch 1 / 4, epoch_mF1= 0.69475
+acc: 0.78735 miou: 0.55813 mf1: 0.69475 iou_0: 0.75882 iou_1: 0.35743 F1_0: 0.86288 F1_1: 0.52663 precision_0: 0.93615 precision_1: 0.41460 recall_0: 0.80024 recall_1: 0.72162 
+
+Lastest model updated. Epoch_acc=0.6948, Historical_best_acc=0.5761 (at epoch 0)
+
+**********Best model updated!
+
+lr: 0.0066667
+Is_training: True. [2,4][1,350], imps: 276.23, est: 0.07h, G_loss: 0.58880, running_mf1: 0.60090
+Is_training: True. Epoch 2 / 4, epoch_mF1= 0.66497
+acc: 0.79254 miou: 0.53490 mf1: 0.66497 iou_0: 0.77259 iou_1: 0.29721 F1_0: 0.87171 F1_1: 0.45823 precision_0: 0.96096 precision_1: 0.32914 recall_0: 0.79762 recall_1: 0.75395 
+
+Begin evaluation（val）...
+Is_training: False. [2,4][1,13], imps: 197.12, est: 0.09h, G_loss: 0.30959, running_mf1: 0.80939
+Is_training: False. Epoch 2 / 4, epoch_mF1= 0.72674
+acc: 0.81950 miou: 0.59572 mf1: 0.72674 iou_0: 0.79525 iou_1: 0.39620 F1_0: 0.88595 F1_1: 0.56754 precision_0: 0.93908 precision_1: 0.46728 recall_0: 0.83850 recall_1: 0.72255 
+
+Lastest model updated. Epoch_acc=0.7267, Historical_best_acc=0.6948 (at epoch 1)
+
+**********Best model updated!
+
+lr: 0.0050000
+Is_training: True. [3,4][1,350], imps: 281.93, est: 0.04h, G_loss: 0.49429, running_mf1: 0.58965
+Is_training: True. Epoch 3 / 4, epoch_mF1= 0.68181
+acc: 0.80782 miou: 0.55307 mf1: 0.68181 iou_0: 0.78898 iou_1: 0.31715 F1_0: 0.88205 F1_1: 0.48157 precision_0: 0.96379 precision_1: 0.35081 recall_0: 0.81309 recall_1: 0.76776 
+
+Begin evaluation（val）...
+Is_training: False. [3,4][1,13], imps: 221.28, est: 0.06h, G_loss: 0.37916, running_mf1: 0.50234
+Is_training: False. Epoch 3 / 4, epoch_mF1= 0.71295
+acc: 0.78021 miou: 0.57226 mf1: 0.71295 iou_0: 0.74201 iou_1: 0.40251 F1_0: 0.85190 F1_1: 0.57399 precision_0: 0.97554 precision_1: 0.42064 recall_0: 0.75608 recall_1: 0.90330 
+
+Lastest model updated. Epoch_acc=0.7129, Historical_best_acc=0.7267 (at epoch 2)
+
+lr: 0.0033333
+Is_training: True. [4,4][1,350], imps: 284.68, est: 0.02h, G_loss: 0.22166, running_mf1: 0.91877
+Is_training: True. Epoch 4 / 4, epoch_mF1= 0.69970
+acc: 0.82040 miou: 0.57181 mf1: 0.69970 iou_0: 0.80194 iou_1: 0.34167 F1_0: 0.89009 F1_1: 0.50932 precision_0: 0.96895 precision_1: 0.37358 recall_0: 0.82310 recall_1: 0.79999 
+
+Begin evaluation（val）...
+Is_training: False. [4,4][1,13], imps: 235.82, est: 0.03h, G_loss: 0.53294, running_mf1: 0.79650
+Is_training: False. Epoch 4 / 4, epoch_mF1= 0.74354
+acc: 0.82810 miou: 0.61395 mf1: 0.74354 iou_0: 0.80311 iou_1: 0.42479 F1_0: 0.89080 F1_1: 0.59629 precision_0: 0.94991 precision_1: 0.48476 recall_0: 0.83862 recall_1: 0.77445 
+
+Lastest model updated. Epoch_acc=0.7435, Historical_best_acc=0.7267 (at epoch 2)
+
+**********Best model updated!
+

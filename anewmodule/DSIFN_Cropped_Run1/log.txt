@@ -1,0 +1,2607 @@
+================ (Sat Feb 14 23:13:04 2026) ================
+gpu_ids: [0] project_name: DSIFN_Cropped_Run1 checkpoint_root: anewmodule num_workers: 4 dataset: CDDataset data_name: DSIFN batch_size: 16 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: bce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\DSIFN_Cropped_Run1 vis_dir: vis\DSIFN_Cropped_Run1 lr: 0.0100000
+Is_training: True. [0,199][1,900], imps: 38.06, est: 336.30h, G_loss: 0.35346, running_mf1: 0.35442
+Is_training: True. Epoch 0 / 199, epoch_mF1= 0.49967
+acc: 0.99869 miou: 0.49934 mf1: 0.49967 iou_0: 0.99869 iou_1: 0.00000 F1_0: 0.99934 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 0.99869 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [0,199][1,85], imps: 1.48, est: 8669.90h, G_loss: 0.00019, running_mf1: 0.50000
+Is_training: False. Epoch 0 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.0000 (at epoch 0)
+
+**********Best model updated!
+
+lr: 0.0099502
+Is_training: True. [1,199][1,900], imps: 628.10, est: 20.28h, G_loss: 0.00017, running_mf1: 0.50000
+Is_training: True. Epoch 1 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [1,199][1,85], imps: 332.11, est: 38.35h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 1 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0099005
+Is_training: True. [2,199][1,900], imps: 644.00, est: 19.68h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. Epoch 2 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [2,199][1,85], imps: 296.66, est: 42.72h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 2 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0098507
+Is_training: True. [3,199][1,900], imps: 439.00, est: 28.72h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 3 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [3,199][1,85], imps: 363.39, est: 34.70h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 3 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0098010
+Is_training: True. [4,199][1,900], imps: 479.18, est: 26.18h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 4 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [4,199][1,85], imps: 409.31, est: 30.65h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 4 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0097512
+Is_training: True. [5,199][1,900], imps: 506.95, est: 24.62h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. Epoch 5 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [5,199][1,85], imps: 443.66, est: 28.13h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 5 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0097015
+Is_training: True. [6,199][1,900], imps: 528.17, est: 23.51h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 6 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [6,199][1,85], imps: 464.68, est: 26.72h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 6 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0096517
+Is_training: True. [7,199][1,900], imps: 538.33, est: 22.94h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 7 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [7,199][1,85], imps: 485.86, est: 25.42h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 7 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0096020
+Is_training: True. [8,199][1,900], imps: 127.20, est: 96.60h, G_loss: 0.00014, running_mf1: 0.50000
+================ (Sun Feb 15 08:09:00 2026) ================
+gpu_ids: [0] project_name: DSIFN_Cropped_Run1 checkpoint_root: anewmodule num_workers: 4 dataset: CDDataset data_name: DSIFN batch_size: 16 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: bce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\DSIFN_Cropped_Run1 vis_dir: vis\DSIFN_Cropped_Run1 loading last checkpoint...
+Epoch_to_start = 8, Historical_best_acc = 0.5000 (at epoch 0)
+
+lr: 0.0096020
+Is_training: True. [8,199][1,900], imps: 43.05, est: 285.46h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. Epoch 8 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [8,199][1,85], imps: 1.46, est: 8427.61h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 8 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0095522
+Is_training: True. [9,199][1,900], imps: 621.11, est: 19.68h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 9 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [9,199][1,85], imps: 330.33, est: 37.01h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 9 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0095025
+Is_training: True. [10,199][1,900], imps: 640.11, est: 19.00h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. Epoch 10 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [10,199][1,85], imps: 433.34, est: 28.06h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 10 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0094527
+Is_training: True. [11,199][1,900], imps: 637.33, est: 18.98h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. Epoch 11 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [11,199][1,85], imps: 494.29, est: 24.47h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 11 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0094030
+Is_training: True. [12,199][1,900], imps: 649.45, est: 18.53h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. Epoch 12 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+================ (Sun Feb 15 08:38:20 2026) ================
+gpu_ids: [0] project_name: DSIFN_Cropped_Run1 checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: DSIFN batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: bce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\DSIFN_Cropped_Run1 vis_dir: vis\DSIFN_Cropped_Run1 loading last checkpoint...
+Epoch_to_start = 12, Historical_best_acc = 0.5000 (at epoch 0)
+
+lr: 0.0094030
+Is_training: True. [12,199][1,1200], imps: 46.35, est: 194.71h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. [12,199][1001,1200], imps: 541.64, est: 16.59h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 12 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [12,199][1,114], imps: 0.89, est: 10134.81h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 12 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0093532
+Is_training: True. [13,199][1,1200], imps: 507.68, est: 17.68h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. [13,199][1001,1200], imps: 529.13, est: 16.89h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. Epoch 13 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [13,199][1,114], imps: 263.96, est: 34.00h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: False. Epoch 13 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0093035
+Is_training: True. [14,199][1,1200], imps: 514.68, est: 17.35h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. [14,199][1001,1200], imps: 526.74, est: 16.87h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. Epoch 14 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [14,199][1,114], imps: 350.63, est: 25.46h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 14 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0092537
+Is_training: True. [15,199][1,1200], imps: 516.93, est: 17.18h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. [15,199][1001,1200], imps: 525.55, est: 16.82h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. Epoch 15 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [15,199][1,114], imps: 393.76, est: 22.55h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: False. Epoch 15 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0092040
+Is_training: True. [16,199][1,1200], imps: 518.51, est: 17.03h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. [16,199][1001,1200], imps: 524.94, est: 16.75h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. Epoch 16 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [16,199][1,114], imps: 419.58, est: 21.05h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 16 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0091542
+Is_training: True. [17,199][1,1200], imps: 519.31, est: 16.91h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. [17,199][1001,1200], imps: 524.62, est: 16.67h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 17 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [17,199][1,114], imps: 436.83, est: 20.11h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 17 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0091045
+Is_training: True. [18,199][1,1200], imps: 519.90, est: 16.80h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. [18,199][1001,1200], imps: 524.25, est: 16.59h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 18 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [18,199][1,114], imps: 449.07, est: 19.45h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: False. Epoch 18 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0090547
+Is_training: True. [19,199][1,1200], imps: 520.22, est: 16.70h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. [19,199][1001,1200], imps: 524.04, est: 16.50h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 19 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [19,199][1,114], imps: 458.35, est: 18.95h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: False. Epoch 19 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0090050
+Is_training: True. [20,199][1,1200], imps: 520.62, est: 16.60h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. [20,199][1001,1200], imps: 524.12, est: 16.41h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 20 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [20,199][1,114], imps: 465.71, est: 18.55h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: False. Epoch 20 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0089552
+Is_training: True. [21,199][1,1200], imps: 521.08, est: 16.49h, G_loss: 0.00017, running_mf1: 0.50000
+Is_training: True. [21,199][1001,1200], imps: 524.24, est: 16.31h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 21 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [21,199][1,114], imps: 471.69, est: 18.22h, G_loss: 0.00017, running_mf1: 0.50000
+Is_training: False. Epoch 21 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0089055
+Is_training: True. [22,199][1,1200], imps: 521.54, est: 16.38h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. [22,199][1001,1200], imps: 524.38, est: 16.22h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 22 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [22,199][1,114], imps: 476.56, est: 17.93h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: False. Epoch 22 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0088557
+Is_training: True. [23,199][1,1200], imps: 521.89, est: 16.28h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. [23,199][1001,1200], imps: 524.43, est: 16.12h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 23 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [23,199][1,114], imps: 480.58, est: 17.68h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: False. Epoch 23 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0088060
+Is_training: True. [24,199][1,1200], imps: 522.13, est: 16.18h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. [24,199][1001,1200], imps: 524.47, est: 16.03h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 24 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [24,199][1,114], imps: 483.99, est: 17.45h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: False. Epoch 24 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0087562
+Is_training: True. [25,199][1,1200], imps: 522.35, est: 16.08h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. [25,199][1001,1200], imps: 524.56, est: 15.94h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 25 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [25,199][1,114], imps: 486.97, est: 17.25h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: False. Epoch 25 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0087065
+Is_training: True. [26,199][1,1200], imps: 522.59, est: 15.98h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. [26,199][1001,1200], imps: 524.51, est: 15.85h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 26 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [26,199][1,114], imps: 489.44, est: 17.06h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 26 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0086567
+Is_training: True. [27,199][1,1200], imps: 522.69, est: 15.89h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. [27,199][1001,1200], imps: 524.58, est: 15.75h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. Epoch 27 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [27,199][1,114], imps: 491.69, est: 16.89h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 27 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0086070
+Is_training: True. [28,199][1,1200], imps: 522.86, est: 15.79h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. [28,199][1001,1200], imps: 524.63, est: 15.66h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 28 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [28,199][1,114], imps: 493.66, est: 16.72h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 28 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0085572
+Is_training: True. [29,199][1,1200], imps: 522.99, est: 15.69h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. [29,199][1001,1200], imps: 524.64, est: 15.57h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. Epoch 29 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [29,199][1,114], imps: 495.39, est: 16.57h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 29 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0085075
+Is_training: True. [30,199][1,1200], imps: 523.10, est: 15.60h, G_loss: 0.00016, running_mf1: 0.50000
+Is_training: True. [30,199][1001,1200], imps: 524.68, est: 15.48h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. Epoch 30 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [30,199][1,114], imps: 496.97, est: 16.42h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: False. Epoch 30 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0084577
+Is_training: True. [31,199][1,1200], imps: 523.22, est: 15.50h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. [31,199][1001,1200], imps: 524.70, est: 15.38h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. Epoch 31 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [31,199][1,114], imps: 498.37, est: 16.28h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 31 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0084080
+Is_training: True. [32,199][1,1200], imps: 523.31, est: 15.41h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. [32,199][1001,1200], imps: 524.72, est: 15.29h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. Epoch 32 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [32,199][1,114], imps: 499.64, est: 16.14h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 32 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0083582
+Is_training: True. [33,199][1,1200], imps: 523.40, est: 15.32h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. [33,199][1001,1200], imps: 524.74, est: 15.20h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. Epoch 33 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [33,199][1,114], imps: 500.81, est: 16.01h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 33 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0083085
+Is_training: True. [34,199][1,1200], imps: 523.49, est: 15.22h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. [34,199][1001,1200], imps: 524.78, est: 15.11h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. Epoch 34 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [34,199][1,114], imps: 501.88, est: 15.88h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 34 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0082587
+Is_training: True. [35,199][1,1200], imps: 523.57, est: 15.13h, G_loss: 0.00015, running_mf1: 0.50000
+Is_training: True. [35,199][1001,1200], imps: 524.79, est: 15.02h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. Epoch 35 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [35,199][1,114], imps: 502.84, est: 15.75h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 35 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0082090
+Is_training: True. [36,199][1,1200], imps: 523.63, est: 15.03h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. [36,199][1001,1200], imps: 524.82, est: 14.92h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. Epoch 36 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [36,199][1,114], imps: 503.75, est: 15.63h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 36 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0081592
+Is_training: True. [37,199][1,1200], imps: 523.72, est: 14.94h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. [37,199][1001,1200], imps: 524.83, est: 14.83h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. Epoch 37 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [37,199][1,114], imps: 504.57, est: 15.51h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 37 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0081095
+Is_training: True. [38,199][1,1200], imps: 523.77, est: 14.85h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. [38,199][1001,1200], imps: 524.86, est: 14.74h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 38 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [38,199][1,114], imps: 505.35, est: 15.39h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 38 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0080597
+Is_training: True. [39,199][1,1200], imps: 523.83, est: 14.75h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. [39,199][1001,1200], imps: 524.88, est: 14.65h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 39 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [39,199][1,114], imps: 506.07, est: 15.27h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 39 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0080100
+Is_training: True. [40,199][1,1200], imps: 523.90, est: 14.66h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. [40,199][1001,1200], imps: 524.90, est: 14.56h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. Epoch 40 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [40,199][1,114], imps: 506.74, est: 15.16h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 40 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0079602
+Is_training: True. [41,199][1,1200], imps: 523.95, est: 14.57h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. [41,199][1001,1200], imps: 524.93, est: 14.46h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: True. Epoch 41 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [41,199][1,114], imps: 507.37, est: 15.04h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 41 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0079104
+Is_training: True. [42,199][1,1200], imps: 524.01, est: 14.47h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [42,199][1001,1200], imps: 524.96, est: 14.37h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 42 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [42,199][1,114], imps: 507.96, est: 14.93h, G_loss: 0.00014, running_mf1: 0.50000
+Is_training: False. Epoch 42 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0078607
+Is_training: True. [43,199][1,1200], imps: 524.06, est: 14.38h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [43,199][1001,1200], imps: 524.98, est: 14.28h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 43 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [43,199][1,114], imps: 508.51, est: 14.82h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 43 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0078109
+Is_training: True. [44,199][1,1200], imps: 524.11, est: 14.29h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [44,199][1001,1200], imps: 524.99, est: 14.19h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 44 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [44,199][1,114], imps: 509.01, est: 14.71h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 44 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0077612
+Is_training: True. [45,199][1,1200], imps: 524.13, est: 14.19h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [45,199][1001,1200], imps: 524.97, est: 14.10h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 45 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [45,199][1,114], imps: 509.48, est: 14.60h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 45 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0077114
+Is_training: True. [46,199][1,1200], imps: 524.16, est: 14.10h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [46,199][1001,1200], imps: 524.98, est: 14.00h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 46 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [46,199][1,114], imps: 509.92, est: 14.50h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 46 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0076617
+Is_training: True. [47,199][1,1200], imps: 524.19, est: 14.01h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [47,199][1001,1200], imps: 524.99, est: 13.91h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 47 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [47,199][1,114], imps: 510.35, est: 14.39h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 47 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0076119
+Is_training: True. [48,199][1,1200], imps: 524.22, est: 13.92h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [48,199][1001,1200], imps: 524.95, est: 13.82h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 48 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [48,199][1,114], imps: 510.71, est: 14.29h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 48 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0075622
+Is_training: True. [49,199][1,1200], imps: 524.20, est: 13.83h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [49,199][1001,1200], imps: 524.96, est: 13.73h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 49 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [49,199][1,114], imps: 511.09, est: 14.18h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 49 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0075124
+Is_training: True. [50,199][1,1200], imps: 524.23, est: 13.73h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [50,199][1001,1200], imps: 524.97, est: 13.64h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 50 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [50,199][1,114], imps: 511.45, est: 14.08h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 50 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0074627
+Is_training: True. [51,199][1,1200], imps: 524.25, est: 13.64h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [51,199][1001,1200], imps: 524.96, est: 13.55h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 51 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [51,199][1,114], imps: 511.78, est: 13.97h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 51 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0074129
+Is_training: True. [52,199][1,1200], imps: 524.26, est: 13.55h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [52,199][1001,1200], imps: 524.97, est: 13.46h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 52 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [52,199][1,114], imps: 512.12, est: 13.87h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 52 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0073632
+Is_training: True. [53,199][1,1200], imps: 524.29, est: 13.46h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [53,199][1001,1200], imps: 524.97, est: 13.36h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 53 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [53,199][1,114], imps: 512.42, est: 13.77h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 53 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0073134
+Is_training: True. [54,199][1,1200], imps: 524.31, est: 13.37h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [54,199][1001,1200], imps: 524.98, est: 13.27h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 54 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [54,199][1,114], imps: 512.72, est: 13.67h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 54 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0072637
+Is_training: True. [55,199][1,1200], imps: 524.33, est: 13.27h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [55,199][1001,1200], imps: 524.98, est: 13.18h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 55 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [55,199][1,114], imps: 513.00, est: 13.57h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 55 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0072139
+Is_training: True. [56,199][1,1200], imps: 524.34, est: 13.18h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [56,199][1001,1200], imps: 524.99, est: 13.09h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 56 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [56,199][1,114], imps: 513.28, est: 13.47h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 56 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0071642
+Is_training: True. [57,199][1,1200], imps: 524.37, est: 13.09h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [57,199][1001,1200], imps: 525.00, est: 13.00h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 57 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [57,199][1,114], imps: 513.54, est: 13.37h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 57 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0071144
+Is_training: True. [58,199][1,1200], imps: 524.39, est: 13.00h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [58,199][1001,1200], imps: 525.01, est: 12.91h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 58 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [58,199][1,114], imps: 513.80, est: 13.27h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 58 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0070647
+Is_training: True. [59,199][1,1200], imps: 524.42, est: 12.91h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [59,199][1001,1200], imps: 525.02, est: 12.81h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 59 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [59,199][1,114], imps: 514.04, est: 13.17h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 59 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0070149
+Is_training: True. [60,199][1,1200], imps: 524.45, est: 12.81h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [60,199][1001,1200], imps: 525.03, est: 12.72h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 60 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [60,199][1,114], imps: 514.28, est: 13.07h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 60 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0069652
+Is_training: True. [61,199][1,1200], imps: 524.46, est: 12.72h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [61,199][1001,1200], imps: 525.04, est: 12.63h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 61 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [61,199][1,114], imps: 514.50, est: 12.97h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 61 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0069154
+Is_training: True. [62,199][1,1200], imps: 524.48, est: 12.63h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [62,199][1001,1200], imps: 525.05, est: 12.54h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 62 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [62,199][1,114], imps: 514.72, est: 12.87h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 62 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0068657
+Is_training: True. [63,199][1,1200], imps: 524.51, est: 12.54h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. [63,199][1001,1200], imps: 525.06, est: 12.45h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 63 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [63,199][1,114], imps: 514.92, est: 12.77h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 63 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0068159
+Is_training: True. [64,199][1,1200], imps: 524.52, est: 12.45h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [64,199][1001,1200], imps: 525.07, est: 12.36h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 64 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [64,199][1,114], imps: 515.13, est: 12.67h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 64 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0067662
+Is_training: True. [65,199][1,1200], imps: 524.55, est: 12.35h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [65,199][1001,1200], imps: 525.08, est: 12.26h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 65 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [65,199][1,114], imps: 515.32, est: 12.57h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 65 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0067164
+Is_training: True. [66,199][1,1200], imps: 524.57, est: 12.26h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [66,199][1001,1200], imps: 525.09, est: 12.17h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 66 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [66,199][1,114], imps: 515.51, est: 12.48h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 66 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0066667
+Is_training: True. [67,199][1,1200], imps: 524.58, est: 12.17h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [67,199][1001,1200], imps: 525.09, est: 12.08h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 67 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [67,199][1,114], imps: 515.68, est: 12.38h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 67 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0066169
+Is_training: True. [68,199][1,1200], imps: 524.60, est: 12.08h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [68,199][1001,1200], imps: 525.10, est: 11.99h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 68 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [68,199][1,114], imps: 515.86, est: 12.28h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 68 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0065672
+Is_training: True. [69,199][1,1200], imps: 524.62, est: 11.99h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [69,199][1001,1200], imps: 525.11, est: 11.90h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 69 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [69,199][1,114], imps: 516.02, est: 12.19h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 69 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0065174
+Is_training: True. [70,199][1,1200], imps: 524.63, est: 11.89h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [70,199][1001,1200], imps: 525.11, est: 11.81h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 70 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [70,199][1,114], imps: 516.17, est: 12.09h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 70 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0064677
+Is_training: True. [71,199][1,1200], imps: 524.64, est: 11.80h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [71,199][1001,1200], imps: 525.09, est: 11.72h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 71 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [71,199][1,114], imps: 516.31, est: 11.99h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 71 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0064179
+Is_training: True. [72,199][1,1200], imps: 524.63, est: 11.71h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [72,199][1001,1200], imps: 525.11, est: 11.62h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. Epoch 72 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [72,199][1,114], imps: 516.47, est: 11.90h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 72 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0063682
+Is_training: True. [73,199][1,1200], imps: 524.65, est: 11.62h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. [73,199][1001,1200], imps: 525.11, est: 11.53h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. Epoch 73 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [73,199][1,114], imps: 516.61, est: 11.80h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 73 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0063184
+Is_training: True. [74,199][1,1200], imps: 524.66, est: 11.53h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. [74,199][1001,1200], imps: 525.12, est: 11.44h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. Epoch 74 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [74,199][1,114], imps: 516.75, est: 11.70h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 74 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0062687
+Is_training: True. [75,199][1,1200], imps: 524.68, est: 11.44h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. [75,199][1001,1200], imps: 525.12, est: 11.35h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. Epoch 75 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [75,199][1,114], imps: 516.88, est: 11.61h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 75 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0062189
+Is_training: True. [76,199][1,1200], imps: 524.69, est: 11.34h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. [76,199][1001,1200], imps: 525.12, est: 11.26h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. Epoch 76 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [76,199][1,114], imps: 517.01, est: 11.51h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 76 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0061692
+Is_training: True. [77,199][1,1200], imps: 524.69, est: 11.25h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. [77,199][1001,1200], imps: 525.13, est: 11.17h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. Epoch 77 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [77,199][1,114], imps: 517.14, est: 11.42h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 77 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0061194
+Is_training: True. [78,199][1,1200], imps: 524.70, est: 11.16h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. [78,199][1001,1200], imps: 525.13, est: 11.08h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. Epoch 78 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [78,199][1,114], imps: 517.27, est: 11.32h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 78 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0060697
+Is_training: True. [79,199][1,1200], imps: 524.72, est: 11.07h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. [79,199][1001,1200], imps: 525.14, est: 10.98h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. Epoch 79 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [79,199][1,114], imps: 517.38, est: 11.23h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 79 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0060199
+Is_training: True. [80,199][1,1200], imps: 524.73, est: 10.98h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. [80,199][1001,1200], imps: 525.14, est: 10.89h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. Epoch 80 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [80,199][1,114], imps: 517.50, est: 11.13h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 80 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0059701
+Is_training: True. [81,199][1,1200], imps: 524.74, est: 10.89h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: True. [81,199][1001,1200], imps: 525.15, est: 10.80h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 81 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [81,199][1,114], imps: 517.60, est: 11.04h, G_loss: 0.00012, running_mf1: 0.50000
+Is_training: False. Epoch 81 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0059204
+Is_training: True. [82,199][1,1200], imps: 524.74, est: 10.79h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [82,199][1001,1200], imps: 525.15, est: 10.71h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 82 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [82,199][1,114], imps: 517.72, est: 10.94h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 82 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0058706
+Is_training: True. [83,199][1,1200], imps: 524.76, est: 10.70h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [83,199][1001,1200], imps: 525.15, est: 10.62h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 83 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [83,199][1,114], imps: 517.83, est: 10.85h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 83 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0058209
+Is_training: True. [84,199][1,1200], imps: 524.76, est: 10.61h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [84,199][1001,1200], imps: 525.15, est: 10.53h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 84 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [84,199][1,114], imps: 517.93, est: 10.75h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 84 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0057711
+Is_training: True. [85,199][1,1200], imps: 524.77, est: 10.52h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [85,199][1001,1200], imps: 525.16, est: 10.43h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 85 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [85,199][1,114], imps: 518.03, est: 10.66h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 85 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0057214
+Is_training: True. [86,199][1,1200], imps: 524.78, est: 10.43h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [86,199][1001,1200], imps: 525.16, est: 10.34h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 86 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [86,199][1,114], imps: 518.13, est: 10.56h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 86 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0056716
+Is_training: True. [87,199][1,1200], imps: 524.79, est: 10.34h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [87,199][1001,1200], imps: 525.16, est: 10.25h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 87 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [87,199][1,114], imps: 518.22, est: 10.47h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 87 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0056219
+Is_training: True. [88,199][1,1200], imps: 524.79, est: 10.24h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [88,199][1001,1200], imps: 525.16, est: 10.16h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 88 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [88,199][1,114], imps: 518.32, est: 10.37h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 88 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0055721
+Is_training: True. [89,199][1,1200], imps: 524.80, est: 10.15h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [89,199][1001,1200], imps: 525.16, est: 10.07h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 89 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [89,199][1,114], imps: 518.40, est: 10.28h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 89 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0055224
+Is_training: True. [90,199][1,1200], imps: 524.80, est: 10.06h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [90,199][1001,1200], imps: 525.16, est: 9.98h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 90 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [90,199][1,114], imps: 518.49, est: 10.18h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 90 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0054726
+Is_training: True. [91,199][1,1200], imps: 524.81, est: 9.97h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [91,199][1001,1200], imps: 525.17, est: 9.89h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 91 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [91,199][1,114], imps: 518.58, est: 10.09h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 91 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0054229
+Is_training: True. [92,199][1,1200], imps: 524.82, est: 9.88h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [92,199][1001,1200], imps: 525.18, est: 9.79h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 92 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [92,199][1,114], imps: 518.67, est: 9.99h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 92 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0053731
+Is_training: True. [93,199][1,1200], imps: 524.83, est: 9.79h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [93,199][1001,1200], imps: 525.16, est: 9.70h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 93 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [93,199][1,114], imps: 518.73, est: 9.90h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 93 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0053234
+Is_training: True. [94,199][1,1200], imps: 524.82, est: 9.69h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [94,199][1001,1200], imps: 525.16, est: 9.61h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 94 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [94,199][1,114], imps: 518.81, est: 9.81h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 94 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0052736
+Is_training: True. [95,199][1,1200], imps: 524.83, est: 9.60h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [95,199][1001,1200], imps: 525.17, est: 9.52h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 95 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [95,199][1,114], imps: 518.89, est: 9.71h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 95 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0052239
+Is_training: True. [96,199][1,1200], imps: 524.84, est: 9.51h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [96,199][1001,1200], imps: 525.17, est: 9.43h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 96 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [96,199][1,114], imps: 518.97, est: 9.62h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 96 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0051741
+Is_training: True. [97,199][1,1200], imps: 524.84, est: 9.42h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [97,199][1001,1200], imps: 525.17, est: 9.34h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 97 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [97,199][1,114], imps: 519.05, est: 9.53h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 97 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0051244
+Is_training: True. [98,199][1,1200], imps: 524.85, est: 9.33h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [98,199][1001,1200], imps: 525.18, est: 9.25h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 98 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [98,199][1,114], imps: 519.12, est: 9.43h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 98 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0050746
+Is_training: True. [99,199][1,1200], imps: 524.86, est: 9.24h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [99,199][1001,1200], imps: 525.19, est: 9.15h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 99 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [99,199][1,114], imps: 519.19, est: 9.34h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 99 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0050249
+Is_training: True. [100,199][1,1200], imps: 524.87, est: 9.14h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [100,199][1001,1200], imps: 525.19, est: 9.06h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 100 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [100,199][1,114], imps: 519.26, est: 9.24h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 100 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0049751
+Is_training: True. [101,199][1,1200], imps: 524.87, est: 9.05h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [101,199][1001,1200], imps: 525.19, est: 8.97h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 101 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [101,199][1,114], imps: 519.33, est: 9.15h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 101 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0049254
+Is_training: True. [102,199][1,1200], imps: 524.88, est: 8.96h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [102,199][1001,1200], imps: 525.20, est: 8.88h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 102 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [102,199][1,114], imps: 519.40, est: 9.06h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 102 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0048756
+Is_training: True. [103,199][1,1200], imps: 524.89, est: 8.87h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [103,199][1001,1200], imps: 525.20, est: 8.79h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 103 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [103,199][1,114], imps: 519.47, est: 8.96h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 103 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0048259
+Is_training: True. [104,199][1,1200], imps: 524.90, est: 8.78h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [104,199][1001,1200], imps: 525.21, est: 8.70h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 104 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [104,199][1,114], imps: 519.54, est: 8.87h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 104 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0047761
+Is_training: True. [105,199][1,1200], imps: 524.91, est: 8.69h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [105,199][1001,1200], imps: 525.21, est: 8.61h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 105 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [105,199][1,114], imps: 519.60, est: 8.78h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 105 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0047264
+Is_training: True. [106,199][1,1200], imps: 524.92, est: 8.60h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [106,199][1001,1200], imps: 525.22, est: 8.51h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 106 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [106,199][1,114], imps: 519.67, est: 8.68h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 106 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0046766
+Is_training: True. [107,199][1,1200], imps: 524.92, est: 8.50h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [107,199][1001,1200], imps: 525.23, est: 8.42h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 107 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [107,199][1,114], imps: 519.67, est: 8.59h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 107 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0046269
+Is_training: True. [108,199][1,1200], imps: 524.78, est: 8.41h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [108,199][1001,1200], imps: 525.07, est: 8.33h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 108 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [108,199][1,114], imps: 519.64, est: 8.50h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 108 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0045771
+Is_training: True. [109,199][1,1200], imps: 524.78, est: 8.32h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [109,199][1001,1200], imps: 525.08, est: 8.24h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 109 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [109,199][1,114], imps: 519.70, est: 8.40h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 109 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0045274
+Is_training: True. [110,199][1,1200], imps: 524.80, est: 8.23h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [110,199][1001,1200], imps: 525.09, est: 8.15h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 110 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [110,199][1,114], imps: 519.77, est: 8.31h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 110 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0044776
+Is_training: True. [111,199][1,1200], imps: 524.81, est: 8.14h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [111,199][1001,1200], imps: 525.10, est: 8.06h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 111 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [111,199][1,114], imps: 519.83, est: 8.22h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 111 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0044279
+Is_training: True. [112,199][1,1200], imps: 524.82, est: 8.05h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [112,199][1001,1200], imps: 525.11, est: 7.97h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 112 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [112,199][1,114], imps: 519.89, est: 8.12h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 112 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0043781
+Is_training: True. [113,199][1,1200], imps: 524.83, est: 7.96h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [113,199][1001,1200], imps: 525.12, est: 7.88h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 113 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [113,199][1,114], imps: 519.95, est: 8.03h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 113 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0043284
+Is_training: True. [114,199][1,1200], imps: 524.84, est: 7.87h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [114,199][1001,1200], imps: 525.12, est: 7.78h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 114 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [114,199][1,114], imps: 520.00, est: 7.94h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 114 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0042786
+Is_training: True. [115,199][1,1200], imps: 524.85, est: 7.77h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [115,199][1001,1200], imps: 525.13, est: 7.69h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 115 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [115,199][1,114], imps: 520.06, est: 7.85h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 115 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0042289
+Is_training: True. [116,199][1,1200], imps: 524.86, est: 7.68h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [116,199][1001,1200], imps: 525.12, est: 7.60h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 116 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [116,199][1,114], imps: 520.10, est: 7.75h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 116 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0041791
+Is_training: True. [117,199][1,1200], imps: 524.85, est: 7.59h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [117,199][1001,1200], imps: 525.11, est: 7.51h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 117 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [117,199][1,114], imps: 520.14, est: 7.66h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 117 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0041294
+Is_training: True. [118,199][1,1200], imps: 524.85, est: 7.50h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [118,199][1001,1200], imps: 525.12, est: 7.42h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 118 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [118,199][1,114], imps: 520.19, est: 7.57h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 118 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0040796
+Is_training: True. [119,199][1,1200], imps: 524.86, est: 7.41h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [119,199][1001,1200], imps: 525.13, est: 7.33h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 119 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [119,199][1,114], imps: 520.25, est: 7.47h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 119 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0040299
+Is_training: True. [120,199][1,1200], imps: 524.87, est: 7.32h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [120,199][1001,1200], imps: 525.14, est: 7.24h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 120 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [120,199][1,114], imps: 520.30, est: 7.38h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 120 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0039801
+Is_training: True. [121,199][1,1200], imps: 524.89, est: 7.22h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [121,199][1001,1200], imps: 525.15, est: 7.14h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 121 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [121,199][1,114], imps: 520.36, est: 7.29h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 121 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0039303
+Is_training: True. [122,199][1,1200], imps: 524.90, est: 7.13h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [122,199][1001,1200], imps: 525.16, est: 7.05h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 122 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [122,199][1,114], imps: 520.41, est: 7.19h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 122 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0038806
+Is_training: True. [123,199][1,1200], imps: 524.91, est: 7.04h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [123,199][1001,1200], imps: 525.17, est: 6.96h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 123 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [123,199][1,114], imps: 520.46, est: 7.10h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 123 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0038308
+Is_training: True. [124,199][1,1200], imps: 524.92, est: 6.95h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [124,199][1001,1200], imps: 525.18, est: 6.87h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 124 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [124,199][1,114], imps: 520.52, est: 7.01h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 124 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0037811
+Is_training: True. [125,199][1,1200], imps: 524.94, est: 6.86h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [125,199][1001,1200], imps: 525.19, est: 6.78h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 125 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [125,199][1,114], imps: 520.57, est: 6.92h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 125 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0037313
+Is_training: True. [126,199][1,1200], imps: 524.95, est: 6.77h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [126,199][1001,1200], imps: 525.20, est: 6.69h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 126 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [126,199][1,114], imps: 520.62, est: 6.82h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 126 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0036816
+Is_training: True. [127,199][1,1200], imps: 524.97, est: 6.67h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [127,199][1001,1200], imps: 525.21, est: 6.60h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 127 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [127,199][1,114], imps: 520.67, est: 6.73h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 127 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0036318
+Is_training: True. [128,199][1,1200], imps: 524.98, est: 6.58h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [128,199][1001,1200], imps: 525.22, est: 6.50h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 128 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [128,199][1,114], imps: 520.71, est: 6.64h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 128 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0035821
+Is_training: True. [129,199][1,1200], imps: 524.98, est: 6.49h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [129,199][1001,1200], imps: 525.22, est: 6.41h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 129 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [129,199][1,114], imps: 520.76, est: 6.54h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 129 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0035323
+Is_training: True. [130,199][1,1200], imps: 524.99, est: 6.40h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [130,199][1001,1200], imps: 525.23, est: 6.32h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 130 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [130,199][1,114], imps: 520.80, est: 6.45h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 130 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0034826
+Is_training: True. [131,199][1,1200], imps: 525.00, est: 6.31h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [131,199][1001,1200], imps: 525.24, est: 6.23h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 131 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [131,199][1,114], imps: 520.85, est: 6.36h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 131 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0034328
+Is_training: True. [132,199][1,1200], imps: 525.01, est: 6.22h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [132,199][1001,1200], imps: 525.25, est: 6.14h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 132 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [132,199][1,114], imps: 520.89, est: 6.27h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 132 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0033831
+Is_training: True. [133,199][1,1200], imps: 525.02, est: 6.13h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [133,199][1001,1200], imps: 525.25, est: 6.05h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 133 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [133,199][1,114], imps: 520.93, est: 6.17h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 133 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0033333
+Is_training: True. [134,199][1,1200], imps: 525.02, est: 6.03h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [134,199][1001,1200], imps: 525.26, est: 5.96h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 134 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [134,199][1,114], imps: 520.97, est: 6.08h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 134 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0032836
+Is_training: True. [135,199][1,1200], imps: 525.03, est: 5.94h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [135,199][1001,1200], imps: 525.26, est: 5.86h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 135 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [135,199][1,114], imps: 521.01, est: 5.99h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 135 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0032338
+Is_training: True. [136,199][1,1200], imps: 525.03, est: 5.85h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [136,199][1001,1200], imps: 525.26, est: 5.77h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 136 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [136,199][1,114], imps: 521.04, est: 5.90h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 136 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0031841
+Is_training: True. [137,199][1,1200], imps: 525.04, est: 5.76h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [137,199][1001,1200], imps: 525.26, est: 5.68h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 137 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [137,199][1,114], imps: 521.08, est: 5.80h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 137 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0031343
+Is_training: True. [138,199][1,1200], imps: 525.05, est: 5.67h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [138,199][1001,1200], imps: 525.27, est: 5.59h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 138 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [138,199][1,114], imps: 521.11, est: 5.71h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 138 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0030846
+Is_training: True. [139,199][1,1200], imps: 525.04, est: 5.58h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [139,199][1001,1200], imps: 525.23, est: 5.50h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 139 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [139,199][1,114], imps: 521.10, est: 5.62h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 139 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0030348
+Is_training: True. [140,199][1,1200], imps: 525.00, est: 5.49h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [140,199][1001,1200], imps: 525.19, est: 5.41h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 140 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [140,199][1,114], imps: 521.10, est: 5.53h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 140 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0029851
+Is_training: True. [141,199][1,1200], imps: 524.97, est: 5.39h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [141,199][1001,1200], imps: 525.19, est: 5.32h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 141 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [141,199][1,114], imps: 521.13, est: 5.43h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 141 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0029353
+Is_training: True. [142,199][1,1200], imps: 524.98, est: 5.30h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [142,199][1001,1200], imps: 525.19, est: 5.22h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 142 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [142,199][1,114], imps: 521.16, est: 5.34h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 142 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0028856
+Is_training: True. [143,199][1,1200], imps: 524.98, est: 5.21h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [143,199][1001,1200], imps: 525.19, est: 5.13h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 143 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [143,199][1,114], imps: 521.19, est: 5.25h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 143 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0028358
+Is_training: True. [144,199][1,1200], imps: 524.98, est: 5.12h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [144,199][1001,1200], imps: 525.19, est: 5.04h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 144 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [144,199][1,114], imps: 521.23, est: 5.16h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 144 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0027861
+Is_training: True. [145,199][1,1200], imps: 524.98, est: 5.03h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [145,199][1001,1200], imps: 525.19, est: 4.95h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 145 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [145,199][1,114], imps: 521.25, est: 5.06h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 145 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0027363
+Is_training: True. [146,199][1,1200], imps: 524.98, est: 4.94h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [146,199][1001,1200], imps: 525.19, est: 4.86h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 146 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [146,199][1,114], imps: 521.28, est: 4.97h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 146 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0026866
+Is_training: True. [147,199][1,1200], imps: 524.98, est: 4.85h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [147,199][1001,1200], imps: 525.19, est: 4.77h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 147 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [147,199][1,114], imps: 521.31, est: 4.88h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 147 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0026368
+Is_training: True. [148,199][1,1200], imps: 524.99, est: 4.75h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [148,199][1001,1200], imps: 525.20, est: 4.68h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 148 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [148,199][1,114], imps: 521.35, est: 4.79h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 148 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0025871
+Is_training: True. [149,199][1,1200], imps: 524.99, est: 4.66h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [149,199][1001,1200], imps: 525.20, est: 4.58h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 149 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [149,199][1,114], imps: 521.38, est: 4.70h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 149 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0025373
+Is_training: True. [150,199][1,1200], imps: 525.00, est: 4.57h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [150,199][1001,1200], imps: 525.21, est: 4.49h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 150 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [150,199][1,114], imps: 521.42, est: 4.60h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 150 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0024876
+Is_training: True. [151,199][1,1200], imps: 525.01, est: 4.48h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [151,199][1001,1200], imps: 525.22, est: 4.40h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 151 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [151,199][1,114], imps: 521.45, est: 4.51h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 151 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0024378
+Is_training: True. [152,199][1,1200], imps: 525.02, est: 4.39h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [152,199][1001,1200], imps: 525.22, est: 4.31h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 152 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [152,199][1,114], imps: 521.48, est: 4.42h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 152 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0023881
+Is_training: True. [153,199][1,1200], imps: 525.03, est: 4.30h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [153,199][1001,1200], imps: 525.23, est: 4.22h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 153 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [153,199][1,114], imps: 521.52, est: 4.33h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 153 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0023383
+Is_training: True. [154,199][1,1200], imps: 525.03, est: 4.21h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [154,199][1001,1200], imps: 525.23, est: 4.13h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 154 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [154,199][1,114], imps: 521.54, est: 4.23h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 154 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0022886
+Is_training: True. [155,199][1,1200], imps: 525.04, est: 4.11h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [155,199][1001,1200], imps: 525.23, est: 4.04h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 155 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [155,199][1,114], imps: 521.57, est: 4.14h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 155 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0022388
+Is_training: True. [156,199][1,1200], imps: 525.04, est: 4.02h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [156,199][1001,1200], imps: 525.24, est: 3.94h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 156 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [156,199][1,114], imps: 521.60, est: 4.05h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 156 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0021891
+Is_training: True. [157,199][1,1200], imps: 525.05, est: 3.93h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [157,199][1001,1200], imps: 525.24, est: 3.85h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 157 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [157,199][1,114], imps: 521.63, est: 3.96h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 157 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0021393
+Is_training: True. [158,199][1,1200], imps: 525.06, est: 3.84h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [158,199][1001,1200], imps: 525.25, est: 3.76h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 158 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [158,199][1,114], imps: 521.67, est: 3.86h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 158 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0020896
+Is_training: True. [159,199][1,1200], imps: 525.06, est: 3.75h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [159,199][1001,1200], imps: 525.26, est: 3.67h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 159 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [159,199][1,114], imps: 521.70, est: 3.77h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 159 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0020398
+Is_training: True. [160,199][1,1200], imps: 525.08, est: 3.66h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [160,199][1001,1200], imps: 525.27, est: 3.58h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 160 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [160,199][1,114], imps: 521.73, est: 3.68h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 160 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0019900
+Is_training: True. [161,199][1,1200], imps: 525.08, est: 3.56h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [161,199][1001,1200], imps: 525.27, est: 3.49h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 161 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [161,199][1,114], imps: 521.75, est: 3.59h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 161 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0019403
+Is_training: True. [162,199][1,1200], imps: 525.08, est: 3.47h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [162,199][1001,1200], imps: 525.27, est: 3.40h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 162 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [162,199][1,114], imps: 521.78, est: 3.50h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 162 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0018905
+Is_training: True. [163,199][1,1200], imps: 525.09, est: 3.38h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [163,199][1001,1200], imps: 525.28, est: 3.30h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 163 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [163,199][1,114], imps: 521.81, est: 3.40h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 163 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0018408
+Is_training: True. [164,199][1,1200], imps: 525.10, est: 3.29h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [164,199][1001,1200], imps: 525.29, est: 3.21h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 164 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [164,199][1,114], imps: 521.84, est: 3.31h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 164 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0017910
+Is_training: True. [165,199][1,1200], imps: 525.10, est: 3.20h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [165,199][1001,1200], imps: 525.29, est: 3.12h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 165 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [165,199][1,114], imps: 521.87, est: 3.22h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 165 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0017413
+Is_training: True. [166,199][1,1200], imps: 525.11, est: 3.11h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [166,199][1001,1200], imps: 525.30, est: 3.03h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 166 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [166,199][1,114], imps: 521.90, est: 3.13h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 166 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0016915
+Is_training: True. [167,199][1,1200], imps: 525.12, est: 3.02h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [167,199][1001,1200], imps: 525.30, est: 2.94h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 167 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [167,199][1,114], imps: 521.92, est: 3.03h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 167 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0016418
+Is_training: True. [168,199][1,1200], imps: 525.13, est: 2.92h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [168,199][1001,1200], imps: 525.29, est: 2.85h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 168 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [168,199][1,114], imps: 521.93, est: 2.94h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 168 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0015920
+Is_training: True. [169,199][1,1200], imps: 525.11, est: 2.83h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [169,199][1001,1200], imps: 525.27, est: 2.76h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 169 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [169,199][1,114], imps: 521.93, est: 2.85h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 169 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0015423
+Is_training: True. [170,199][1,1200], imps: 525.09, est: 2.74h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [170,199][1001,1200], imps: 525.25, est: 2.67h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 170 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [170,199][1,114], imps: 521.94, est: 2.76h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 170 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0014925
+Is_training: True. [171,199][1,1200], imps: 525.08, est: 2.65h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [171,199][1001,1200], imps: 525.26, est: 2.57h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 171 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [171,199][1,114], imps: 521.97, est: 2.67h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 171 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0014428
+Is_training: True. [172,199][1,1200], imps: 525.09, est: 2.56h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [172,199][1001,1200], imps: 525.27, est: 2.48h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 172 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [172,199][1,114], imps: 521.99, est: 2.57h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 172 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0013930
+Is_training: True. [173,199][1,1200], imps: 525.10, est: 2.47h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [173,199][1001,1200], imps: 525.27, est: 2.39h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 173 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [173,199][1,114], imps: 522.02, est: 2.48h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 173 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0013433
+Is_training: True. [174,199][1,1200], imps: 525.10, est: 2.38h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [174,199][1001,1200], imps: 525.27, est: 2.30h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 174 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [174,199][1,114], imps: 522.04, est: 2.39h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 174 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0012935
+Is_training: True. [175,199][1,1200], imps: 525.11, est: 2.29h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [175,199][1001,1200], imps: 525.28, est: 2.21h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 175 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [175,199][1,114], imps: 522.07, est: 2.30h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 175 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0012438
+Is_training: True. [176,199][1,1200], imps: 525.11, est: 2.19h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [176,199][1001,1200], imps: 525.29, est: 2.12h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 176 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [176,199][1,114], imps: 522.09, est: 2.21h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 176 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0011940
+Is_training: True. [177,199][1,1200], imps: 525.12, est: 2.10h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [177,199][1001,1200], imps: 525.30, est: 2.03h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 177 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [177,199][1,114], imps: 522.12, est: 2.11h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 177 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0011443
+Is_training: True. [178,199][1,1200], imps: 525.13, est: 2.01h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [178,199][1001,1200], imps: 525.31, est: 1.93h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 178 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [178,199][1,114], imps: 522.15, est: 2.02h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 178 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0010945
+Is_training: True. [179,199][1,1200], imps: 525.14, est: 1.92h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [179,199][1001,1200], imps: 350.23, est: 2.76h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 179 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [179,199][1,114], imps: 348.25, est: 2.89h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 179 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0010448
+Is_training: True. [180,199][1,1200], imps: 350.27, est: 2.74h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [180,199][1001,1200], imps: 350.92, est: 2.62h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 180 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [180,199][1,114], imps: 348.95, est: 2.75h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 180 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0009950
+Is_training: True. [181,199][1,1200], imps: 350.95, est: 2.60h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [181,199][1001,1200], imps: 351.60, est: 2.48h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 181 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [181,199][1,114], imps: 349.64, est: 2.61h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 181 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0009453
+Is_training: True. [182,199][1,1200], imps: 351.64, est: 2.46h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [182,199][1001,1200], imps: 352.28, est: 2.34h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 182 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [182,199][1,114], imps: 350.33, est: 2.47h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 182 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0008955
+Is_training: True. [183,199][1,1200], imps: 352.32, est: 2.32h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [183,199][1001,1200], imps: 352.96, est: 2.20h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 183 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [183,199][1,114], imps: 351.01, est: 2.32h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 183 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0008458
+Is_training: True. [184,199][1,1200], imps: 353.00, est: 2.18h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [184,199][1001,1200], imps: 353.63, est: 2.06h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 184 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [184,199][1,114], imps: 351.70, est: 2.18h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 184 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0007960
+Is_training: True. [185,199][1,1200], imps: 353.67, est: 2.04h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [185,199][1001,1200], imps: 354.30, est: 1.92h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 185 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [185,199][1,114], imps: 352.37, est: 2.04h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 185 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0007463
+Is_training: True. [186,199][1,1200], imps: 354.34, est: 1.90h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [186,199][1001,1200], imps: 354.96, est: 1.78h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 186 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [186,199][1,114], imps: 353.04, est: 1.90h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 186 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0006965
+Is_training: True. [187,199][1,1200], imps: 355.00, est: 1.76h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [187,199][1001,1200], imps: 355.62, est: 1.64h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 187 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [187,199][1,114], imps: 353.71, est: 1.76h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 187 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0006468
+Is_training: True. [188,199][1,1200], imps: 355.66, est: 1.62h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [188,199][1001,1200], imps: 356.28, est: 1.50h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 188 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [188,199][1,114], imps: 354.37, est: 1.63h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 188 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0005970
+Is_training: True. [189,199][1,1200], imps: 356.31, est: 1.48h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [189,199][1001,1200], imps: 356.93, est: 1.37h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 189 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [189,199][1,114], imps: 355.02, est: 1.49h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 189 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0005473
+Is_training: True. [190,199][1,1200], imps: 356.96, est: 1.34h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [190,199][1001,1200], imps: 357.39, est: 1.23h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 190 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [190,199][1,114], imps: 355.49, est: 1.35h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 190 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0004975
+Is_training: True. [191,199][1,1200], imps: 357.42, est: 1.21h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [191,199][1001,1200], imps: 358.01, est: 1.09h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 191 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [191,199][1,114], imps: 356.12, est: 1.21h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 191 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0004478
+Is_training: True. [192,199][1,1200], imps: 358.05, est: 1.07h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [192,199][1001,1200], imps: 358.64, est: 0.96h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 192 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [192,199][1,114], imps: 356.76, est: 1.08h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 192 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0003980
+Is_training: True. [193,199][1,1200], imps: 358.67, est: 0.94h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [193,199][1001,1200], imps: 359.27, est: 0.82h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 193 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [193,199][1,114], imps: 357.39, est: 0.94h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 193 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0003483
+Is_training: True. [194,199][1,1200], imps: 359.30, est: 0.80h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [194,199][1001,1200], imps: 359.89, est: 0.69h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 194 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [194,199][1,114], imps: 358.02, est: 0.80h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 194 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0002985
+Is_training: True. [195,199][1,1200], imps: 359.92, est: 0.67h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [195,199][1001,1200], imps: 360.51, est: 0.55h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 195 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [195,199][1,114], imps: 358.65, est: 0.67h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 195 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0002488
+Is_training: True. [196,199][1,1200], imps: 360.54, est: 0.53h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [196,199][1001,1200], imps: 361.13, est: 0.42h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 196 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [196,199][1,114], imps: 359.27, est: 0.53h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 196 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0001990
+Is_training: True. [197,199][1,1200], imps: 361.16, est: 0.40h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [197,199][1001,1200], imps: 361.74, est: 0.29h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 197 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [197,199][1,114], imps: 359.89, est: 0.40h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 197 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0001493
+Is_training: True. [198,199][1,1200], imps: 361.77, est: 0.27h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [198,199][1001,1200], imps: 362.35, est: 0.15h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 198 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [198,199][1,114], imps: 360.51, est: 0.27h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 198 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+
+lr: 0.0000995
+Is_training: True. [199,199][1,1200], imps: 362.38, est: 0.13h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. [199,199][1001,1200], imps: 362.95, est: 0.02h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: True. Epoch 199 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Begin evaluation（val）...
+Is_training: False. [199,199][1,114], imps: 361.11, est: 0.13h, G_loss: 0.00013, running_mf1: 0.50000
+Is_training: False. Epoch 199 / 199, epoch_mF1= 0.50000
+acc: 1.00000 miou: 0.50000 mf1: 0.50000 iou_0: 1.00000 iou_1: 0.00000 F1_0: 1.00000 F1_1: 0.00000 precision_0: 1.00000 precision_1: 0.00000 recall_0: 1.00000 recall_1: 0.00000 
+
+Lastest model updated. Epoch_acc=0.5000, Historical_best_acc=0.5000 (at epoch 0)
+

@@ -1,0 +1,8 @@
+================ (Sat Feb 21 06:13:32 2026) ================
+gpu_ids: [0] project_name: WHUCD_CE_Run checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: WHUCD batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: ce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\WHUCD_CE_Run vis_dir: vis\WHUCD_CE_Run loading last checkpoint...
+Eval Historical_best_acc = 0.9172 (at epoch 148)
+
+Begin evaluation...
+Is_training: False. [1,93],  running_mf1: 0.93954
+acc: 0.98640 miou: 0.85852 mf1: 0.91880 iou_0: 0.98588 iou_1: 0.73115 F1_0: 0.99289 F1_1: 0.84470 precision_0: 0.99451 precision_1: 0.81566 recall_0: 0.99128 recall_1: 0.87589 
+

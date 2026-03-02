@@ -1,0 +1,10 @@
+================ (Fri Feb 27 03:35:20 2026) ================
+gpu_ids: [0] project_name: LEVIR_CE_Run checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: LEVIR batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: ce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\LEVIR_CE_Run vis_dir: vis\LEVIR_CE_Run loading last checkpoint...
+Eval Historical_best_acc = 0.9514 (at epoch 191)
+
+Begin evaluation...
+Is_training: False. [1,256],  running_mf1: 0.96742
+Is_training: False. [101,256],  running_mf1: 0.97254
+Is_training: False. [201,256],  running_mf1: 0.94512
+acc: 0.99045 miou: 0.90855 mf1: 0.95017 iou_0: 0.99000 iou_1: 0.82711 F1_0: 0.99497 F1_1: 0.90537 precision_0: 0.99445 precision_1: 0.91449 recall_0: 0.99550 recall_1: 0.89644 
+

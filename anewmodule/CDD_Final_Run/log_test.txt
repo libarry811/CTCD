@@ -1,0 +1,11 @@
+================ (Tue Feb 17 23:45:57 2026) ================
+gpu_ids: [0] project_name: CDD_Final_Run checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: CDD batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: bce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\CDD_Final_Run vis_dir: vis\CDD_Final_Run loading last checkpoint...
+Eval Historical_best_acc = 0.9713 (at epoch 192)
+
+Begin evaluation...
+Is_training: False. [1,375],  running_mf1: 0.95464
+Is_training: False. [101,375],  running_mf1: 0.98524
+Is_training: False. [201,375],  running_mf1: 0.96156
+Is_training: False. [301,375],  running_mf1: 0.95708
+acc: 0.98707 miou: 0.94480 mf1: 0.97117 iou_0: 0.98527 iou_1: 0.90433 F1_0: 0.99258 F1_1: 0.94976 precision_0: 0.99860 precision_1: 0.91253 recall_0: 0.98664 recall_1: 0.99016 
+

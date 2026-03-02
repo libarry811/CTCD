@@ -1,0 +1,2697 @@
+================ (Tue Feb 24 09:09:26 2026) ================
+gpu_ids: [0] project_name: DSIFN_CE_Run checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: DSIFN batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: ce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\DSIFN_CE_Run vis_dir: vis\DSIFN_CE_Run lr: 0.0100000
+Is_training: True. [0,199][1,1200], imps: 33.04, est: 290.52h, G_loss: 0.68101, running_mf1: 0.57172
+Is_training: True. [0,199][1001,1200], imps: 430.08, est: 22.23h, G_loss: 0.38530, running_mf1: 0.78626
+Is_training: True. Epoch 0 / 199, epoch_mF1= 0.73941
+acc: 0.77242 miou: 0.59520 mf1: 0.73941 iou_0: 0.71256 iou_1: 0.47784 F1_0: 0.83216 F1_1: 0.64667 precision_0: 0.79412 precision_1: 0.71920 recall_0: 0.87403 recall_1: 0.58743 
+
+Begin evaluation（val）...
+Is_training: False. [0,199][1,114], imps: 0.74, est: 12894.03h, G_loss: 0.43149, running_mf1: 0.77737
+Is_training: False. Epoch 0 / 199, epoch_mF1= 0.75899
+acc: 0.77485 miou: 0.61560 mf1: 0.75899 iou_0: 0.69607 iou_1: 0.53513 F1_0: 0.82081 F1_1: 0.69718 precision_0: 0.88733 precision_1: 0.61879 recall_0: 0.76357 recall_1: 0.79831 
+
+Lastest model updated. Epoch_acc=0.7590, Historical_best_acc=0.0000 (at epoch 0)
+
+**********Best model updated!
+
+lr: 0.0099502
+Is_training: True. [1,199][1,1200], imps: 422.00, est: 22.63h, G_loss: 0.45264, running_mf1: 0.75734
+Is_training: True. [1,199][1001,1200], imps: 473.17, est: 20.10h, G_loss: 0.50356, running_mf1: 0.75847
+Is_training: True. Epoch 1 / 199, epoch_mF1= 0.78156
+acc: 0.80520 miou: 0.64718 mf1: 0.78156 iou_0: 0.74432 iou_1: 0.55004 F1_0: 0.85342 F1_1: 0.70971 precision_0: 0.82954 precision_1: 0.75262 recall_0: 0.87872 recall_1: 0.67143 
+
+Begin evaluation（val）...
+Is_training: False. [1,199][1,114], imps: 237.98, est: 40.14h, G_loss: 0.34317, running_mf1: 0.63775
+Is_training: False. Epoch 1 / 199, epoch_mF1= 0.74793
+acc: 0.76618 miou: 0.60205 mf1: 0.74793 iou_0: 0.68884 iou_1: 0.51526 F1_0: 0.81576 F1_1: 0.68009 precision_0: 0.87180 precision_1: 0.61181 recall_0: 0.76649 recall_1: 0.76554 
+
+Lastest model updated. Epoch_acc=0.7479, Historical_best_acc=0.7590 (at epoch 0)
+
+lr: 0.0099005
+Is_training: True. [2,199][1,1200], imps: 464.92, est: 20.44h, G_loss: 0.59603, running_mf1: 0.68370
+Is_training: True. [2,199][1001,1200], imps: 488.92, est: 19.36h, G_loss: 0.40512, running_mf1: 0.78800
+Is_training: True. Epoch 2 / 199, epoch_mF1= 0.80300
+acc: 0.82342 miou: 0.67555 mf1: 0.80300 iou_0: 0.76434 iou_1: 0.58676 F1_0: 0.86643 F1_1: 0.73957 precision_0: 0.84636 precision_1: 0.77543 recall_0: 0.88748 recall_1: 0.70688 
+
+Begin evaluation（val）...
+Is_training: False. [2,199][1,114], imps: 326.80, est: 29.08h, G_loss: 0.35495, running_mf1: 0.77266
+Is_training: False. Epoch 2 / 199, epoch_mF1= 0.75168
+acc: 0.76035 miou: 0.60437 mf1: 0.75168 iou_0: 0.66402 iou_1: 0.54472 F1_0: 0.79809 F1_1: 0.70527 precision_0: 0.92584 precision_1: 0.58703 recall_0: 0.70132 recall_1: 0.88315 
+
+Lastest model updated. Epoch_acc=0.7517, Historical_best_acc=0.7590 (at epoch 0)
+
+lr: 0.0098507
+Is_training: True. [3,199][1,1200], imps: 482.53, est: 19.60h, G_loss: 0.30598, running_mf1: 0.84259
+Is_training: True. [3,199][1001,1200], imps: 496.87, est: 18.95h, G_loss: 0.29204, running_mf1: 0.89273
+Is_training: True. Epoch 3 / 199, epoch_mF1= 0.81770
+acc: 0.83624 miou: 0.69572 mf1: 0.81770 iou_0: 0.77911 iou_1: 0.61233 F1_0: 0.87584 F1_1: 0.75956 precision_0: 0.85760 precision_1: 0.79220 recall_0: 0.89488 recall_1: 0.72951 
+
+Begin evaluation（val）...
+Is_training: False. [3,199][1,114], imps: 373.02, est: 25.35h, G_loss: 0.30906, running_mf1: 0.82720
+Is_training: False. Epoch 3 / 199, epoch_mF1= 0.82735
+acc: 0.84753 miou: 0.70988 mf1: 0.82735 iou_0: 0.79594 iou_1: 0.62381 F1_0: 0.88638 F1_1: 0.76833 precision_0: 0.89222 precision_1: 0.75820 recall_0: 0.88061 recall_1: 0.77873 
+
+Lastest model updated. Epoch_acc=0.8274, Historical_best_acc=0.7590 (at epoch 0)
+
+**********Best model updated!
+
+lr: 0.0098010
+Is_training: True. [4,199][1,1200], imps: 491.45, est: 19.14h, G_loss: 0.39297, running_mf1: 0.78833
+Is_training: True. [4,199][1001,1200], imps: 501.73, est: 18.67h, G_loss: 0.55402, running_mf1: 0.73431
+Is_training: True. Epoch 4 / 199, epoch_mF1= 0.82850
+acc: 0.84589 miou: 0.71093 mf1: 0.82850 iou_0: 0.79070 iou_1: 0.63116 F1_0: 0.88312 F1_1: 0.77388 precision_0: 0.86435 precision_1: 0.80782 recall_0: 0.90272 recall_1: 0.74268 
+
+Begin evaluation（val）...
+Is_training: False. [4,199][1,114], imps: 401.61, est: 23.43h, G_loss: 0.27490, running_mf1: 0.76834
+Is_training: False. Epoch 4 / 199, epoch_mF1= 0.80370
+acc: 0.81565 miou: 0.67457 mf1: 0.80370 iou_0: 0.74237 iou_1: 0.60676 F1_0: 0.85214 F1_1: 0.75526 precision_0: 0.92963 precision_1: 0.66369 recall_0: 0.78657 recall_1: 0.87614 
+
+Lastest model updated. Epoch_acc=0.8037, Historical_best_acc=0.8274 (at epoch 3)
+
+lr: 0.0097512
+Is_training: True. [5,199][1,1200], imps: 496.79, est: 18.84h, G_loss: 0.32280, running_mf1: 0.87460
+Is_training: True. [5,199][1001,1200], imps: 504.22, est: 18.48h, G_loss: 0.29567, running_mf1: 0.87039
+Is_training: True. Epoch 5 / 199, epoch_mF1= 0.83656
+acc: 0.85289 miou: 0.72244 mf1: 0.83656 iou_0: 0.79891 iou_1: 0.64596 F1_0: 0.88822 F1_1: 0.78491 precision_0: 0.87147 precision_1: 0.81505 recall_0: 0.90562 recall_1: 0.75691 
+
+Begin evaluation（val）...
+Is_training: False. [5,199][1,114], imps: 420.32, est: 22.27h, G_loss: 0.37627, running_mf1: 0.83388
+Is_training: False. Epoch 5 / 199, epoch_mF1= 0.80980
+acc: 0.82285 miou: 0.68334 mf1: 0.80980 iou_0: 0.75380 iou_1: 0.61288 F1_0: 0.85962 F1_1: 0.75998 precision_0: 0.92465 precision_1: 0.67840 recall_0: 0.80313 recall_1: 0.86385 
+
+Lastest model updated. Epoch_acc=0.8098, Historical_best_acc=0.8274 (at epoch 3)
+
+lr: 0.0097015
+Is_training: True. [6,199][1,1200], imps: 500.33, est: 18.61h, G_loss: 0.32812, running_mf1: 0.82899
+Is_training: True. [6,199][1001,1200], imps: 506.91, est: 18.29h, G_loss: 0.26585, running_mf1: 0.89005
+Is_training: True. Epoch 6 / 199, epoch_mF1= 0.84213
+acc: 0.85766 miou: 0.73048 mf1: 0.84213 iou_0: 0.80447 iou_1: 0.65649 F1_0: 0.89164 F1_1: 0.79263 precision_0: 0.87633 precision_1: 0.82006 recall_0: 0.90750 recall_1: 0.76697 
+
+Begin evaluation（val）...
+Is_training: False. [6,199][1,114], imps: 434.63, est: 21.42h, G_loss: 0.32786, running_mf1: 0.66820
+Is_training: False. Epoch 6 / 199, epoch_mF1= 0.82668
+acc: 0.83986 miou: 0.70740 mf1: 0.82668 iou_0: 0.77695 iou_1: 0.63785 F1_0: 0.87448 F1_1: 0.77889 precision_0: 0.92903 precision_1: 0.70588 recall_0: 0.82598 recall_1: 0.86874 
+
+Lastest model updated. Epoch_acc=0.8267, Historical_best_acc=0.8274 (at epoch 3)
+
+lr: 0.0096517
+Is_training: True. [7,199][1,1200], imps: 503.63, est: 18.39h, G_loss: 0.39297, running_mf1: 0.76860
+Is_training: True. [7,199][1001,1200], imps: 509.26, est: 18.11h, G_loss: 0.27078, running_mf1: 0.87679
+Is_training: True. Epoch 7 / 199, epoch_mF1= 0.85262
+acc: 0.86685 miou: 0.74588 mf1: 0.85262 iou_0: 0.81558 iou_1: 0.67617 F1_0: 0.89843 F1_1: 0.80681 precision_0: 0.88415 precision_1: 0.83237 recall_0: 0.91317 recall_1: 0.78277 
+
+Begin evaluation（val）...
+Is_training: False. [7,199][1,114], imps: 445.68, est: 20.79h, G_loss: 0.21650, running_mf1: 0.82877
+Is_training: False. Epoch 7 / 199, epoch_mF1= 0.81796
+acc: 0.82928 miou: 0.69449 mf1: 0.81796 iou_0: 0.75958 iou_1: 0.62939 F1_0: 0.86336 F1_1: 0.77255 precision_0: 0.93949 precision_1: 0.68073 recall_0: 0.79865 recall_1: 0.89300 
+
+Lastest model updated. Epoch_acc=0.8180, Historical_best_acc=0.8274 (at epoch 3)
+
+lr: 0.0096020
+Is_training: True. [8,199][1,1200], imps: 506.30, est: 18.20h, G_loss: 0.28657, running_mf1: 0.85947
+Is_training: True. [8,199][1001,1200], imps: 511.01, est: 17.96h, G_loss: 0.32613, running_mf1: 0.80150
+Is_training: True. Epoch 8 / 199, epoch_mF1= 0.85528
+acc: 0.86923 miou: 0.74985 mf1: 0.85528 iou_0: 0.81854 iou_1: 0.68116 F1_0: 0.90022 F1_1: 0.81034 precision_0: 0.88631 precision_1: 0.83524 recall_0: 0.91456 recall_1: 0.78688 
+
+Begin evaluation（val）...
+Is_training: False. [8,199][1,114], imps: 454.25, est: 20.29h, G_loss: 0.23627, running_mf1: 0.83017
+Is_training: False. Epoch 8 / 199, epoch_mF1= 0.80367
+acc: 0.81501 miou: 0.67438 mf1: 0.80367 iou_0: 0.74043 iou_1: 0.60833 F1_0: 0.85086 F1_1: 0.75647 precision_0: 0.93391 precision_1: 0.66056 recall_0: 0.78138 recall_1: 0.88498 
+
+Lastest model updated. Epoch_acc=0.8037, Historical_best_acc=0.8274 (at epoch 3)
+
+lr: 0.0095522
+Is_training: True. [9,199][1,1200], imps: 508.31, est: 18.04h, G_loss: 0.28807, running_mf1: 0.87201
+Is_training: True. [9,199][1001,1200], imps: 512.38, est: 17.81h, G_loss: 0.42681, running_mf1: 0.80245
+Is_training: True. Epoch 9 / 199, epoch_mF1= 0.86310
+acc: 0.87612 miou: 0.76160 mf1: 0.86310 iou_0: 0.82702 iou_1: 0.69618 F1_0: 0.90532 F1_1: 0.82088 precision_0: 0.89255 precision_1: 0.84372 recall_0: 0.91846 recall_1: 0.79925 
+
+Begin evaluation（val）...
+Is_training: False. [9,199][1,114], imps: 461.17, est: 19.88h, G_loss: 0.28713, running_mf1: 0.85301
+Is_training: False. Epoch 9 / 199, epoch_mF1= 0.84664
+acc: 0.86025 miou: 0.73679 mf1: 0.84664 iou_0: 0.80559 iou_1: 0.66798 F1_0: 0.89233 F1_1: 0.80094 precision_0: 0.93012 precision_1: 0.74499 recall_0: 0.85750 recall_1: 0.86598 
+
+Lastest model updated. Epoch_acc=0.8466, Historical_best_acc=0.8274 (at epoch 3)
+
+**********Best model updated!
+
+lr: 0.0095025
+Is_training: True. [10,199][1,1200], imps: 509.92, est: 17.89h, G_loss: 0.25400, running_mf1: 0.86459
+Is_training: True. [10,199][1001,1200], imps: 513.47, est: 17.68h, G_loss: 0.20452, running_mf1: 0.89210
+Is_training: True. Epoch 10 / 199, epoch_mF1= 0.86921
+acc: 0.88168 miou: 0.77094 mf1: 0.86921 iou_0: 0.83418 iou_1: 0.70770 F1_0: 0.90960 F1_1: 0.82883 precision_0: 0.89685 precision_1: 0.85176 recall_0: 0.92271 recall_1: 0.80711 
+
+Begin evaluation（val）...
+Is_training: False. [10,199][1,114], imps: 466.63, est: 19.54h, G_loss: 0.20803, running_mf1: 0.90662
+Is_training: False. Epoch 10 / 199, epoch_mF1= 0.86494
+acc: 0.88053 miou: 0.76490 mf1: 0.86494 iou_0: 0.83625 iou_1: 0.69355 F1_0: 0.91082 F1_1: 0.81905 precision_0: 0.91832 precision_1: 0.80571 recall_0: 0.90345 recall_1: 0.83284 
+
+Lastest model updated. Epoch_acc=0.8649, Historical_best_acc=0.8466 (at epoch 9)
+
+**********Best model updated!
+
+lr: 0.0094527
+Is_training: True. [11,199][1,1200], imps: 511.03, est: 17.75h, G_loss: 0.25989, running_mf1: 0.87162
+Is_training: True. [11,199][1001,1200], imps: 514.23, est: 17.56h, G_loss: 0.16124, running_mf1: 0.92106
+Is_training: True. Epoch 11 / 199, epoch_mF1= 0.87194
+acc: 0.88408 miou: 0.77513 mf1: 0.87194 iou_0: 0.83717 iou_1: 0.71309 F1_0: 0.91137 F1_1: 0.83252 precision_0: 0.89946 precision_1: 0.85388 recall_0: 0.92360 recall_1: 0.81219 
+
+Begin evaluation（val）...
+Is_training: False. [11,199][1,114], imps: 471.36, est: 19.25h, G_loss: 0.19536, running_mf1: 0.84386
+Is_training: False. Epoch 11 / 199, epoch_mF1= 0.84842
+acc: 0.85937 miou: 0.73892 mf1: 0.84842 iou_0: 0.80044 iou_1: 0.67739 F1_0: 0.88916 F1_1: 0.80767 precision_0: 0.95050 precision_1: 0.72633 recall_0: 0.83526 recall_1: 0.90953 
+
+Lastest model updated. Epoch_acc=0.8484, Historical_best_acc=0.8649 (at epoch 10)
+
+lr: 0.0094030
+Is_training: True. [12,199][1,1200], imps: 512.15, est: 17.62h, G_loss: 0.25783, running_mf1: 0.89661
+Is_training: True. [12,199][1001,1200], imps: 515.09, est: 17.44h, G_loss: 0.25898, running_mf1: 0.87838
+Is_training: True. Epoch 12 / 199, epoch_mF1= 0.87851
+acc: 0.88981 miou: 0.78528 mf1: 0.87851 iou_0: 0.84427 iou_1: 0.72630 F1_0: 0.91556 F1_1: 0.84145 precision_0: 0.90563 precision_1: 0.85915 recall_0: 0.92571 recall_1: 0.82447 
+
+Begin evaluation（val）...
+Is_training: False. [12,199][1,114], imps: 475.45, est: 18.98h, G_loss: 0.35266, running_mf1: 0.82420
+Is_training: False. Epoch 12 / 199, epoch_mF1= 0.84879
+acc: 0.86004 miou: 0.73953 mf1: 0.84879 iou_0: 0.80188 iou_1: 0.67718 F1_0: 0.89005 F1_1: 0.80752 precision_0: 0.94800 precision_1: 0.72946 recall_0: 0.83877 recall_1: 0.90429 
+
+Lastest model updated. Epoch_acc=0.8488, Historical_best_acc=0.8649 (at epoch 10)
+
+lr: 0.0093532
+Is_training: True. [13,199][1,1200], imps: 513.16, est: 17.49h, G_loss: 0.26361, running_mf1: 0.84696
+Is_training: True. [13,199][1001,1200], imps: 515.84, est: 17.32h, G_loss: 0.26385, running_mf1: 0.84796
+Is_training: True. Epoch 13 / 199, epoch_mF1= 0.88078
+acc: 0.89186 miou: 0.78884 mf1: 0.88078 iou_0: 0.84694 iou_1: 0.73075 F1_0: 0.91713 F1_1: 0.84443 precision_0: 0.90699 precision_1: 0.86252 recall_0: 0.92749 recall_1: 0.82709 
+
+Begin evaluation（val）...
+Is_training: False. [13,199][1,114], imps: 478.97, est: 18.74h, G_loss: 0.21596, running_mf1: 0.80630
+Is_training: False. Epoch 13 / 199, epoch_mF1= 0.85611
+acc: 0.87017 miou: 0.75113 mf1: 0.85611 iou_0: 0.81998 iou_1: 0.68229 F1_0: 0.90108 F1_1: 0.81114 precision_0: 0.92804 precision_1: 0.76852 recall_0: 0.87565 recall_1: 0.85877 
+
+Lastest model updated. Epoch_acc=0.8561, Historical_best_acc=0.8649 (at epoch 10)
+
+lr: 0.0093035
+Is_training: True. [14,199][1,1200], imps: 514.02, est: 17.37h, G_loss: 0.17682, running_mf1: 0.92679
+Is_training: True. [14,199][1001,1200], imps: 516.45, est: 17.21h, G_loss: 0.23730, running_mf1: 0.89389
+Is_training: True. Epoch 14 / 199, epoch_mF1= 0.88785
+acc: 0.89812 miou: 0.79999 mf1: 0.88785 iou_0: 0.85492 iou_1: 0.74506 F1_0: 0.92179 F1_1: 0.85391 precision_0: 0.91314 precision_1: 0.86928 recall_0: 0.93060 recall_1: 0.83907 
+
+Begin evaluation（val）...
+Is_training: False. [14,199][1,114], imps: 481.99, est: 18.52h, G_loss: 0.24867, running_mf1: 0.85017
+Is_training: False. Epoch 14 / 199, epoch_mF1= 0.87792
+acc: 0.89271 miou: 0.78496 mf1: 0.87792 iou_0: 0.85257 iou_1: 0.71735 F1_0: 0.92042 F1_1: 0.83541 precision_0: 0.92216 precision_1: 0.83217 recall_0: 0.91868 recall_1: 0.83869 
+
+Lastest model updated. Epoch_acc=0.8779, Historical_best_acc=0.8649 (at epoch 10)
+
+**********Best model updated!
+
+lr: 0.0092537
+Is_training: True. [15,199][1,1200], imps: 514.74, est: 17.25h, G_loss: 0.19249, running_mf1: 0.91702
+Is_training: True. [15,199][1001,1200], imps: 517.00, est: 17.10h, G_loss: 0.25054, running_mf1: 0.86729
+Is_training: True. Epoch 15 / 199, epoch_mF1= 0.89083
+acc: 0.90076 miou: 0.80474 mf1: 0.89083 iou_0: 0.85831 iou_1: 0.75117 F1_0: 0.92375 F1_1: 0.85791 precision_0: 0.91541 precision_1: 0.87273 recall_0: 0.93225 recall_1: 0.84358 
+
+Begin evaluation（val）...
+Is_training: False. [15,199][1,114], imps: 484.66, est: 18.32h, G_loss: 0.36758, running_mf1: 0.83476
+Is_training: False. Epoch 15 / 199, epoch_mF1= 0.87414
+acc: 0.88849 miou: 0.77896 mf1: 0.87414 iou_0: 0.84610 iou_1: 0.71182 F1_0: 0.91663 F1_1: 0.83165 precision_0: 0.92568 precision_1: 0.81556 recall_0: 0.90776 recall_1: 0.84839 
+
+Lastest model updated. Epoch_acc=0.8741, Historical_best_acc=0.8779 (at epoch 14)
+
+lr: 0.0092040
+Is_training: True. [16,199][1,1200], imps: 515.40, est: 17.14h, G_loss: 0.18300, running_mf1: 0.92159
+Is_training: True. [16,199][1001,1200], imps: 517.47, est: 16.99h, G_loss: 0.14437, running_mf1: 0.93918
+Is_training: True. Epoch 16 / 199, epoch_mF1= 0.89717
+acc: 0.90643 miou: 0.81494 mf1: 0.89717 iou_0: 0.86573 iou_1: 0.76416 F1_0: 0.92803 F1_1: 0.86631 precision_0: 0.92105 precision_1: 0.87870 recall_0: 0.93512 recall_1: 0.85428 
+
+Begin evaluation（val）...
+Is_training: False. [16,199][1,114], imps: 486.99, est: 18.14h, G_loss: 0.31470, running_mf1: 0.91191
+Is_training: False. Epoch 16 / 199, epoch_mF1= 0.86131
+acc: 0.87355 miou: 0.75870 mf1: 0.86131 iou_0: 0.82233 iou_1: 0.69507 F1_0: 0.90251 F1_1: 0.82011 precision_0: 0.94143 precision_1: 0.76198 recall_0: 0.86667 recall_1: 0.88785 
+
+Lastest model updated. Epoch_acc=0.8613, Historical_best_acc=0.8779 (at epoch 14)
+
+lr: 0.0091542
+Is_training: True. [17,199][1,1200], imps: 515.95, est: 17.02h, G_loss: 0.22824, running_mf1: 0.89284
+Is_training: True. [17,199][1001,1200], imps: 517.90, est: 16.88h, G_loss: 0.16387, running_mf1: 0.92918
+Is_training: True. Epoch 17 / 199, epoch_mF1= 0.89821
+acc: 0.90735 miou: 0.81662 mf1: 0.89821 iou_0: 0.86691 iou_1: 0.76634 F1_0: 0.92871 F1_1: 0.86771 precision_0: 0.92191 precision_1: 0.87975 recall_0: 0.93561 recall_1: 0.85600 
+
+Begin evaluation（val）...
+Is_training: False. [17,199][1,114], imps: 489.09, est: 17.96h, G_loss: 0.30659, running_mf1: 0.87591
+Is_training: False. Epoch 17 / 199, epoch_mF1= 0.87326
+acc: 0.88492 miou: 0.77710 mf1: 0.87326 iou_0: 0.83774 iou_1: 0.71645 F1_0: 0.91171 F1_1: 0.83481 precision_0: 0.94604 precision_1: 0.78173 recall_0: 0.87978 recall_1: 0.89561 
+
+Lastest model updated. Epoch_acc=0.8733, Historical_best_acc=0.8779 (at epoch 14)
+
+lr: 0.0091045
+Is_training: True. [18,199][1,1200], imps: 516.46, est: 16.92h, G_loss: 0.19432, running_mf1: 0.91210
+Is_training: True. [18,199][1001,1200], imps: 518.28, est: 16.78h, G_loss: 0.15120, running_mf1: 0.93659
+Is_training: True. Epoch 18 / 199, epoch_mF1= 0.90616
+acc: 0.91449 miou: 0.82961 mf1: 0.90616 iou_0: 0.87639 iou_1: 0.78284 F1_0: 0.93412 F1_1: 0.87819 precision_0: 0.92838 precision_1: 0.88836 recall_0: 0.93994 recall_1: 0.86826 
+
+Begin evaluation（val）...
+Is_training: False. [18,199][1,114], imps: 490.96, est: 17.79h, G_loss: 0.19305, running_mf1: 0.77957
+Is_training: False. Epoch 18 / 199, epoch_mF1= 0.88725
+acc: 0.89988 miou: 0.79942 mf1: 0.88725 iou_0: 0.86044 iou_1: 0.73841 F1_0: 0.92498 F1_1: 0.84952 precision_0: 0.93622 precision_1: 0.82955 recall_0: 0.91401 recall_1: 0.87048 
+
+Lastest model updated. Epoch_acc=0.8873, Historical_best_acc=0.8779 (at epoch 14)
+
+**********Best model updated!
+
+lr: 0.0090547
+Is_training: True. [19,199][1,1200], imps: 516.90, est: 16.81h, G_loss: 0.14674, running_mf1: 0.91322
+Is_training: True. [19,199][1001,1200], imps: 518.61, est: 16.68h, G_loss: 0.31577, running_mf1: 0.80694
+Is_training: True. Epoch 19 / 199, epoch_mF1= 0.90618
+acc: 0.91456 miou: 0.82966 mf1: 0.90618 iou_0: 0.87656 iou_1: 0.78276 F1_0: 0.93422 F1_1: 0.87814 precision_0: 0.92819 precision_1: 0.88884 recall_0: 0.94033 recall_1: 0.86769 
+
+Begin evaluation（val）...
+Is_training: False. [19,199][1,114], imps: 492.63, est: 17.64h, G_loss: 0.16143, running_mf1: 0.90972
+Is_training: False. Epoch 19 / 199, epoch_mF1= 0.89854
+acc: 0.90855 miou: 0.81729 mf1: 0.89854 iou_0: 0.86988 iou_1: 0.76471 F1_0: 0.93041 F1_1: 0.86667 precision_0: 0.95703 precision_1: 0.82282 recall_0: 0.90523 recall_1: 0.91545 
+
+Lastest model updated. Epoch_acc=0.8985, Historical_best_acc=0.8873 (at epoch 18)
+
+**********Best model updated!
+
+lr: 0.0090050
+Is_training: True. [20,199][1,1200], imps: 517.29, est: 16.70h, G_loss: 0.17943, running_mf1: 0.92182
+Is_training: True. [20,199][1001,1200], imps: 518.90, est: 16.57h, G_loss: 0.20518, running_mf1: 0.90819
+Is_training: True. Epoch 20 / 199, epoch_mF1= 0.91019
+acc: 0.91807 miou: 0.83628 mf1: 0.91019 iou_0: 0.88111 iou_1: 0.79144 F1_0: 0.93680 F1_1: 0.88358 precision_0: 0.93247 precision_1: 0.89120 recall_0: 0.94117 recall_1: 0.87609 
+
+Begin evaluation（val）...
+Is_training: False. [20,199][1,114], imps: 494.14, est: 17.48h, G_loss: 0.24129, running_mf1: 0.88758
+Is_training: False. Epoch 20 / 199, epoch_mF1= 0.89017
+acc: 0.90180 miou: 0.80395 mf1: 0.89017 iou_0: 0.86205 iou_1: 0.74584 F1_0: 0.92592 F1_1: 0.85442 precision_0: 0.94387 precision_1: 0.82364 recall_0: 0.90864 recall_1: 0.88759 
+
+Lastest model updated. Epoch_acc=0.8902, Historical_best_acc=0.8985 (at epoch 19)
+
+lr: 0.0089552
+Is_training: True. [21,199][1,1200], imps: 517.65, est: 16.60h, G_loss: 0.14168, running_mf1: 0.92994
+Is_training: True. [21,199][1001,1200], imps: 519.21, est: 16.47h, G_loss: 0.15598, running_mf1: 0.91973
+Is_training: True. Epoch 21 / 199, epoch_mF1= 0.91432
+acc: 0.92181 miou: 0.84317 mf1: 0.91432 iou_0: 0.88619 iou_1: 0.80015 F1_0: 0.93966 F1_1: 0.88898 precision_0: 0.93560 precision_1: 0.89614 recall_0: 0.94376 recall_1: 0.88194 
+
+Begin evaluation（val）...
+Is_training: False. [21,199][1,114], imps: 495.57, est: 17.34h, G_loss: 0.12551, running_mf1: 0.83609
+Is_training: False. Epoch 21 / 199, epoch_mF1= 0.90371
+acc: 0.91411 miou: 0.82586 mf1: 0.90371 iou_0: 0.87856 iou_1: 0.77316 F1_0: 0.93536 F1_1: 0.87207 precision_0: 0.95113 precision_1: 0.84436 recall_0: 0.92010 recall_1: 0.90166 
+
+Lastest model updated. Epoch_acc=0.9037, Historical_best_acc=0.8985 (at epoch 19)
+
+**********Best model updated!
+
+lr: 0.0089055
+Is_training: True. [22,199][1,1200], imps: 518.02, est: 16.49h, G_loss: 0.14266, running_mf1: 0.93240
+Is_training: True. [22,199][1001,1200], imps: 519.47, est: 16.37h, G_loss: 0.30441, running_mf1: 0.86975
+Is_training: True. Epoch 22 / 199, epoch_mF1= 0.91645
+acc: 0.92378 miou: 0.84675 mf1: 0.91645 iou_0: 0.88893 iou_1: 0.80457 F1_0: 0.94120 F1_1: 0.89170 precision_0: 0.93750 precision_1: 0.89822 recall_0: 0.94492 recall_1: 0.88528 
+
+Begin evaluation（val）...
+Is_training: False. [22,199][1,114], imps: 496.85, est: 17.20h, G_loss: 0.15482, running_mf1: 0.91786
+Is_training: False. Epoch 22 / 199, epoch_mF1= 0.89775
+acc: 0.90997 miou: 0.81634 mf1: 0.89775 iou_0: 0.87459 iou_1: 0.75809 F1_0: 0.93310 F1_1: 0.86240 precision_0: 0.93655 precision_1: 0.85592 recall_0: 0.92968 recall_1: 0.86898 
+
+Lastest model updated. Epoch_acc=0.8978, Historical_best_acc=0.9037 (at epoch 21)
+
+lr: 0.0088557
+Is_training: True. [23,199][1,1200], imps: 518.33, est: 16.39h, G_loss: 0.19223, running_mf1: 0.90568
+Is_training: True. [23,199][1001,1200], imps: 519.73, est: 16.27h, G_loss: 0.25335, running_mf1: 0.89091
+Is_training: True. Epoch 23 / 199, epoch_mF1= 0.91978
+acc: 0.92673 miou: 0.85236 mf1: 0.91978 iou_0: 0.89286 iou_1: 0.81186 F1_0: 0.94340 F1_1: 0.89616 precision_0: 0.94043 precision_1: 0.90139 recall_0: 0.94639 recall_1: 0.89099 
+
+Begin evaluation（val）...
+Is_training: False. [23,199][1,114], imps: 498.03, est: 17.06h, G_loss: 0.14793, running_mf1: 0.93673
+Is_training: False. Epoch 23 / 199, epoch_mF1= 0.90434
+acc: 0.91510 miou: 0.82695 mf1: 0.90434 iou_0: 0.88044 iou_1: 0.77347 F1_0: 0.93642 F1_1: 0.87227 precision_0: 0.94732 precision_1: 0.85256 recall_0: 0.92576 recall_1: 0.89291 
+
+Lastest model updated. Epoch_acc=0.9043, Historical_best_acc=0.9037 (at epoch 21)
+
+**********Best model updated!
+
+lr: 0.0088060
+Is_training: True. [24,199][1,1200], imps: 518.62, est: 16.29h, G_loss: 0.15583, running_mf1: 0.93401
+Is_training: True. [24,199][1001,1200], imps: 519.93, est: 16.17h, G_loss: 0.18028, running_mf1: 0.91457
+Is_training: True. Epoch 24 / 199, epoch_mF1= 0.92290
+acc: 0.92962 miou: 0.85767 mf1: 0.92290 iou_0: 0.89693 iou_1: 0.81841 F1_0: 0.94566 F1_1: 0.90014 precision_0: 0.94215 precision_1: 0.90635 recall_0: 0.94920 recall_1: 0.89401 
+
+Begin evaluation（val）...
+Is_training: False. [24,199][1,114], imps: 499.10, est: 16.93h, G_loss: 0.14912, running_mf1: 0.92436
+Is_training: False. Epoch 24 / 199, epoch_mF1= 0.90866
+acc: 0.91796 miou: 0.83391 mf1: 0.90866 iou_0: 0.88291 iou_1: 0.78492 F1_0: 0.93781 F1_1: 0.87950 precision_0: 0.96074 precision_1: 0.84063 recall_0: 0.91596 recall_1: 0.92214 
+
+Lastest model updated. Epoch_acc=0.9087, Historical_best_acc=0.9043 (at epoch 23)
+
+**********Best model updated!
+
+lr: 0.0087562
+Is_training: True. [25,199][1,1200], imps: 518.88, est: 16.19h, G_loss: 0.08983, running_mf1: 0.96535
+Is_training: True. [25,199][1001,1200], imps: 520.14, est: 16.07h, G_loss: 0.18000, running_mf1: 0.91835
+Is_training: True. Epoch 25 / 199, epoch_mF1= 0.92344
+acc: 0.93008 miou: 0.85858 mf1: 0.92344 iou_0: 0.89752 iou_1: 0.81964 F1_0: 0.94599 F1_1: 0.90088 precision_0: 0.94308 precision_1: 0.90602 recall_0: 0.94892 recall_1: 0.89580 
+
+Begin evaluation（val）...
+Is_training: False. [25,199][1,114], imps: 500.09, est: 16.80h, G_loss: 0.19231, running_mf1: 0.91536
+Is_training: False. Epoch 25 / 199, epoch_mF1= 0.89542
+acc: 0.90614 miou: 0.81231 mf1: 0.89542 iou_0: 0.86725 iou_1: 0.75736 F1_0: 0.92891 F1_1: 0.86193 precision_0: 0.95084 precision_1: 0.82498 recall_0: 0.90797 recall_1: 0.90235 
+
+Lastest model updated. Epoch_acc=0.8954, Historical_best_acc=0.9087 (at epoch 24)
+
+lr: 0.0087065
+Is_training: True. [26,199][1,1200], imps: 519.12, est: 16.09h, G_loss: 0.18245, running_mf1: 0.91802
+Is_training: True. [26,199][1001,1200], imps: 520.35, est: 15.97h, G_loss: 0.20721, running_mf1: 0.91516
+Is_training: True. Epoch 26 / 199, epoch_mF1= 0.92725
+acc: 0.93353 miou: 0.86510 mf1: 0.92725 iou_0: 0.90228 iou_1: 0.82792 F1_0: 0.94863 F1_1: 0.90586 precision_0: 0.94577 precision_1: 0.91091 recall_0: 0.95151 recall_1: 0.90086 
+
+Begin evaluation（val）...
+Is_training: False. [26,199][1,114], imps: 501.04, est: 16.67h, G_loss: 0.15403, running_mf1: 0.87246
+Is_training: False. Epoch 26 / 199, epoch_mF1= 0.90958
+acc: 0.92135 miou: 0.83580 mf1: 0.90958 iou_0: 0.89072 iou_1: 0.78089 F1_0: 0.94220 F1_1: 0.87697 precision_0: 0.93528 precision_1: 0.89099 recall_0: 0.94922 recall_1: 0.86338 
+
+Lastest model updated. Epoch_acc=0.9096, Historical_best_acc=0.9087 (at epoch 24)
+
+**********Best model updated!
+
+lr: 0.0086567
+Is_training: True. [27,199][1,1200], imps: 519.37, est: 15.99h, G_loss: 0.13175, running_mf1: 0.94059
+Is_training: True. [27,199][1001,1200], imps: 520.51, est: 15.88h, G_loss: 0.10587, running_mf1: 0.95807
+Is_training: True. Epoch 27 / 199, epoch_mF1= 0.92907
+acc: 0.93517 miou: 0.86824 mf1: 0.92907 iou_0: 0.90452 iou_1: 0.83196 F1_0: 0.94987 F1_1: 0.90827 precision_0: 0.94714 precision_1: 0.91309 recall_0: 0.95261 recall_1: 0.90351 
+
+Begin evaluation（val）...
+Is_training: False. [27,199][1,114], imps: 501.88, est: 16.55h, G_loss: 0.24785, running_mf1: 0.92416
+Is_training: False. Epoch 27 / 199, epoch_mF1= 0.88517
+acc: 0.89458 miou: 0.79555 mf1: 0.88517 iou_0: 0.84851 iou_1: 0.74260 F1_0: 0.91805 F1_1: 0.85229 precision_0: 0.96640 precision_1: 0.78179 recall_0: 0.87430 recall_1: 0.93676 
+
+Lastest model updated. Epoch_acc=0.8852, Historical_best_acc=0.9096 (at epoch 26)
+
+lr: 0.0086070
+Is_training: True. [28,199][1,1200], imps: 519.56, est: 15.89h, G_loss: 0.20285, running_mf1: 0.91071
+Is_training: True. [28,199][1001,1200], imps: 520.66, est: 15.78h, G_loss: 0.14373, running_mf1: 0.94237
+Is_training: True. Epoch 28 / 199, epoch_mF1= 0.93155
+acc: 0.93744 miou: 0.87253 mf1: 0.93155 iou_0: 0.90772 iou_1: 0.83734 F1_0: 0.95163 F1_1: 0.91147 precision_0: 0.94948 precision_1: 0.91526 recall_0: 0.95379 recall_1: 0.90771 
+
+Begin evaluation（val）...
+Is_training: False. [28,199][1,114], imps: 502.66, est: 16.42h, G_loss: 0.17084, running_mf1: 0.77112
+Is_training: False. Epoch 28 / 199, epoch_mF1= 0.89403
+acc: 0.90459 miou: 0.81002 mf1: 0.89403 iou_0: 0.86478 iou_1: 0.75526 F1_0: 0.92749 F1_1: 0.86057 precision_0: 0.95279 precision_1: 0.81877 recall_0: 0.90350 recall_1: 0.90687 
+
+Lastest model updated. Epoch_acc=0.8940, Historical_best_acc=0.9096 (at epoch 26)
+
+lr: 0.0085572
+Is_training: True. [29,199][1,1200], imps: 519.74, est: 15.79h, G_loss: 0.15175, running_mf1: 0.92332
+Is_training: True. [29,199][1001,1200], imps: 520.81, est: 15.68h, G_loss: 0.11941, running_mf1: 0.94926
+Is_training: True. Epoch 29 / 199, epoch_mF1= 0.93197
+acc: 0.93781 miou: 0.87326 mf1: 0.93197 iou_0: 0.90823 iou_1: 0.83828 F1_0: 0.95191 F1_1: 0.91202 precision_0: 0.94975 precision_1: 0.91584 recall_0: 0.95409 recall_1: 0.90824 
+
+Begin evaluation（val）...
+Is_training: False. [29,199][1,114], imps: 503.40, est: 16.30h, G_loss: 0.17443, running_mf1: 0.91347
+Is_training: False. Epoch 29 / 199, epoch_mF1= 0.91229
+acc: 0.92063 miou: 0.83987 mf1: 0.91229 iou_0: 0.88562 iou_1: 0.79412 F1_0: 0.93934 F1_1: 0.88525 precision_0: 0.97073 precision_1: 0.83422 recall_0: 0.90991 recall_1: 0.94293 
+
+Lastest model updated. Epoch_acc=0.9123, Historical_best_acc=0.9096 (at epoch 26)
+
+**********Best model updated!
+
+lr: 0.0085075
+Is_training: True. [30,199][1,1200], imps: 519.91, est: 15.69h, G_loss: 0.16093, running_mf1: 0.91379
+Is_training: True. [30,199][1001,1200], imps: 520.93, est: 15.59h, G_loss: 0.26896, running_mf1: 0.87454
+Is_training: True. Epoch 30 / 199, epoch_mF1= 0.93241
+acc: 0.93823 miou: 0.87403 mf1: 0.93241 iou_0: 0.90883 iou_1: 0.83923 F1_0: 0.95224 F1_1: 0.91259 precision_0: 0.94995 precision_1: 0.91662 recall_0: 0.95453 recall_1: 0.90859 
+
+Begin evaluation（val）...
+Is_training: False. [30,199][1,114], imps: 504.09, est: 16.19h, G_loss: 0.13202, running_mf1: 0.94255
+Is_training: False. Epoch 30 / 199, epoch_mF1= 0.90665
+acc: 0.91521 miou: 0.83046 mf1: 0.90665 iou_0: 0.87780 iou_1: 0.78312 F1_0: 0.93492 F1_1: 0.87837 precision_0: 0.97050 precision_1: 0.82205 recall_0: 0.90187 recall_1: 0.94297 
+
+Lastest model updated. Epoch_acc=0.9066, Historical_best_acc=0.9123 (at epoch 29)
+
+lr: 0.0084577
+Is_training: True. [31,199][1,1200], imps: 520.07, est: 15.60h, G_loss: 0.16672, running_mf1: 0.91656
+Is_training: True. [31,199][1001,1200], imps: 521.05, est: 15.49h, G_loss: 0.11673, running_mf1: 0.95435
+Is_training: True. Epoch 31 / 199, epoch_mF1= 0.93718
+acc: 0.94256 miou: 0.88234 mf1: 0.93718 iou_0: 0.91492 iou_1: 0.84977 F1_0: 0.95557 F1_1: 0.91879 precision_0: 0.95359 precision_1: 0.92228 recall_0: 0.95755 recall_1: 0.91532 
+
+Begin evaluation（val）...
+Is_training: False. [31,199][1,114], imps: 504.73, est: 16.07h, G_loss: 0.08098, running_mf1: 0.91719
+Is_training: False. Epoch 31 / 199, epoch_mF1= 0.91553
+acc: 0.92435 miou: 0.84539 mf1: 0.91553 iou_0: 0.89182 iou_1: 0.79896 F1_0: 0.94282 F1_1: 0.88824 precision_0: 0.96294 precision_1: 0.85340 recall_0: 0.92352 recall_1: 0.92606 
+
+Lastest model updated. Epoch_acc=0.9155, Historical_best_acc=0.9123 (at epoch 29)
+
+**********Best model updated!
+
+lr: 0.0084080
+Is_training: True. [32,199][1,1200], imps: 520.21, est: 15.50h, G_loss: 0.08935, running_mf1: 0.95780
+Is_training: True. [32,199][1001,1200], imps: 521.17, est: 15.40h, G_loss: 0.13624, running_mf1: 0.92461
+Is_training: True. Epoch 32 / 199, epoch_mF1= 0.93847
+acc: 0.94376 miou: 0.88462 mf1: 0.93847 iou_0: 0.91664 iou_1: 0.85261 F1_0: 0.95651 F1_1: 0.92044 precision_0: 0.95491 precision_1: 0.92327 recall_0: 0.95811 recall_1: 0.91764 
+
+Begin evaluation（val）...
+Is_training: False. [32,199][1,114], imps: 505.34, est: 15.96h, G_loss: 0.22426, running_mf1: 0.84788
+Is_training: False. Epoch 32 / 199, epoch_mF1= 0.90318
+acc: 0.91197 miou: 0.82475 mf1: 0.90318 iou_0: 0.87327 iou_1: 0.77622 F1_0: 0.93235 F1_1: 0.87401 precision_0: 0.96914 precision_1: 0.81630 recall_0: 0.89825 recall_1: 0.94051 
+
+Lastest model updated. Epoch_acc=0.9032, Historical_best_acc=0.9155 (at epoch 31)
+
+lr: 0.0083582
+Is_training: True. [33,199][1,1200], imps: 520.36, est: 15.40h, G_loss: 0.14382, running_mf1: 0.94141
+Is_training: True. [33,199][1001,1200], imps: 521.25, est: 15.30h, G_loss: 0.14527, running_mf1: 0.93015
+Is_training: True. Epoch 33 / 199, epoch_mF1= 0.93349
+acc: 0.93920 miou: 0.87590 mf1: 0.93349 iou_0: 0.91018 iou_1: 0.84161 F1_0: 0.95298 F1_1: 0.91399 precision_0: 0.95069 precision_1: 0.91803 recall_0: 0.95528 recall_1: 0.90999 
+
+Begin evaluation（val）...
+Is_training: False. [33,199][1,114], imps: 505.88, est: 15.85h, G_loss: 0.21433, running_mf1: 0.92399
+Is_training: False. Epoch 33 / 199, epoch_mF1= 0.88785
+acc: 0.89696 miou: 0.79980 mf1: 0.88785 iou_0: 0.85154 iou_1: 0.74807 F1_0: 0.91982 F1_1: 0.85588 precision_0: 0.96932 precision_1: 0.78392 recall_0: 0.87513 recall_1: 0.94238 
+
+Lastest model updated. Epoch_acc=0.8878, Historical_best_acc=0.9155 (at epoch 31)
+
+lr: 0.0083085
+Is_training: True. [34,199][1,1200], imps: 520.46, est: 15.31h, G_loss: 0.16994, running_mf1: 0.93289
+Is_training: True. [34,199][1001,1200], imps: 521.36, est: 15.21h, G_loss: 0.06912, running_mf1: 0.95316
+Is_training: True. Epoch 34 / 199, epoch_mF1= 0.94186
+acc: 0.94684 miou: 0.89060 mf1: 0.94186 iou_0: 0.92100 iou_1: 0.86020 F1_0: 0.95888 F1_1: 0.92485 precision_0: 0.95737 precision_1: 0.92752 recall_0: 0.96039 recall_1: 0.92218 
+
+Begin evaluation（val）...
+Is_training: False. [34,199][1,114], imps: 506.43, est: 15.73h, G_loss: 0.16356, running_mf1: 0.94124
+Is_training: False. Epoch 34 / 199, epoch_mF1= 0.93458
+acc: 0.94222 miou: 0.87803 mf1: 0.93458 iou_0: 0.91742 iou_1: 0.83863 F1_0: 0.95693 F1_1: 0.91224 precision_0: 0.96343 precision_1: 0.89987 recall_0: 0.95052 recall_1: 0.92495 
+
+Lastest model updated. Epoch_acc=0.9346, Historical_best_acc=0.9155 (at epoch 31)
+
+**********Best model updated!
+
+lr: 0.0082587
+Is_training: True. [35,199][1,1200], imps: 520.59, est: 15.21h, G_loss: 0.06189, running_mf1: 0.96169
+Is_training: True. [35,199][1001,1200], imps: 521.45, est: 15.11h, G_loss: 0.13192, running_mf1: 0.94459
+Is_training: True. Epoch 35 / 199, epoch_mF1= 0.94310
+acc: 0.94799 miou: 0.89279 mf1: 0.94310 iou_0: 0.92269 iou_1: 0.86290 F1_0: 0.95979 F1_1: 0.92640 precision_0: 0.95782 precision_1: 0.92990 recall_0: 0.96176 recall_1: 0.92293 
+
+Begin evaluation（val）...
+Is_training: False. [35,199][1,114], imps: 506.93, est: 15.62h, G_loss: 0.07783, running_mf1: 0.93771
+Is_training: False. Epoch 35 / 199, epoch_mF1= 0.91373
+acc: 0.92184 miou: 0.84225 mf1: 0.91373 iou_0: 0.88713 iou_1: 0.79737 F1_0: 0.94019 F1_1: 0.88727 precision_0: 0.97293 precision_1: 0.83435 recall_0: 0.90958 recall_1: 0.94735 
+
+Lastest model updated. Epoch_acc=0.9137, Historical_best_acc=0.9346 (at epoch 34)
+
+lr: 0.0082090
+Is_training: True. [36,199][1,1200], imps: 520.70, est: 15.12h, G_loss: 0.10288, running_mf1: 0.96006
+Is_training: True. [36,199][1001,1200], imps: 521.55, est: 15.02h, G_loss: 0.10936, running_mf1: 0.94813
+Is_training: True. Epoch 36 / 199, epoch_mF1= 0.94275
+acc: 0.94763 miou: 0.89217 mf1: 0.94275 iou_0: 0.92210 iou_1: 0.86224 F1_0: 0.95947 F1_1: 0.92602 precision_0: 0.95798 precision_1: 0.92867 recall_0: 0.96098 recall_1: 0.92339 
+
+Begin evaluation（val）...
+Is_training: False. [36,199][1,114], imps: 507.41, est: 15.51h, G_loss: 0.10340, running_mf1: 0.93219
+Is_training: False. Epoch 36 / 199, epoch_mF1= 0.92721
+acc: 0.93494 miou: 0.86520 mf1: 0.92721 iou_0: 0.90644 iou_1: 0.82397 F1_0: 0.95093 F1_1: 0.90349 precision_0: 0.96908 precision_1: 0.87138 recall_0: 0.93344 recall_1: 0.93805 
+
+Lastest model updated. Epoch_acc=0.9272, Historical_best_acc=0.9346 (at epoch 34)
+
+lr: 0.0081592
+Is_training: True. [37,199][1,1200], imps: 520.82, est: 15.02h, G_loss: 0.10141, running_mf1: 0.95832
+Is_training: True. [37,199][1001,1200], imps: 521.63, est: 14.92h, G_loss: 0.19378, running_mf1: 0.91473
+Is_training: True. Epoch 37 / 199, epoch_mF1= 0.94340
+acc: 0.94826 miou: 0.89333 mf1: 0.94340 iou_0: 0.92305 iou_1: 0.86360 F1_0: 0.95999 F1_1: 0.92681 precision_0: 0.95824 precision_1: 0.92991 recall_0: 0.96174 recall_1: 0.92373 
+
+Begin evaluation（val）...
+Is_training: False. [37,199][1,114], imps: 507.87, est: 15.41h, G_loss: 0.09249, running_mf1: 0.91052
+Is_training: False. Epoch 37 / 199, epoch_mF1= 0.92462
+acc: 0.93353 miou: 0.86089 mf1: 0.92462 iou_0: 0.90574 iou_1: 0.81603 F1_0: 0.95054 F1_1: 0.89870 precision_0: 0.95538 precision_1: 0.88946 recall_0: 0.94575 recall_1: 0.90812 
+
+Lastest model updated. Epoch_acc=0.9246, Historical_best_acc=0.9346 (at epoch 34)
+
+lr: 0.0081095
+Is_training: True. [38,199][1,1200], imps: 520.92, est: 14.93h, G_loss: 0.08658, running_mf1: 0.96048
+Is_training: True. [38,199][1001,1200], imps: 521.71, est: 14.83h, G_loss: 0.15326, running_mf1: 0.94205
+Is_training: True. Epoch 38 / 199, epoch_mF1= 0.93810
+acc: 0.94342 miou: 0.88397 mf1: 0.93810 iou_0: 0.91616 iou_1: 0.85178 F1_0: 0.95624 F1_1: 0.91996 precision_0: 0.95443 precision_1: 0.92317 recall_0: 0.95806 recall_1: 0.91678 
+
+Begin evaluation（val）...
+Is_training: False. [38,199][1,114], imps: 508.30, est: 15.30h, G_loss: 0.08020, running_mf1: 0.89936
+Is_training: False. Epoch 38 / 199, epoch_mF1= 0.90077
+acc: 0.90932 miou: 0.82074 mf1: 0.90077 iou_0: 0.86897 iou_1: 0.77251 F1_0: 0.92989 F1_1: 0.87165 precision_0: 0.97294 precision_1: 0.80634 recall_0: 0.89049 recall_1: 0.94848 
+
+Lastest model updated. Epoch_acc=0.9008, Historical_best_acc=0.9346 (at epoch 34)
+
+lr: 0.0080597
+Is_training: True. [39,199][1,1200], imps: 521.03, est: 14.83h, G_loss: 0.19261, running_mf1: 0.92880
+Is_training: True. [39,199][1001,1200], imps: 521.80, est: 14.73h, G_loss: 0.15772, running_mf1: 0.92678
+Is_training: True. Epoch 39 / 199, epoch_mF1= 0.94620
+acc: 0.95079 miou: 0.89831 mf1: 0.94620 iou_0: 0.92662 iou_1: 0.87000 F1_0: 0.96191 F1_1: 0.93048 precision_0: 0.96066 precision_1: 0.93270 recall_0: 0.96317 recall_1: 0.92828 
+
+Begin evaluation（val）...
+Is_training: False. [39,199][1,114], imps: 508.72, est: 15.19h, G_loss: 0.11666, running_mf1: 0.93410
+Is_training: False. Epoch 39 / 199, epoch_mF1= 0.92850
+acc: 0.93641 miou: 0.86746 mf1: 0.92850 iou_0: 0.90892 iou_1: 0.82599 F1_0: 0.95229 F1_1: 0.90470 precision_0: 0.96527 precision_1: 0.88103 recall_0: 0.93965 recall_1: 0.92968 
+
+Lastest model updated. Epoch_acc=0.9285, Historical_best_acc=0.9346 (at epoch 34)
+
+lr: 0.0080100
+Is_training: True. [40,199][1,1200], imps: 521.13, est: 14.74h, G_loss: 0.13058, running_mf1: 0.92169
+Is_training: True. [40,199][1001,1200], imps: 521.88, est: 14.64h, G_loss: 0.14277, running_mf1: 0.94866
+Is_training: True. Epoch 40 / 199, epoch_mF1= 0.94511
+acc: 0.94983 miou: 0.89638 mf1: 0.94511 iou_0: 0.92529 iou_1: 0.86747 F1_0: 0.96120 F1_1: 0.92903 precision_0: 0.95932 precision_1: 0.93236 recall_0: 0.96308 recall_1: 0.92572 
+
+Begin evaluation（val）...
+Is_training: False. [40,199][1,114], imps: 509.11, est: 15.09h, G_loss: 0.16751, running_mf1: 0.92440
+Is_training: False. Epoch 40 / 199, epoch_mF1= 0.92368
+acc: 0.93189 miou: 0.85919 mf1: 0.92368 iou_0: 0.90244 iou_1: 0.81594 F1_0: 0.94872 F1_1: 0.89864 precision_0: 0.96516 precision_1: 0.86937 recall_0: 0.93282 recall_1: 0.92996 
+
+Lastest model updated. Epoch_acc=0.9237, Historical_best_acc=0.9346 (at epoch 34)
+
+lr: 0.0079602
+Is_training: True. [41,199][1,1200], imps: 521.22, est: 14.64h, G_loss: 0.10122, running_mf1: 0.95664
+Is_training: True. [41,199][1001,1200], imps: 521.95, est: 14.55h, G_loss: 0.15768, running_mf1: 0.93439
+Is_training: True. Epoch 41 / 199, epoch_mF1= 0.94710
+acc: 0.95162 miou: 0.89992 mf1: 0.94710 iou_0: 0.92784 iou_1: 0.87200 F1_0: 0.96257 F1_1: 0.93163 precision_0: 0.96133 precision_1: 0.93382 recall_0: 0.96381 recall_1: 0.92945 
+
+Begin evaluation（val）...
+Is_training: False. [41,199][1,114], imps: 509.49, est: 14.98h, G_loss: 0.08393, running_mf1: 0.92419
+Is_training: False. Epoch 41 / 199, epoch_mF1= 0.92266
+acc: 0.93078 miou: 0.85743 mf1: 0.92266 iou_0: 0.90063 iou_1: 0.81423 F1_0: 0.94772 F1_1: 0.89761 precision_0: 0.96722 precision_1: 0.86351 recall_0: 0.92899 recall_1: 0.93451 
+
+Lastest model updated. Epoch_acc=0.9227, Historical_best_acc=0.9346 (at epoch 34)
+
+lr: 0.0079104
+Is_training: True. [42,199][1,1200], imps: 521.31, est: 14.55h, G_loss: 0.11574, running_mf1: 0.94916
+Is_training: True. [42,199][1001,1200], imps: 522.03, est: 14.45h, G_loss: 0.10820, running_mf1: 0.95558
+Is_training: True. Epoch 42 / 199, epoch_mF1= 0.94873
+acc: 0.95312 miou: 0.90285 mf1: 0.94873 iou_0: 0.93001 iou_1: 0.87568 F1_0: 0.96374 F1_1: 0.93372 precision_0: 0.96219 precision_1: 0.93648 recall_0: 0.96529 recall_1: 0.93098 
+
+Begin evaluation（val）...
+Is_training: False. [42,199][1,114], imps: 509.85, est: 14.87h, G_loss: 0.07836, running_mf1: 0.92432
+Is_training: False. Epoch 42 / 199, epoch_mF1= 0.93138
+acc: 0.93965 miou: 0.87250 mf1: 0.93138 iou_0: 0.91426 iou_1: 0.83075 F1_0: 0.95521 F1_1: 0.90755 precision_0: 0.95763 precision_1: 0.90283 recall_0: 0.95280 recall_1: 0.91232 
+
+Lastest model updated. Epoch_acc=0.9314, Historical_best_acc=0.9346 (at epoch 34)
+
+lr: 0.0078607
+Is_training: True. [43,199][1,1200], imps: 521.39, est: 14.45h, G_loss: 0.12280, running_mf1: 0.95213
+Is_training: True. [43,199][1001,1200], imps: 522.10, est: 14.36h, G_loss: 0.08598, running_mf1: 0.96307
+Is_training: True. Epoch 43 / 199, epoch_mF1= 0.94759
+acc: 0.95207 miou: 0.90080 mf1: 0.94759 iou_0: 0.92849 iou_1: 0.87312 F1_0: 0.96292 F1_1: 0.93226 precision_0: 0.96145 precision_1: 0.93487 recall_0: 0.96439 recall_1: 0.92967 
+
+Begin evaluation（val）...
+Is_training: False. [43,199][1,114], imps: 510.20, est: 14.77h, G_loss: 0.14154, running_mf1: 0.92906
+Is_training: False. Epoch 43 / 199, epoch_mF1= 0.90027
+acc: 0.90948 miou: 0.82001 mf1: 0.90027 iou_0: 0.87016 iou_1: 0.76986 F1_0: 0.93057 F1_1: 0.86997 precision_0: 0.96525 precision_1: 0.81513 recall_0: 0.89830 recall_1: 0.93272 
+
+Lastest model updated. Epoch_acc=0.9003, Historical_best_acc=0.9346 (at epoch 34)
+
+lr: 0.0078109
+Is_training: True. [44,199][1,1200], imps: 521.48, est: 14.36h, G_loss: 0.10077, running_mf1: 0.95580
+Is_training: True. [44,199][1001,1200], imps: 522.17, est: 14.26h, G_loss: 0.16095, running_mf1: 0.93231
+Is_training: True. Epoch 44 / 199, epoch_mF1= 0.94938
+acc: 0.95368 miou: 0.90402 mf1: 0.94938 iou_0: 0.93075 iou_1: 0.87729 F1_0: 0.96413 F1_1: 0.93464 precision_0: 0.96290 precision_1: 0.93682 recall_0: 0.96536 recall_1: 0.93247 
+
+Begin evaluation（val）...
+Is_training: False. [44,199][1,114], imps: 510.53, est: 14.67h, G_loss: 0.10300, running_mf1: 0.93430
+Is_training: False. Epoch 44 / 199, epoch_mF1= 0.94390
+acc: 0.95053 miou: 0.89440 mf1: 0.94390 iou_0: 0.92898 iou_1: 0.85982 F1_0: 0.96318 F1_1: 0.92463 precision_0: 0.96821 precision_1: 0.91489 recall_0: 0.95821 recall_1: 0.93457 
+
+Lastest model updated. Epoch_acc=0.9439, Historical_best_acc=0.9346 (at epoch 34)
+
+**********Best model updated!
+
+lr: 0.0077612
+Is_training: True. [45,199][1,1200], imps: 521.56, est: 14.26h, G_loss: 0.11286, running_mf1: 0.95183
+Is_training: True. [45,199][1001,1200], imps: 522.24, est: 14.17h, G_loss: 0.07132, running_mf1: 0.96616
+Is_training: True. Epoch 45 / 199, epoch_mF1= 0.95117
+acc: 0.95531 miou: 0.90724 mf1: 0.95117 iou_0: 0.93310 iou_1: 0.88138 F1_0: 0.96539 F1_1: 0.93695 precision_0: 0.96441 precision_1: 0.93869 recall_0: 0.96638 recall_1: 0.93521 
+
+Begin evaluation（val）...
+Is_training: False. [45,199][1,114], imps: 510.85, est: 14.56h, G_loss: 0.09371, running_mf1: 0.94775
+Is_training: False. Epoch 45 / 199, epoch_mF1= 0.92361
+acc: 0.93144 miou: 0.85903 mf1: 0.92361 iou_0: 0.90127 iou_1: 0.81679 F1_0: 0.94807 F1_1: 0.89916 precision_0: 0.97050 precision_1: 0.86054 recall_0: 0.92665 recall_1: 0.94141 
+
+Lastest model updated. Epoch_acc=0.9236, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0077114
+Is_training: True. [46,199][1,1200], imps: 521.64, est: 14.17h, G_loss: 0.12501, running_mf1: 0.94976
+Is_training: True. [46,199][1001,1200], imps: 522.29, est: 14.08h, G_loss: 0.15395, running_mf1: 0.92675
+Is_training: True. Epoch 46 / 199, epoch_mF1= 0.95481
+acc: 0.95866 miou: 0.91383 mf1: 0.95481 iou_0: 0.93799 iou_1: 0.88968 F1_0: 0.96800 F1_1: 0.94162 precision_0: 0.96690 precision_1: 0.94359 recall_0: 0.96911 recall_1: 0.93966 
+
+Begin evaluation（val）...
+Is_training: False. [46,199][1,114], imps: 511.14, est: 14.46h, G_loss: 0.13654, running_mf1: 0.94642
+Is_training: False. Epoch 46 / 199, epoch_mF1= 0.93873
+acc: 0.94551 miou: 0.88523 mf1: 0.93873 iou_0: 0.92145 iou_1: 0.84901 F1_0: 0.95912 F1_1: 0.91834 precision_0: 0.97219 precision_1: 0.89433 recall_0: 0.94640 recall_1: 0.94368 
+
+Lastest model updated. Epoch_acc=0.9387, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0076617
+Is_training: True. [47,199][1,1200], imps: 521.71, est: 14.08h, G_loss: 0.09587, running_mf1: 0.96126
+Is_training: True. [47,199][1001,1200], imps: 522.34, est: 13.98h, G_loss: 0.10845, running_mf1: 0.95285
+Is_training: True. Epoch 47 / 199, epoch_mF1= 0.94902
+acc: 0.95336 miou: 0.90337 mf1: 0.94902 iou_0: 0.93029 iou_1: 0.87646 F1_0: 0.96388 F1_1: 0.93417 precision_0: 0.96265 precision_1: 0.93635 recall_0: 0.96512 recall_1: 0.93199 
+
+Begin evaluation（val）...
+Is_training: False. [47,199][1,114], imps: 511.42, est: 14.36h, G_loss: 0.10569, running_mf1: 0.88859
+Is_training: False. Epoch 47 / 199, epoch_mF1= 0.90466
+acc: 0.91299 miou: 0.82713 mf1: 0.90466 iou_0: 0.87412 iou_1: 0.78014 F1_0: 0.93283 F1_1: 0.87649 precision_0: 0.97436 precision_1: 0.81279 recall_0: 0.89470 recall_1: 0.95103 
+
+Lastest model updated. Epoch_acc=0.9047, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0076119
+Is_training: True. [48,199][1,1200], imps: 521.77, est: 13.98h, G_loss: 0.07668, running_mf1: 0.96919
+Is_training: True. [48,199][1001,1200], imps: 522.39, est: 13.89h, G_loss: 0.14569, running_mf1: 0.93302
+Is_training: True. Epoch 48 / 199, epoch_mF1= 0.95093
+acc: 0.95514 miou: 0.90681 mf1: 0.95093 iou_0: 0.93292 iou_1: 0.88069 F1_0: 0.96530 F1_1: 0.93656 precision_0: 0.96389 precision_1: 0.93906 recall_0: 0.96671 recall_1: 0.93408 
+
+Begin evaluation（val）...
+Is_training: False. [48,199][1,114], imps: 511.70, est: 14.26h, G_loss: 0.16231, running_mf1: 0.92137
+Is_training: False. Epoch 48 / 199, epoch_mF1= 0.91975
+acc: 0.92740 miou: 0.85239 mf1: 0.91975 iou_0: 0.89490 iou_1: 0.80989 F1_0: 0.94453 F1_1: 0.89496 precision_0: 0.97572 precision_1: 0.84389 recall_0: 0.91528 recall_1: 0.95262 
+
+Lastest model updated. Epoch_acc=0.9197, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0075622
+Is_training: True. [49,199][1,1200], imps: 521.83, est: 13.89h, G_loss: 0.13541, running_mf1: 0.93790
+Is_training: True. [49,199][1001,1200], imps: 522.45, est: 13.80h, G_loss: 0.07614, running_mf1: 0.96135
+Is_training: True. Epoch 49 / 199, epoch_mF1= 0.95177
+acc: 0.95590 miou: 0.90832 mf1: 0.95177 iou_0: 0.93402 iou_1: 0.88263 F1_0: 0.96589 F1_1: 0.93765 precision_0: 0.96451 precision_1: 0.94010 recall_0: 0.96726 recall_1: 0.93522 
+
+Begin evaluation（val）...
+Is_training: False. [49,199][1,114], imps: 511.97, est: 14.16h, G_loss: 0.10121, running_mf1: 0.95744
+Is_training: False. Epoch 49 / 199, epoch_mF1= 0.94067
+acc: 0.94784 miou: 0.88869 mf1: 0.94067 iou_0: 0.92547 iou_1: 0.85192 F1_0: 0.96129 F1_1: 0.92004 precision_0: 0.96345 precision_1: 0.91581 recall_0: 0.95915 recall_1: 0.92430 
+
+Lastest model updated. Epoch_acc=0.9407, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0075124
+Is_training: True. [50,199][1,1200], imps: 521.91, est: 13.80h, G_loss: 0.09783, running_mf1: 0.95303
+Is_training: True. [50,199][1001,1200], imps: 522.51, est: 13.70h, G_loss: 0.07463, running_mf1: 0.95603
+Is_training: True. Epoch 50 / 199, epoch_mF1= 0.95425
+acc: 0.95814 miou: 0.91282 mf1: 0.95425 iou_0: 0.93723 iou_1: 0.88842 F1_0: 0.96760 F1_1: 0.94091 precision_0: 0.96666 precision_1: 0.94257 recall_0: 0.96853 recall_1: 0.93926 
+
+Begin evaluation（val）...
+Is_training: False. [50,199][1,114], imps: 512.23, est: 14.06h, G_loss: 0.10878, running_mf1: 0.93481
+Is_training: False. Epoch 50 / 199, epoch_mF1= 0.94084
+acc: 0.94802 miou: 0.88900 mf1: 0.94084 iou_0: 0.92577 iou_1: 0.85222 F1_0: 0.96145 F1_1: 0.92022 precision_0: 0.96300 precision_1: 0.91717 recall_0: 0.95991 recall_1: 0.92328 
+
+Lastest model updated. Epoch_acc=0.9408, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0074627
+Is_training: True. [51,199][1,1200], imps: 521.98, est: 13.70h, G_loss: 0.13620, running_mf1: 0.93439
+Is_training: True. [51,199][1001,1200], imps: 522.57, est: 13.61h, G_loss: 0.11082, running_mf1: 0.95032
+Is_training: True. Epoch 51 / 199, epoch_mF1= 0.95252
+acc: 0.95654 miou: 0.90968 mf1: 0.95252 iou_0: 0.93488 iou_1: 0.88447 F1_0: 0.96634 F1_1: 0.93870 precision_0: 0.96538 precision_1: 0.94041 recall_0: 0.96731 recall_1: 0.93699 
+
+Begin evaluation（val）...
+Is_training: False. [51,199][1,114], imps: 512.49, est: 13.96h, G_loss: 0.12142, running_mf1: 0.92843
+Is_training: False. Epoch 51 / 199, epoch_mF1= 0.94060
+acc: 0.94704 miou: 0.88850 mf1: 0.94060 iou_0: 0.92336 iou_1: 0.85363 F1_0: 0.96016 F1_1: 0.92104 precision_0: 0.97588 precision_1: 0.89253 recall_0: 0.94493 recall_1: 0.95142 
+
+Lastest model updated. Epoch_acc=0.9406, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0074129
+Is_training: True. [52,199][1,1200], imps: 522.05, est: 13.61h, G_loss: 0.05482, running_mf1: 0.97901
+Is_training: True. [52,199][1001,1200], imps: 522.62, est: 13.52h, G_loss: 0.10854, running_mf1: 0.95579
+Is_training: True. Epoch 52 / 199, epoch_mF1= 0.95548
+acc: 0.95928 miou: 0.91505 mf1: 0.95548 iou_0: 0.93888 iou_1: 0.89122 F1_0: 0.96848 F1_1: 0.94248 precision_0: 0.96748 precision_1: 0.94427 recall_0: 0.96948 recall_1: 0.94071 
+
+Begin evaluation（val）...
+Is_training: False. [52,199][1,114], imps: 512.73, est: 13.85h, G_loss: 0.08639, running_mf1: 0.93200
+Is_training: False. Epoch 52 / 199, epoch_mF1= 0.91732
+acc: 0.92497 miou: 0.84826 mf1: 0.91732 iou_0: 0.89121 iou_1: 0.80532 F1_0: 0.94248 F1_1: 0.89216 precision_0: 0.97725 precision_1: 0.83638 recall_0: 0.91010 recall_1: 0.95592 
+
+Lastest model updated. Epoch_acc=0.9173, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0073632
+Is_training: True. [53,199][1,1200], imps: 522.11, est: 13.51h, G_loss: 0.13521, running_mf1: 0.93177
+Is_training: True. [53,199][1001,1200], imps: 522.68, est: 13.42h, G_loss: 0.12729, running_mf1: 0.94105
+Is_training: True. Epoch 53 / 199, epoch_mF1= 0.95544
+acc: 0.95922 miou: 0.91498 mf1: 0.95544 iou_0: 0.93877 iou_1: 0.89118 F1_0: 0.96842 F1_1: 0.94246 precision_0: 0.96743 precision_1: 0.94422 recall_0: 0.96941 recall_1: 0.94071 
+
+Begin evaluation（val）...
+Is_training: False. [53,199][1,114], imps: 512.97, est: 13.76h, G_loss: 0.08273, running_mf1: 0.82644
+Is_training: False. Epoch 53 / 199, epoch_mF1= 0.92676
+acc: 0.93492 miou: 0.86448 mf1: 0.92676 iou_0: 0.90697 iou_1: 0.82199 F1_0: 0.95121 F1_1: 0.90230 precision_0: 0.96332 precision_1: 0.88016 recall_0: 0.93941 recall_1: 0.92558 
+
+Lastest model updated. Epoch_acc=0.9268, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0073134
+Is_training: True. [54,199][1,1200], imps: 522.17, est: 13.42h, G_loss: 0.10563, running_mf1: 0.95249
+Is_training: True. [54,199][1001,1200], imps: 522.72, est: 13.33h, G_loss: 0.08987, running_mf1: 0.96390
+Is_training: True. Epoch 54 / 199, epoch_mF1= 0.94950
+acc: 0.95382 miou: 0.90423 mf1: 0.94950 iou_0: 0.93102 iou_1: 0.87744 F1_0: 0.96428 F1_1: 0.93472 precision_0: 0.96262 precision_1: 0.93766 recall_0: 0.96593 recall_1: 0.93180 
+
+Begin evaluation（val）...
+Is_training: False. [54,199][1,114], imps: 513.19, est: 13.66h, G_loss: 0.15150, running_mf1: 0.94304
+Is_training: False. Epoch 54 / 199, epoch_mF1= 0.92630
+acc: 0.93324 miou: 0.86355 mf1: 0.92630 iou_0: 0.90278 iou_1: 0.82432 F1_0: 0.94891 F1_1: 0.90370 precision_0: 0.98193 precision_1: 0.84983 recall_0: 0.91803 recall_1: 0.96486 
+
+Lastest model updated. Epoch_acc=0.9263, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0072637
+Is_training: True. [55,199][1,1200], imps: 522.23, est: 13.33h, G_loss: 0.06517, running_mf1: 0.97583
+Is_training: True. [55,199][1001,1200], imps: 522.78, est: 13.24h, G_loss: 0.05791, running_mf1: 0.97772
+Is_training: True. Epoch 55 / 199, epoch_mF1= 0.95934
+acc: 0.96280 miou: 0.92210 mf1: 0.95934 iou_0: 0.94401 iou_1: 0.90020 F1_0: 0.97120 F1_1: 0.94748 precision_0: 0.97037 precision_1: 0.94895 recall_0: 0.97202 recall_1: 0.94601 
+
+Begin evaluation（val）...
+Is_training: False. [55,199][1,114], imps: 513.41, est: 13.56h, G_loss: 0.10621, running_mf1: 0.93643
+Is_training: False. Epoch 55 / 199, epoch_mF1= 0.94100
+acc: 0.94812 miou: 0.88928 mf1: 0.94100 iou_0: 0.92586 iou_1: 0.85270 F1_0: 0.96150 F1_1: 0.92049 precision_0: 0.96375 precision_1: 0.91608 recall_0: 0.95927 recall_1: 0.92495 
+
+Lastest model updated. Epoch_acc=0.9410, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0072139
+Is_training: True. [56,199][1,1200], imps: 522.29, est: 13.23h, G_loss: 0.10241, running_mf1: 0.96199
+Is_training: True. [56,199][1001,1200], imps: 522.80, est: 13.14h, G_loss: 0.05897, running_mf1: 0.97652
+Is_training: True. Epoch 56 / 199, epoch_mF1= 0.95512
+acc: 0.95894 miou: 0.91439 mf1: 0.95512 iou_0: 0.93841 iou_1: 0.89037 F1_0: 0.96822 F1_1: 0.94201 precision_0: 0.96703 precision_1: 0.94413 recall_0: 0.96942 recall_1: 0.93989 
+
+Begin evaluation（val）...
+Is_training: False. [56,199][1,114], imps: 513.60, est: 13.46h, G_loss: 0.14575, running_mf1: 0.92629
+Is_training: False. Epoch 56 / 199, epoch_mF1= 0.93516
+acc: 0.94203 miou: 0.87895 mf1: 0.93516 iou_0: 0.91620 iou_1: 0.84170 F1_0: 0.95627 F1_1: 0.91404 precision_0: 0.97471 precision_1: 0.88127 recall_0: 0.93851 recall_1: 0.94935 
+
+Lastest model updated. Epoch_acc=0.9352, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0071642
+Is_training: True. [57,199][1,1200], imps: 522.32, est: 13.14h, G_loss: 0.15386, running_mf1: 0.92639
+Is_training: True. [57,199][1001,1200], imps: 522.84, est: 13.05h, G_loss: 0.09605, running_mf1: 0.94711
+Is_training: True. Epoch 57 / 199, epoch_mF1= 0.95066
+acc: 0.95486 miou: 0.90633 mf1: 0.95066 iou_0: 0.93246 iou_1: 0.88019 F1_0: 0.96505 F1_1: 0.93628 precision_0: 0.96379 precision_1: 0.93851 recall_0: 0.96631 recall_1: 0.93406 
+
+Begin evaluation（val）...
+Is_training: False. [57,199][1,114], imps: 513.80, est: 13.36h, G_loss: 0.08203, running_mf1: 0.92897
+Is_training: False. Epoch 57 / 199, epoch_mF1= 0.93549
+acc: 0.94202 miou: 0.87950 mf1: 0.93549 iou_0: 0.91574 iou_1: 0.84326 F1_0: 0.95602 F1_1: 0.91496 precision_0: 0.98016 precision_1: 0.87338 recall_0: 0.93304 recall_1: 0.96071 
+
+Lastest model updated. Epoch_acc=0.9355, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0071144
+Is_training: True. [58,199][1,1200], imps: 522.37, est: 13.05h, G_loss: 0.07722, running_mf1: 0.96716
+Is_training: True. [58,199][1001,1200], imps: 522.88, est: 12.96h, G_loss: 0.12555, running_mf1: 0.94274
+Is_training: True. Epoch 58 / 199, epoch_mF1= 0.95681
+acc: 0.96047 miou: 0.91747 mf1: 0.95681 iou_0: 0.94059 iou_1: 0.89435 F1_0: 0.96939 F1_1: 0.94423 precision_0: 0.96842 precision_1: 0.94595 recall_0: 0.97036 recall_1: 0.94252 
+
+Begin evaluation（val）...
+Is_training: False. [58,199][1,114], imps: 514.00, est: 13.26h, G_loss: 0.11822, running_mf1: 0.87581
+Is_training: False. Epoch 58 / 199, epoch_mF1= 0.91915
+acc: 0.92789 miou: 0.85151 mf1: 0.91915 iou_0: 0.89706 iou_1: 0.80596 F1_0: 0.94573 F1_1: 0.89256 precision_0: 0.96152 precision_1: 0.86445 recall_0: 0.93046 recall_1: 0.92255 
+
+Lastest model updated. Epoch_acc=0.9191, Historical_best_acc=0.9439 (at epoch 44)
+
+lr: 0.0070647
+Is_training: True. [59,199][1,1200], imps: 522.42, est: 12.95h, G_loss: 0.13518, running_mf1: 0.92898
+Is_training: True. [59,199][1001,1200], imps: 522.93, est: 12.87h, G_loss: 0.07071, running_mf1: 0.97120
+Is_training: True. Epoch 59 / 199, epoch_mF1= 0.95587
+acc: 0.95965 miou: 0.91577 mf1: 0.95587 iou_0: 0.93946 iou_1: 0.89208 F1_0: 0.96878 F1_1: 0.94296 precision_0: 0.96757 precision_1: 0.94513 recall_0: 0.97000 recall_1: 0.94081 
+
+Begin evaluation（val）...
+Is_training: False. [59,199][1,114], imps: 514.18, est: 13.16h, G_loss: 0.08489, running_mf1: 0.94502
+Is_training: False. Epoch 59 / 199, epoch_mF1= 0.94396
+acc: 0.94991 miou: 0.89443 mf1: 0.94396 iou_0: 0.92718 iou_1: 0.86168 F1_0: 0.96222 F1_1: 0.92570 precision_0: 0.98062 precision_1: 0.89275 recall_0: 0.94449 recall_1: 0.96117 
+
+Lastest model updated. Epoch_acc=0.9440, Historical_best_acc=0.9439 (at epoch 44)
+
+**********Best model updated!
+
+lr: 0.0070149
+Is_training: True. [60,199][1,1200], imps: 522.47, est: 12.86h, G_loss: 0.12197, running_mf1: 0.93238
+Is_training: True. [60,199][1001,1200], imps: 522.96, est: 12.77h, G_loss: 0.05292, running_mf1: 0.97998
+Is_training: True. Epoch 60 / 199, epoch_mF1= 0.96116
+acc: 0.96446 miou: 0.92546 mf1: 0.96116 iou_0: 0.94642 iou_1: 0.90450 F1_0: 0.97247 F1_1: 0.94985 precision_0: 0.97166 precision_1: 0.95131 recall_0: 0.97329 recall_1: 0.94840 
+
+Begin evaluation（val）...
+Is_training: False. [60,199][1,114], imps: 514.37, est: 13.06h, G_loss: 0.11050, running_mf1: 0.95530
+Is_training: False. Epoch 60 / 199, epoch_mF1= 0.93885
+acc: 0.94540 miou: 0.88541 mf1: 0.93885 iou_0: 0.92098 iou_1: 0.84984 F1_0: 0.95887 F1_1: 0.91883 precision_0: 0.97600 precision_1: 0.88806 recall_0: 0.94232 recall_1: 0.95180 
+
+Lastest model updated. Epoch_acc=0.9388, Historical_best_acc=0.9440 (at epoch 59)
+
+lr: 0.0069652
+Is_training: True. [61,199][1,1200], imps: 522.52, est: 12.77h, G_loss: 0.08851, running_mf1: 0.95948
+Is_training: True. [61,199][1001,1200], imps: 523.01, est: 12.68h, G_loss: 0.10121, running_mf1: 0.95490
+Is_training: True. Epoch 61 / 199, epoch_mF1= 0.96277
+acc: 0.96594 miou: 0.92843 mf1: 0.96277 iou_0: 0.94863 iou_1: 0.90823 F1_0: 0.97364 F1_1: 0.95191 precision_0: 0.97288 precision_1: 0.95326 recall_0: 0.97439 recall_1: 0.95057 
+
+Begin evaluation（val）...
+Is_training: False. [61,199][1,114], imps: 514.54, est: 12.97h, G_loss: 0.07778, running_mf1: 0.94209
+Is_training: False. Epoch 61 / 199, epoch_mF1= 0.95019
+acc: 0.95639 miou: 0.90564 mf1: 0.95019 iou_0: 0.93752 iou_1: 0.87376 F1_0: 0.96776 F1_1: 0.93263 precision_0: 0.96637 precision_1: 0.93543 recall_0: 0.96914 recall_1: 0.92985 
+
+Lastest model updated. Epoch_acc=0.9502, Historical_best_acc=0.9440 (at epoch 59)
+
+**********Best model updated!
+
+lr: 0.0069154
+Is_training: True. [62,199][1,1200], imps: 522.56, est: 12.68h, G_loss: 0.07558, running_mf1: 0.96860
+Is_training: True. [62,199][1001,1200], imps: 523.04, est: 12.59h, G_loss: 0.06843, running_mf1: 0.96429
+Is_training: True. Epoch 62 / 199, epoch_mF1= 0.95354
+acc: 0.95751 miou: 0.91153 mf1: 0.95354 iou_0: 0.93632 iou_1: 0.88674 F1_0: 0.96711 F1_1: 0.93997 precision_0: 0.96588 precision_1: 0.94216 recall_0: 0.96835 recall_1: 0.93779 
+
+Begin evaluation（val）...
+Is_training: False. [62,199][1,114], imps: 514.72, est: 12.87h, G_loss: 0.10316, running_mf1: 0.91333
+Is_training: False. Epoch 62 / 199, epoch_mF1= 0.94116
+acc: 0.94763 miou: 0.88950 mf1: 0.94116 iou_0: 0.92433 iou_1: 0.85466 F1_0: 0.96068 F1_1: 0.92164 precision_0: 0.97453 precision_1: 0.89624 recall_0: 0.94721 recall_1: 0.94851 
+
+Lastest model updated. Epoch_acc=0.9412, Historical_best_acc=0.9502 (at epoch 61)
+
+lr: 0.0068657
+Is_training: True. [63,199][1,1200], imps: 522.62, est: 12.58h, G_loss: 0.09035, running_mf1: 0.95933
+Is_training: True. [63,199][1001,1200], imps: 523.09, est: 12.49h, G_loss: 0.08185, running_mf1: 0.95628
+Is_training: True. Epoch 63 / 199, epoch_mF1= 0.95668
+acc: 0.96038 miou: 0.91724 mf1: 0.95668 iou_0: 0.94050 iou_1: 0.89398 F1_0: 0.96934 F1_1: 0.94402 precision_0: 0.96805 precision_1: 0.94632 recall_0: 0.97063 recall_1: 0.94173 
+
+Begin evaluation（val）...
+Is_training: False. [63,199][1,114], imps: 514.89, est: 12.77h, G_loss: 0.10142, running_mf1: 0.94379
+Is_training: False. Epoch 63 / 199, epoch_mF1= 0.93497
+acc: 0.94181 miou: 0.87862 mf1: 0.93497 iou_0: 0.91581 iou_1: 0.84142 F1_0: 0.95606 F1_1: 0.91388 precision_0: 0.97552 precision_1: 0.87949 recall_0: 0.93735 recall_1: 0.95107 
+
+Lastest model updated. Epoch_acc=0.9350, Historical_best_acc=0.9502 (at epoch 61)
+
+lr: 0.0068159
+Is_training: True. [64,199][1,1200], imps: 522.66, est: 12.49h, G_loss: 0.07101, running_mf1: 0.95723
+Is_training: True. [64,199][1001,1200], imps: 523.12, est: 12.40h, G_loss: 0.05972, running_mf1: 0.96724
+Is_training: True. Epoch 64 / 199, epoch_mF1= 0.96328
+acc: 0.96640 miou: 0.92936 mf1: 0.96328 iou_0: 0.94927 iou_1: 0.90945 F1_0: 0.97398 F1_1: 0.95258 precision_0: 0.97338 precision_1: 0.95365 recall_0: 0.97458 recall_1: 0.95152 
+
+Begin evaluation（val）...
+Is_training: False. [64,199][1,114], imps: 515.04, est: 12.67h, G_loss: 0.12262, running_mf1: 0.91766
+Is_training: False. Epoch 64 / 199, epoch_mF1= 0.91086
+acc: 0.92039 miou: 0.83763 mf1: 0.91086 iou_0: 0.88680 iou_1: 0.78846 F1_0: 0.94001 F1_1: 0.88172 precision_0: 0.95712 precision_1: 0.85169 recall_0: 0.92349 recall_1: 0.91393 
+
+Lastest model updated. Epoch_acc=0.9109, Historical_best_acc=0.9502 (at epoch 61)
+
+lr: 0.0067662
+Is_training: True. [65,199][1,1200], imps: 522.70, est: 12.40h, G_loss: 0.12487, running_mf1: 0.94556
+Is_training: True. [65,199][1001,1200], imps: 523.15, est: 12.31h, G_loss: 0.05293, running_mf1: 0.97207
+Is_training: True. Epoch 65 / 199, epoch_mF1= 0.95660
+acc: 0.96030 miou: 0.91709 mf1: 0.95660 iou_0: 0.94038 iou_1: 0.89381 F1_0: 0.96927 F1_1: 0.94393 precision_0: 0.96803 precision_1: 0.94614 recall_0: 0.97051 recall_1: 0.94173 
+
+Begin evaluation（val）...
+Is_training: False. [65,199][1,114], imps: 515.20, est: 12.58h, G_loss: 0.12940, running_mf1: 0.91046
+Is_training: False. Epoch 65 / 199, epoch_mF1= 0.93248
+acc: 0.94052 miou: 0.87439 mf1: 0.93248 iou_0: 0.91530 iou_1: 0.83348 F1_0: 0.95578 F1_1: 0.90918 precision_0: 0.95979 precision_1: 0.90144 recall_0: 0.95180 recall_1: 0.91705 
+
+Lastest model updated. Epoch_acc=0.9325, Historical_best_acc=0.9502 (at epoch 61)
+
+lr: 0.0067164
+Is_training: True. [66,199][1,1200], imps: 522.74, est: 12.30h, G_loss: 0.09169, running_mf1: 0.95824
+Is_training: True. [66,199][1001,1200], imps: 523.19, est: 12.22h, G_loss: 0.04620, running_mf1: 0.98006
+Is_training: True. Epoch 66 / 199, epoch_mF1= 0.96322
+acc: 0.96636 miou: 0.92926 mf1: 0.96322 iou_0: 0.94924 iou_1: 0.90928 F1_0: 0.97396 F1_1: 0.95248 precision_0: 0.97317 precision_1: 0.95390 recall_0: 0.97475 recall_1: 0.95107 
+
+Begin evaluation（val）...
+Is_training: False. [66,199][1,114], imps: 515.35, est: 12.48h, G_loss: 0.06963, running_mf1: 0.96799
+Is_training: False. Epoch 66 / 199, epoch_mF1= 0.94624
+acc: 0.95284 miou: 0.89858 mf1: 0.94624 iou_0: 0.93252 iou_1: 0.86463 F1_0: 0.96508 F1_1: 0.92740 precision_0: 0.96523 precision_1: 0.92711 recall_0: 0.96493 recall_1: 0.92770 
+
+Lastest model updated. Epoch_acc=0.9462, Historical_best_acc=0.9502 (at epoch 61)
+
+lr: 0.0066667
+Is_training: True. [67,199][1,1200], imps: 522.78, est: 12.21h, G_loss: 0.07259, running_mf1: 0.96656
+Is_training: True. [67,199][1001,1200], imps: 523.22, est: 12.12h, G_loss: 0.07204, running_mf1: 0.96099
+Is_training: True. Epoch 67 / 199, epoch_mF1= 0.96581
+acc: 0.96870 miou: 0.93407 mf1: 0.96581 iou_0: 0.95265 iou_1: 0.91549 F1_0: 0.97575 F1_1: 0.95588 precision_0: 0.97517 precision_1: 0.95691 recall_0: 0.97633 recall_1: 0.95485 
+
+Begin evaluation（val）...
+Is_training: False. [67,199][1,114], imps: 515.51, est: 12.38h, G_loss: 0.07792, running_mf1: 0.94611
+Is_training: False. Epoch 67 / 199, epoch_mF1= 0.94070
+acc: 0.94714 miou: 0.88869 mf1: 0.94070 iou_0: 0.92353 iou_1: 0.85384 F1_0: 0.96025 F1_1: 0.92116 precision_0: 0.97571 precision_1: 0.89309 recall_0: 0.94527 recall_1: 0.95105 
+
+Lastest model updated. Epoch_acc=0.9407, Historical_best_acc=0.9502 (at epoch 61)
+
+lr: 0.0066169
+Is_training: True. [68,199][1,1200], imps: 522.82, est: 12.12h, G_loss: 0.10182, running_mf1: 0.93798
+Is_training: True. [68,199][1001,1200], imps: 523.26, est: 12.03h, G_loss: 0.04852, running_mf1: 0.97371
+Is_training: True. Epoch 68 / 199, epoch_mF1= 0.95037
+acc: 0.95463 miou: 0.90579 mf1: 0.95037 iou_0: 0.93219 iou_1: 0.87939 F1_0: 0.96491 F1_1: 0.93583 precision_0: 0.96335 precision_1: 0.93859 recall_0: 0.96646 recall_1: 0.93308 
+
+Begin evaluation（val）...
+Is_training: False. [68,199][1,114], imps: 515.65, est: 12.29h, G_loss: 0.07962, running_mf1: 0.92293
+Is_training: False. Epoch 68 / 199, epoch_mF1= 0.93512
+acc: 0.94185 miou: 0.87887 mf1: 0.93512 iou_0: 0.91573 iou_1: 0.84201 F1_0: 0.95601 F1_1: 0.91423 precision_0: 0.97721 precision_1: 0.87713 recall_0: 0.93571 recall_1: 0.95461 
+
+Lastest model updated. Epoch_acc=0.9351, Historical_best_acc=0.9502 (at epoch 61)
+
+lr: 0.0065672
+Is_training: True. [69,199][1,1200], imps: 522.86, est: 12.03h, G_loss: 0.10694, running_mf1: 0.95156
+Is_training: True. [69,199][1001,1200], imps: 523.29, est: 11.94h, G_loss: 0.10858, running_mf1: 0.95752
+Is_training: True. Epoch 69 / 199, epoch_mF1= 0.96458
+acc: 0.96759 miou: 0.93178 mf1: 0.96458 iou_0: 0.95103 iou_1: 0.91252 F1_0: 0.97490 F1_1: 0.95426 precision_0: 0.97412 precision_1: 0.95565 recall_0: 0.97568 recall_1: 0.95287 
+
+Begin evaluation（val）...
+Is_training: False. [69,199][1,114], imps: 515.79, est: 12.19h, G_loss: 0.09895, running_mf1: 0.95172
+Is_training: False. Epoch 69 / 199, epoch_mF1= 0.95096
+acc: 0.95641 miou: 0.90697 mf1: 0.95096 iou_0: 0.93669 iou_1: 0.87726 F1_0: 0.96731 F1_1: 0.93462 precision_0: 0.98006 precision_1: 0.91092 recall_0: 0.95489 recall_1: 0.95959 
+
+Lastest model updated. Epoch_acc=0.9510, Historical_best_acc=0.9502 (at epoch 61)
+
+**********Best model updated!
+
+lr: 0.0065174
+Is_training: True. [70,199][1,1200], imps: 522.90, est: 11.93h, G_loss: 0.08892, running_mf1: 0.96198
+Is_training: True. [70,199][1001,1200], imps: 523.32, est: 11.85h, G_loss: 0.05357, running_mf1: 0.97618
+Is_training: True. Epoch 70 / 199, epoch_mF1= 0.96675
+acc: 0.96958 miou: 0.93582 mf1: 0.96675 iou_0: 0.95396 iou_1: 0.91767 F1_0: 0.97644 F1_1: 0.95707 precision_0: 0.97571 precision_1: 0.95838 recall_0: 0.97717 recall_1: 0.95576 
+
+Begin evaluation（val）...
+Is_training: False. [70,199][1,114], imps: 515.93, est: 12.09h, G_loss: 0.07386, running_mf1: 0.96628
+Is_training: False. Epoch 70 / 199, epoch_mF1= 0.94959
+acc: 0.95578 miou: 0.90456 mf1: 0.94959 iou_0: 0.93657 iou_1: 0.87256 F1_0: 0.96725 F1_1: 0.93194 precision_0: 0.96760 precision_1: 0.93123 recall_0: 0.96689 recall_1: 0.93266 
+
+Lastest model updated. Epoch_acc=0.9496, Historical_best_acc=0.9510 (at epoch 69)
+
+lr: 0.0064677
+Is_training: True. [71,199][1,1200], imps: 522.92, est: 11.84h, G_loss: 0.08764, running_mf1: 0.95884
+Is_training: True. [71,199][1001,1200], imps: 523.33, est: 11.76h, G_loss: 0.15082, running_mf1: 0.94045
+Is_training: True. Epoch 71 / 199, epoch_mF1= 0.95809
+acc: 0.96166 miou: 0.91981 mf1: 0.95809 iou_0: 0.94237 iou_1: 0.89726 F1_0: 0.97033 F1_1: 0.94585 precision_0: 0.96906 precision_1: 0.94812 recall_0: 0.97161 recall_1: 0.94358 
+
+Begin evaluation（val）...
+Is_training: False. [71,199][1,114], imps: 516.04, est: 12.00h, G_loss: 0.23868, running_mf1: 0.94553
+Is_training: False. Epoch 71 / 199, epoch_mF1= 0.90820
+acc: 0.91665 miou: 0.83303 mf1: 0.90820 iou_0: 0.87980 iou_1: 0.78627 F1_0: 0.93606 F1_1: 0.88035 precision_0: 0.97126 precision_1: 0.82443 recall_0: 0.90332 recall_1: 0.94440 
+
+Lastest model updated. Epoch_acc=0.9082, Historical_best_acc=0.9510 (at epoch 69)
+
+lr: 0.0064179
+Is_training: True. [72,199][1,1200], imps: 522.95, est: 11.75h, G_loss: 0.14573, running_mf1: 0.94148
+Is_training: True. [72,199][1001,1200], imps: 523.36, est: 11.66h, G_loss: 0.05847, running_mf1: 0.97630
+Is_training: True. Epoch 72 / 199, epoch_mF1= 0.95849
+acc: 0.96203 miou: 0.92054 mf1: 0.95849 iou_0: 0.94291 iou_1: 0.89817 F1_0: 0.97062 F1_1: 0.94636 precision_0: 0.96966 precision_1: 0.94807 recall_0: 0.97158 recall_1: 0.94465 
+
+Begin evaluation（val）...
+Is_training: False. [72,199][1,114], imps: 516.17, est: 11.90h, G_loss: 0.09978, running_mf1: 0.92026
+Is_training: False. Epoch 72 / 199, epoch_mF1= 0.92928
+acc: 0.93600 miou: 0.86867 mf1: 0.92928 iou_0: 0.90674 iou_1: 0.83061 F1_0: 0.95109 F1_1: 0.90747 precision_0: 0.98285 precision_1: 0.85519 recall_0: 0.92132 recall_1: 0.96656 
+
+Lastest model updated. Epoch_acc=0.9293, Historical_best_acc=0.9510 (at epoch 69)
+
+lr: 0.0063682
+Is_training: True. [73,199][1,1200], imps: 522.99, est: 11.66h, G_loss: 0.08264, running_mf1: 0.96531
+Is_training: True. [73,199][1001,1200], imps: 523.39, est: 11.57h, G_loss: 0.13980, running_mf1: 0.94150
+Is_training: True. Epoch 73 / 199, epoch_mF1= 0.96464
+acc: 0.96765 miou: 0.93190 mf1: 0.96464 iou_0: 0.95113 iou_1: 0.91266 F1_0: 0.97495 F1_1: 0.95433 precision_0: 0.97409 precision_1: 0.95589 recall_0: 0.97582 recall_1: 0.95279 
+
+Begin evaluation（val）...
+Is_training: False. [73,199][1,114], imps: 516.30, est: 11.81h, G_loss: 0.10493, running_mf1: 0.90799
+Is_training: False. Epoch 73 / 199, epoch_mF1= 0.93710
+acc: 0.94358 miou: 0.88232 mf1: 0.93710 iou_0: 0.91808 iou_1: 0.84656 F1_0: 0.95729 F1_1: 0.91691 precision_0: 0.97930 precision_1: 0.87850 recall_0: 0.93625 recall_1: 0.95883 
+
+Lastest model updated. Epoch_acc=0.9371, Historical_best_acc=0.9510 (at epoch 69)
+
+lr: 0.0063184
+Is_training: True. [74,199][1,1200], imps: 523.02, est: 11.56h, G_loss: 0.07562, running_mf1: 0.97013
+Is_training: True. [74,199][1001,1200], imps: 523.42, est: 11.48h, G_loss: 0.06622, running_mf1: 0.96892
+Is_training: True. Epoch 74 / 199, epoch_mF1= 0.96586
+acc: 0.96874 miou: 0.93414 mf1: 0.96586 iou_0: 0.95271 iou_1: 0.91558 F1_0: 0.97578 F1_1: 0.95593 precision_0: 0.97520 precision_1: 0.95696 recall_0: 0.97636 recall_1: 0.95490 
+
+Begin evaluation（val）...
+Is_training: False. [74,199][1,114], imps: 516.42, est: 11.71h, G_loss: 0.06996, running_mf1: 0.89835
+Is_training: False. Epoch 74 / 199, epoch_mF1= 0.93911
+acc: 0.94577 miou: 0.88589 mf1: 0.93911 iou_0: 0.92169 iou_1: 0.85009 F1_0: 0.95925 F1_1: 0.91897 precision_0: 0.97383 precision_1: 0.89241 recall_0: 0.94510 recall_1: 0.94717 
+
+Lastest model updated. Epoch_acc=0.9391, Historical_best_acc=0.9510 (at epoch 69)
+
+lr: 0.0062687
+Is_training: True. [75,199][1,1200], imps: 523.05, est: 11.47h, G_loss: 0.08441, running_mf1: 0.96762
+Is_training: True. [75,199][1001,1200], imps: 523.45, est: 11.39h, G_loss: 0.07622, running_mf1: 0.96628
+Is_training: True. Epoch 75 / 199, epoch_mF1= 0.95665
+acc: 0.96034 miou: 0.91719 mf1: 0.95665 iou_0: 0.94042 iou_1: 0.89396 F1_0: 0.96930 F1_1: 0.94401 precision_0: 0.96820 precision_1: 0.94597 recall_0: 0.97040 recall_1: 0.94206 
+
+Begin evaluation（val）...
+Is_training: False. [75,199][1,114], imps: 516.54, est: 11.62h, G_loss: 0.06420, running_mf1: 0.94998
+Is_training: False. Epoch 75 / 199, epoch_mF1= 0.95129
+acc: 0.95769 miou: 0.90764 mf1: 0.95129 iou_0: 0.93976 iou_1: 0.87551 F1_0: 0.96895 F1_1: 0.93363 precision_0: 0.96060 precision_1: 0.95130 recall_0: 0.97744 recall_1: 0.91660 
+
+Lastest model updated. Epoch_acc=0.9513, Historical_best_acc=0.9510 (at epoch 69)
+
+**********Best model updated!
+
+lr: 0.0062189
+Is_training: True. [76,199][1,1200], imps: 523.08, est: 11.38h, G_loss: 0.08487, running_mf1: 0.95285
+Is_training: True. [76,199][1001,1200], imps: 523.47, est: 11.29h, G_loss: 0.08554, running_mf1: 0.95718
+Is_training: True. Epoch 76 / 199, epoch_mF1= 0.96731
+acc: 0.97008 miou: 0.93685 mf1: 0.96731 iou_0: 0.95472 iou_1: 0.91899 F1_0: 0.97683 F1_1: 0.95778 precision_0: 0.97598 precision_1: 0.95932 recall_0: 0.97769 recall_1: 0.95625 
+
+Begin evaluation（val）...
+Is_training: False. [76,199][1,114], imps: 516.65, est: 11.52h, G_loss: 0.05358, running_mf1: 0.92256
+Is_training: False. Epoch 76 / 199, epoch_mF1= 0.93245
+acc: 0.93874 miou: 0.87415 mf1: 0.93245 iou_0: 0.91035 iou_1: 0.83794 F1_0: 0.95307 F1_1: 0.91183 precision_0: 0.98743 precision_1: 0.85587 recall_0: 0.92102 recall_1: 0.97561 
+
+Lastest model updated. Epoch_acc=0.9324, Historical_best_acc=0.9513 (at epoch 75)
+
+lr: 0.0061692
+Is_training: True. [77,199][1,1200], imps: 523.12, est: 11.29h, G_loss: 0.03411, running_mf1: 0.98350
+Is_training: True. [77,199][1001,1200], imps: 523.50, est: 11.20h, G_loss: 0.10681, running_mf1: 0.95832
+Is_training: True. Epoch 77 / 199, epoch_mF1= 0.96911
+acc: 0.97174 miou: 0.94022 mf1: 0.96911 iou_0: 0.95717 iou_1: 0.92328 F1_0: 0.97812 F1_1: 0.96011 precision_0: 0.97743 precision_1: 0.96135 recall_0: 0.97881 recall_1: 0.95887 
+
+Begin evaluation（val）...
+Is_training: False. [77,199][1,114], imps: 516.76, est: 11.42h, G_loss: 0.11072, running_mf1: 0.96478
+Is_training: False. Epoch 77 / 199, epoch_mF1= 0.94597
+acc: 0.95176 miou: 0.89802 mf1: 0.94597 iou_0: 0.92986 iou_1: 0.86617 F1_0: 0.96366 F1_1: 0.92829 precision_0: 0.98091 precision_1: 0.89715 recall_0: 0.94700 recall_1: 0.96166 
+
+Lastest model updated. Epoch_acc=0.9460, Historical_best_acc=0.9513 (at epoch 75)
+
+lr: 0.0061194
+Is_training: True. [78,199][1,1200], imps: 523.15, est: 11.19h, G_loss: 0.06101, running_mf1: 0.97517
+Is_training: True. [78,199][1001,1200], imps: 523.51, est: 11.11h, G_loss: 0.11428, running_mf1: 0.95109
+Is_training: True. Epoch 78 / 199, epoch_mF1= 0.96239
+acc: 0.96560 miou: 0.92773 mf1: 0.96239 iou_0: 0.94813 iou_1: 0.90732 F1_0: 0.97338 F1_1: 0.95141 precision_0: 0.97248 precision_1: 0.95302 recall_0: 0.97428 recall_1: 0.94980 
+
+Begin evaluation（val）...
+Is_training: False. [78,199][1,114], imps: 516.86, est: 11.33h, G_loss: 0.08112, running_mf1: 0.94752
+Is_training: False. Epoch 78 / 199, epoch_mF1= 0.92756
+acc: 0.93463 miou: 0.86575 mf1: 0.92756 iou_0: 0.90511 iou_1: 0.82638 F1_0: 0.95019 F1_1: 0.90494 precision_0: 0.97876 precision_1: 0.85718 recall_0: 0.92324 recall_1: 0.95833 
+
+Lastest model updated. Epoch_acc=0.9276, Historical_best_acc=0.9513 (at epoch 75)
+
+lr: 0.0060697
+Is_training: True. [79,199][1,1200], imps: 523.16, est: 11.10h, G_loss: 0.09655, running_mf1: 0.95040
+Is_training: True. [79,199][1001,1200], imps: 523.52, est: 11.02h, G_loss: 0.06791, running_mf1: 0.96574
+Is_training: True. Epoch 79 / 199, epoch_mF1= 0.96854
+acc: 0.97121 miou: 0.93915 mf1: 0.96854 iou_0: 0.95639 iou_1: 0.92192 F1_0: 0.97771 F1_1: 0.95937 precision_0: 0.97700 precision_1: 0.96065 recall_0: 0.97842 recall_1: 0.95810 
+
+Begin evaluation（val）...
+Is_training: False. [79,199][1,114], imps: 516.96, est: 11.23h, G_loss: 0.10983, running_mf1: 0.94512
+Is_training: False. Epoch 79 / 199, epoch_mF1= 0.94547
+acc: 0.95128 miou: 0.89712 mf1: 0.94547 iou_0: 0.92915 iou_1: 0.86509 F1_0: 0.96327 F1_1: 0.92767 precision_0: 0.98116 precision_1: 0.89552 recall_0: 0.94603 recall_1: 0.96220 
+
+Lastest model updated. Epoch_acc=0.9455, Historical_best_acc=0.9513 (at epoch 75)
+
+lr: 0.0060199
+Is_training: True. [80,199][1,1200], imps: 523.18, est: 11.01h, G_loss: 0.08462, running_mf1: 0.95426
+Is_training: True. [80,199][1001,1200], imps: 523.54, est: 10.93h, G_loss: 0.09385, running_mf1: 0.95128
+Is_training: True. Epoch 80 / 199, epoch_mF1= 0.96314
+acc: 0.96627 miou: 0.92910 mf1: 0.96314 iou_0: 0.94910 iou_1: 0.90910 F1_0: 0.97388 F1_1: 0.95239 precision_0: 0.97292 precision_1: 0.95411 recall_0: 0.97485 recall_1: 0.95067 
+
+Begin evaluation（val）...
+Is_training: False. [80,199][1,114], imps: 517.06, est: 11.14h, G_loss: 0.07868, running_mf1: 0.93434
+Is_training: False. Epoch 80 / 199, epoch_mF1= 0.94823
+acc: 0.95383 miou: 0.90205 mf1: 0.94823 iou_0: 0.93285 iou_1: 0.87125 F1_0: 0.96526 F1_1: 0.93119 precision_0: 0.98128 precision_1: 0.90203 recall_0: 0.94975 recall_1: 0.96231 
+
+Lastest model updated. Epoch_acc=0.9482, Historical_best_acc=0.9513 (at epoch 75)
+
+lr: 0.0059701
+Is_training: True. [81,199][1,1200], imps: 523.20, est: 10.92h, G_loss: 0.05432, running_mf1: 0.97811
+Is_training: True. [81,199][1001,1200], imps: 523.56, est: 10.83h, G_loss: 0.07485, running_mf1: 0.96864
+Is_training: True. Epoch 81 / 199, epoch_mF1= 0.95618
+acc: 0.95991 miou: 0.91633 mf1: 0.95618 iou_0: 0.93980 iou_1: 0.89286 F1_0: 0.96896 F1_1: 0.94340 precision_0: 0.96773 precision_1: 0.94560 recall_0: 0.97020 recall_1: 0.94121 
+
+Begin evaluation（val）...
+Is_training: False. [81,199][1,114], imps: 517.16, est: 11.04h, G_loss: 0.08058, running_mf1: 0.95521
+Is_training: False. Epoch 81 / 199, epoch_mF1= 0.94740
+acc: 0.95301 miou: 0.90056 mf1: 0.94740 iou_0: 0.93157 iou_1: 0.86954 F1_0: 0.96457 F1_1: 0.93022 precision_0: 0.98244 precision_1: 0.89805 recall_0: 0.94735 recall_1: 0.96478 
+
+Lastest model updated. Epoch_acc=0.9474, Historical_best_acc=0.9513 (at epoch 75)
+
+lr: 0.0059204
+Is_training: True. [82,199][1,1200], imps: 523.23, est: 10.82h, G_loss: 0.09776, running_mf1: 0.95546
+Is_training: True. [82,199][1001,1200], imps: 523.58, est: 10.74h, G_loss: 0.08260, running_mf1: 0.96019
+Is_training: True. Epoch 82 / 199, epoch_mF1= 0.96794
+acc: 0.97066 miou: 0.93802 mf1: 0.96794 iou_0: 0.95558 iou_1: 0.92047 F1_0: 0.97729 F1_1: 0.95859 precision_0: 0.97669 precision_1: 0.95966 recall_0: 0.97789 recall_1: 0.95751 
+
+Begin evaluation（val）...
+Is_training: False. [82,199][1,114], imps: 517.25, est: 10.95h, G_loss: 0.08393, running_mf1: 0.92950
+Is_training: False. Epoch 82 / 199, epoch_mF1= 0.91622
+acc: 0.92352 miou: 0.84636 mf1: 0.91622 iou_0: 0.88849 iou_1: 0.80423 F1_0: 0.94095 F1_1: 0.89149 precision_0: 0.98308 precision_1: 0.82642 recall_0: 0.90229 recall_1: 0.96770 
+
+Lastest model updated. Epoch_acc=0.9162, Historical_best_acc=0.9513 (at epoch 75)
+
+lr: 0.0058706
+Is_training: True. [83,199][1,1200], imps: 523.25, est: 10.73h, G_loss: 0.08572, running_mf1: 0.96230
+Is_training: True. [83,199][1001,1200], imps: 523.60, est: 10.65h, G_loss: 0.03730, running_mf1: 0.98295
+Is_training: True. Epoch 83 / 199, epoch_mF1= 0.96902
+acc: 0.97164 miou: 0.94005 mf1: 0.96902 iou_0: 0.95699 iou_1: 0.92310 F1_0: 0.97802 F1_1: 0.96001 precision_0: 0.97742 precision_1: 0.96109 recall_0: 0.97863 recall_1: 0.95894 
+
+Begin evaluation（val）...
+Is_training: False. [83,199][1,114], imps: 517.35, est: 10.86h, G_loss: 0.06506, running_mf1: 0.92586
+Is_training: False. Epoch 83 / 199, epoch_mF1= 0.95713
+acc: 0.96205 miou: 0.91816 mf1: 0.95713 iou_0: 0.94488 iou_1: 0.89144 F1_0: 0.97166 F1_1: 0.94260 precision_0: 0.98031 precision_1: 0.92605 recall_0: 0.96315 recall_1: 0.95976 
+
+Lastest model updated. Epoch_acc=0.9571, Historical_best_acc=0.9513 (at epoch 75)
+
+**********Best model updated!
+
+lr: 0.0058209
+Is_training: True. [84,199][1,1200], imps: 523.27, est: 10.64h, G_loss: 0.08981, running_mf1: 0.96192
+Is_training: True. [84,199][1001,1200], imps: 523.62, est: 10.56h, G_loss: 0.10058, running_mf1: 0.94997
+Is_training: True. Epoch 84 / 199, epoch_mF1= 0.96956
+acc: 0.97215 miou: 0.94107 mf1: 0.96956 iou_0: 0.95778 iou_1: 0.92436 F1_0: 0.97843 F1_1: 0.96070 precision_0: 0.97773 precision_1: 0.96196 recall_0: 0.97914 recall_1: 0.95943 
+
+Begin evaluation（val）...
+Is_training: False. [84,199][1,114], imps: 517.44, est: 10.76h, G_loss: 0.07654, running_mf1: 0.96024
+Is_training: False. Epoch 84 / 199, epoch_mF1= 0.95262
+acc: 0.95806 miou: 0.90998 mf1: 0.95262 iou_0: 0.93926 iou_1: 0.88070 F1_0: 0.96868 F1_1: 0.93657 precision_0: 0.97729 precision_1: 0.92015 recall_0: 0.96022 recall_1: 0.95358 
+
+Lastest model updated. Epoch_acc=0.9526, Historical_best_acc=0.9571 (at epoch 83)
+
+lr: 0.0057711
+Is_training: True. [85,199][1,1200], imps: 523.30, est: 10.55h, G_loss: 0.03564, running_mf1: 0.98388
+Is_training: True. [85,199][1001,1200], imps: 523.64, est: 10.47h, G_loss: 0.07631, running_mf1: 0.96681
+Is_training: True. Epoch 85 / 199, epoch_mF1= 0.95370
+acc: 0.95765 miou: 0.91182 mf1: 0.95370 iou_0: 0.93654 iou_1: 0.88710 F1_0: 0.96723 F1_1: 0.94017 precision_0: 0.96582 precision_1: 0.94269 recall_0: 0.96864 recall_1: 0.93768 
+
+Begin evaluation（val）...
+Is_training: False. [85,199][1,114], imps: 517.53, est: 10.67h, G_loss: 0.09602, running_mf1: 0.92727
+Is_training: False. Epoch 85 / 199, epoch_mF1= 0.93949
+acc: 0.94581 miou: 0.88652 mf1: 0.93949 iou_0: 0.92131 iou_1: 0.85174 F1_0: 0.95904 F1_1: 0.91993 precision_0: 0.97940 precision_1: 0.88401 recall_0: 0.93952 recall_1: 0.95890 
+
+Lastest model updated. Epoch_acc=0.9395, Historical_best_acc=0.9571 (at epoch 83)
+
+lr: 0.0057214
+Is_training: True. [86,199][1,1200], imps: 523.32, est: 10.46h, G_loss: 0.10044, running_mf1: 0.95893
+Is_training: True. [86,199][1001,1200], imps: 523.66, est: 10.37h, G_loss: 0.11034, running_mf1: 0.95352
+Is_training: True. Epoch 86 / 199, epoch_mF1= 0.96266
+acc: 0.96582 miou: 0.92822 mf1: 0.96266 iou_0: 0.94842 iou_1: 0.90803 F1_0: 0.97353 F1_1: 0.95180 precision_0: 0.97263 precision_1: 0.95339 recall_0: 0.97442 recall_1: 0.95021 
+
+Begin evaluation（val）...
+Is_training: False. [86,199][1,114], imps: 517.62, est: 10.57h, G_loss: 0.06112, running_mf1: 0.96506
+Is_training: False. Epoch 86 / 199, epoch_mF1= 0.95192
+acc: 0.95722 miou: 0.90869 mf1: 0.95192 iou_0: 0.93778 iou_1: 0.87959 F1_0: 0.96789 F1_1: 0.93594 precision_0: 0.98149 precision_1: 0.91076 recall_0: 0.95466 recall_1: 0.96256 
+
+Lastest model updated. Epoch_acc=0.9519, Historical_best_acc=0.9571 (at epoch 83)
+
+lr: 0.0056716
+Is_training: True. [87,199][1,1200], imps: 523.34, est: 10.36h, G_loss: 0.09353, running_mf1: 0.95406
+Is_training: True. [87,199][1001,1200], imps: 523.68, est: 10.28h, G_loss: 0.05567, running_mf1: 0.97878
+Is_training: True. Epoch 87 / 199, epoch_mF1= 0.97151
+acc: 0.97392 miou: 0.94473 mf1: 0.97151 iou_0: 0.96040 iou_1: 0.92905 F1_0: 0.97980 F1_1: 0.96322 precision_0: 0.97934 precision_1: 0.96405 recall_0: 0.98027 recall_1: 0.96239 
+
+Begin evaluation（val）...
+Is_training: False. [87,199][1,114], imps: 517.71, est: 10.48h, G_loss: 0.04941, running_mf1: 0.93513
+Is_training: False. Epoch 87 / 199, epoch_mF1= 0.95359
+acc: 0.95887 miou: 0.91173 mf1: 0.95359 iou_0: 0.94032 iou_1: 0.88314 F1_0: 0.96924 F1_1: 0.93794 precision_0: 0.97911 precision_1: 0.91926 recall_0: 0.95957 recall_1: 0.95741 
+
+Lastest model updated. Epoch_acc=0.9536, Historical_best_acc=0.9571 (at epoch 83)
+
+lr: 0.0056219
+Is_training: True. [88,199][1,1200], imps: 523.37, est: 10.27h, G_loss: 0.06237, running_mf1: 0.97114
+Is_training: True. [88,199][1001,1200], imps: 523.69, est: 10.19h, G_loss: 0.10861, running_mf1: 0.95455
+Is_training: True. Epoch 88 / 199, epoch_mF1= 0.96341
+acc: 0.96652 miou: 0.92962 mf1: 0.96341 iou_0: 0.94945 iou_1: 0.90979 F1_0: 0.97407 F1_1: 0.95276 precision_0: 0.97337 precision_1: 0.95401 recall_0: 0.97477 recall_1: 0.95152 
+
+Begin evaluation（val）...
+Is_training: False. [88,199][1,114], imps: 517.79, est: 10.38h, G_loss: 0.29268, running_mf1: 0.86796
+Is_training: False. Epoch 88 / 199, epoch_mF1= 0.86474
+acc: 0.87568 miou: 0.76373 mf1: 0.86474 iou_0: 0.82351 iou_1: 0.70395 F1_0: 0.90321 F1_1: 0.82626 precision_0: 0.95230 precision_1: 0.75628 recall_0: 0.85894 recall_1: 0.91050 
+
+Lastest model updated. Epoch_acc=0.8647, Historical_best_acc=0.9571 (at epoch 83)
+
+lr: 0.0055721
+Is_training: True. [89,199][1,1200], imps: 523.39, est: 10.18h, G_loss: 0.18404, running_mf1: 0.90439
+Is_training: True. [89,199][1001,1200], imps: 523.72, est: 10.10h, G_loss: 0.07783, running_mf1: 0.96755
+Is_training: True. Epoch 89 / 199, epoch_mF1= 0.95850
+acc: 0.96201 miou: 0.92056 mf1: 0.95850 iou_0: 0.94284 iou_1: 0.89828 F1_0: 0.97058 F1_1: 0.94642 precision_0: 0.96948 precision_1: 0.94837 recall_0: 0.97167 recall_1: 0.94447 
+
+Begin evaluation（val）...
+Is_training: False. [89,199][1,114], imps: 517.88, est: 10.29h, G_loss: 0.08965, running_mf1: 0.92949
+Is_training: False. Epoch 89 / 199, epoch_mF1= 0.92323
+acc: 0.93042 miou: 0.85830 mf1: 0.92323 iou_0: 0.89885 iou_1: 0.81775 F1_0: 0.94673 F1_1: 0.89974 precision_0: 0.98022 precision_1: 0.84538 recall_0: 0.91545 recall_1: 0.96156 
+
+Lastest model updated. Epoch_acc=0.9232, Historical_best_acc=0.9571 (at epoch 83)
+
+lr: 0.0055224
+Is_training: True. [90,199][1,1200], imps: 523.41, est: 10.09h, G_loss: 0.11259, running_mf1: 0.95246
+Is_training: True. [90,199][1001,1200], imps: 523.73, est: 10.00h, G_loss: 0.07220, running_mf1: 0.96538
+Is_training: True. Epoch 90 / 199, epoch_mF1= 0.96398
+acc: 0.96703 miou: 0.93066 mf1: 0.96398 iou_0: 0.95021 iou_1: 0.91111 F1_0: 0.97447 F1_1: 0.95349 precision_0: 0.97367 precision_1: 0.95491 recall_0: 0.97526 recall_1: 0.95207 
+
+Begin evaluation（val）...
+Is_training: False. [90,199][1,114], imps: 517.96, est: 10.19h, G_loss: 0.04764, running_mf1: 0.93400
+Is_training: False. Epoch 90 / 199, epoch_mF1= 0.95187
+acc: 0.95730 miou: 0.90861 mf1: 0.95187 iou_0: 0.93805 iou_1: 0.87917 F1_0: 0.96804 F1_1: 0.93570 precision_0: 0.97886 precision_1: 0.91534 recall_0: 0.95745 recall_1: 0.95699 
+
+Lastest model updated. Epoch_acc=0.9519, Historical_best_acc=0.9571 (at epoch 83)
+
+lr: 0.0054726
+Is_training: True. [91,199][1,1200], imps: 523.43, est: 10.00h, G_loss: 0.08230, running_mf1: 0.96477
+Is_training: True. [91,199][1001,1200], imps: 523.74, est: 9.91h, G_loss: 0.07824, running_mf1: 0.96395
+Is_training: True. Epoch 91 / 199, epoch_mF1= 0.97142
+acc: 0.97386 miou: 0.94456 mf1: 0.97142 iou_0: 0.96033 iou_1: 0.92880 F1_0: 0.97976 F1_1: 0.96308 precision_0: 0.97915 precision_1: 0.96419 recall_0: 0.98038 recall_1: 0.96198 
+
+Begin evaluation（val）...
+Is_training: False. [91,199][1,114], imps: 518.03, est: 10.10h, G_loss: 0.05908, running_mf1: 0.96980
+Is_training: False. Epoch 91 / 199, epoch_mF1= 0.95788
+acc: 0.96262 miou: 0.91952 mf1: 0.95788 iou_0: 0.94554 iou_1: 0.89350 F1_0: 0.97201 F1_1: 0.94375 precision_0: 0.98327 precision_1: 0.92253 recall_0: 0.96100 recall_1: 0.96598 
+
+Lastest model updated. Epoch_acc=0.9579, Historical_best_acc=0.9571 (at epoch 83)
+
+**********Best model updated!
+
+lr: 0.0054229
+Is_training: True. [92,199][1,1200], imps: 523.44, est: 9.90h, G_loss: 0.09007, running_mf1: 0.96173
+Is_training: True. [92,199][1001,1200], imps: 523.76, est: 9.82h, G_loss: 0.08434, running_mf1: 0.96030
+Is_training: True. Epoch 92 / 199, epoch_mF1= 0.97288
+acc: 0.97518 miou: 0.94730 mf1: 0.97288 iou_0: 0.96228 iou_1: 0.93233 F1_0: 0.98078 F1_1: 0.96498 precision_0: 0.98019 precision_1: 0.96603 recall_0: 0.98137 recall_1: 0.96392 
+
+Begin evaluation（val）...
+Is_training: False. [92,199][1,114], imps: 518.11, est: 10.01h, G_loss: 0.04957, running_mf1: 0.95504
+Is_training: False. Epoch 92 / 199, epoch_mF1= 0.96088
+acc: 0.96537 miou: 0.92503 mf1: 0.96088 iou_0: 0.94956 iou_1: 0.90049 F1_0: 0.97413 F1_1: 0.94764 precision_0: 0.98302 precision_1: 0.93061 recall_0: 0.96540 recall_1: 0.96531 
+
+Lastest model updated. Epoch_acc=0.9609, Historical_best_acc=0.9579 (at epoch 91)
+
+**********Best model updated!
+
+lr: 0.0053731
+Is_training: True. [93,199][1,1200], imps: 523.46, est: 9.81h, G_loss: 0.05111, running_mf1: 0.97094
+Is_training: True. [93,199][1001,1200], imps: 523.78, est: 9.73h, G_loss: 0.06591, running_mf1: 0.97060
+Is_training: True. Epoch 93 / 199, epoch_mF1= 0.96600
+acc: 0.96890 miou: 0.93442 mf1: 0.96600 iou_0: 0.95300 iou_1: 0.91584 F1_0: 0.97593 F1_1: 0.95607 precision_0: 0.97505 precision_1: 0.95765 recall_0: 0.97682 recall_1: 0.95450 
+
+Begin evaluation（val）...
+Is_training: False. [93,199][1,114], imps: 518.18, est: 9.91h, G_loss: 0.06512, running_mf1: 0.87084
+Is_training: False. Epoch 93 / 199, epoch_mF1= 0.90352
+acc: 0.91240 miou: 0.82532 mf1: 0.90352 iou_0: 0.87405 iou_1: 0.77659 F1_0: 0.93279 F1_1: 0.87425 precision_0: 0.96791 precision_1: 0.81868 recall_0: 0.90013 recall_1: 0.93791 
+
+Lastest model updated. Epoch_acc=0.9035, Historical_best_acc=0.9609 (at epoch 92)
+
+lr: 0.0053234
+Is_training: True. [94,199][1,1200], imps: 523.48, est: 9.72h, G_loss: 0.10864, running_mf1: 0.94757
+Is_training: True. [94,199][1001,1200], imps: 523.79, est: 9.64h, G_loss: 0.07497, running_mf1: 0.96681
+Is_training: True. Epoch 94 / 199, epoch_mF1= 0.96264
+acc: 0.96583 miou: 0.92818 mf1: 0.96264 iou_0: 0.94848 iou_1: 0.90789 F1_0: 0.97356 F1_1: 0.95172 precision_0: 0.97239 precision_1: 0.95381 recall_0: 0.97473 recall_1: 0.94964 
+
+Begin evaluation（val）...
+Is_training: False. [94,199][1,114], imps: 518.26, est: 9.82h, G_loss: 0.05236, running_mf1: 0.92906
+Is_training: False. Epoch 94 / 199, epoch_mF1= 0.94535
+acc: 0.95104 miou: 0.89690 mf1: 0.94535 iou_0: 0.92861 iou_1: 0.86519 F1_0: 0.96298 F1_1: 0.92772 precision_0: 0.98385 precision_1: 0.89083 recall_0: 0.94298 recall_1: 0.96780 
+
+Lastest model updated. Epoch_acc=0.9454, Historical_best_acc=0.9609 (at epoch 92)
+
+lr: 0.0052736
+Is_training: True. [95,199][1,1200], imps: 523.50, est: 9.63h, G_loss: 0.08453, running_mf1: 0.96311
+Is_training: True. [95,199][1001,1200], imps: 523.81, est: 9.55h, G_loss: 0.06662, running_mf1: 0.96848
+Is_training: True. Epoch 95 / 199, epoch_mF1= 0.97353
+acc: 0.97576 miou: 0.94853 mf1: 0.97353 iou_0: 0.96313 iou_1: 0.93392 F1_0: 0.98122 F1_1: 0.96583 precision_0: 0.98069 precision_1: 0.96678 recall_0: 0.98175 recall_1: 0.96489 
+
+Begin evaluation（val）...
+Is_training: False. [95,199][1,114], imps: 518.33, est: 9.72h, G_loss: 0.04575, running_mf1: 0.92322
+Is_training: False. Epoch 95 / 199, epoch_mF1= 0.95981
+acc: 0.96435 miou: 0.92305 mf1: 0.95981 iou_0: 0.94803 iou_1: 0.89807 F1_0: 0.97332 F1_1: 0.94630 precision_0: 0.98402 precision_1: 0.92603 recall_0: 0.96285 recall_1: 0.96747 
+
+Lastest model updated. Epoch_acc=0.9598, Historical_best_acc=0.9609 (at epoch 92)
+
+lr: 0.0052239
+Is_training: True. [96,199][1,1200], imps: 523.52, est: 9.54h, G_loss: 0.05343, running_mf1: 0.97698
+Is_training: True. [96,199][1001,1200], imps: 523.81, est: 9.45h, G_loss: 0.05193, running_mf1: 0.97287
+Is_training: True. Epoch 96 / 199, epoch_mF1= 0.97545
+acc: 0.97753 miou: 0.95218 mf1: 0.97545 iou_0: 0.96577 iou_1: 0.93859 F1_0: 0.98259 F1_1: 0.96832 precision_0: 0.98221 precision_1: 0.96899 recall_0: 0.98296 recall_1: 0.96765 
+
+Begin evaluation（val）...
+Is_training: False. [96,199][1,114], imps: 518.33, est: 9.63h, G_loss: 0.02702, running_mf1: 0.90143
+Is_training: False. Epoch 96 / 199, epoch_mF1= 0.96141
+acc: 0.96579 miou: 0.92598 mf1: 0.96141 iou_0: 0.95011 iou_1: 0.90186 F1_0: 0.97442 F1_1: 0.94840 precision_0: 0.98439 precision_1: 0.92939 recall_0: 0.96464 recall_1: 0.96819 
+
+Lastest model updated. Epoch_acc=0.9614, Historical_best_acc=0.9609 (at epoch 92)
+
+**********Best model updated!
+
+lr: 0.0051741
+Is_training: True. [97,199][1,1200], imps: 523.38, est: 9.45h, G_loss: 0.05254, running_mf1: 0.97668
+Is_training: True. [97,199][1001,1200], imps: 523.68, est: 9.36h, G_loss: 0.06773, running_mf1: 0.96940
+Is_training: True. Epoch 97 / 199, epoch_mF1= 0.96921
+acc: 0.97182 miou: 0.94040 mf1: 0.96921 iou_0: 0.95730 iou_1: 0.92351 F1_0: 0.97818 F1_1: 0.96023 precision_0: 0.97743 precision_1: 0.96159 recall_0: 0.97894 recall_1: 0.95888 
+
+Begin evaluation（val）...
+Is_training: False. [97,199][1,114], imps: 518.32, est: 9.54h, G_loss: 0.15597, running_mf1: 0.86043
+Is_training: False. Epoch 97 / 199, epoch_mF1= 0.87485
+acc: 0.88288 miou: 0.77895 mf1: 0.87485 iou_0: 0.82906 iou_1: 0.72885 F1_0: 0.90654 F1_1: 0.84316 precision_0: 0.98298 precision_1: 0.74583 recall_0: 0.84113 recall_1: 0.96971 
+
+Lastest model updated. Epoch_acc=0.8749, Historical_best_acc=0.9614 (at epoch 96)
+
+lr: 0.0051244
+Is_training: True. [98,199][1,1200], imps: 523.40, est: 9.35h, G_loss: 0.19666, running_mf1: 0.92048
+Is_training: True. [98,199][1001,1200], imps: 523.70, est: 9.27h, G_loss: 0.11716, running_mf1: 0.95366
+Is_training: True. Epoch 98 / 199, epoch_mF1= 0.95443
+acc: 0.95831 miou: 0.91313 mf1: 0.95443 iou_0: 0.93748 iou_1: 0.88878 F1_0: 0.96773 F1_1: 0.94112 precision_0: 0.96643 precision_1: 0.94343 recall_0: 0.96904 recall_1: 0.93882 
+
+Begin evaluation（val）...
+Is_training: False. [98,199][1,114], imps: 518.39, est: 9.44h, G_loss: 0.08092, running_mf1: 0.95266
+Is_training: False. Epoch 98 / 199, epoch_mF1= 0.94490
+acc: 0.95046 miou: 0.89607 mf1: 0.94490 iou_0: 0.92753 iou_1: 0.86462 F1_0: 0.96240 F1_1: 0.92739 precision_0: 0.98710 precision_1: 0.88464 recall_0: 0.93891 recall_1: 0.97448 
+
+Lastest model updated. Epoch_acc=0.9449, Historical_best_acc=0.9614 (at epoch 96)
+
+lr: 0.0050746
+Is_training: True. [99,199][1,1200], imps: 523.41, est: 9.26h, G_loss: 0.08767, running_mf1: 0.96464
+Is_training: True. [99,199][1001,1200], imps: 523.71, est: 9.18h, G_loss: 0.05147, running_mf1: 0.97383
+Is_training: True. Epoch 99 / 199, epoch_mF1= 0.97094
+acc: 0.97341 miou: 0.94366 mf1: 0.97094 iou_0: 0.95966 iou_1: 0.92765 F1_0: 0.97942 F1_1: 0.96247 precision_0: 0.97864 precision_1: 0.96386 recall_0: 0.98019 recall_1: 0.96108 
+
+Begin evaluation（val）...
+Is_training: False. [99,199][1,114], imps: 518.45, est: 9.35h, G_loss: 0.05844, running_mf1: 0.97187
+Is_training: False. Epoch 99 / 199, epoch_mF1= 0.94481
+acc: 0.95053 miou: 0.89593 mf1: 0.94481 iou_0: 0.92786 iou_1: 0.86400 F1_0: 0.96258 F1_1: 0.92704 precision_0: 0.98390 precision_1: 0.88945 recall_0: 0.94217 recall_1: 0.96794 
+
+Lastest model updated. Epoch_acc=0.9448, Historical_best_acc=0.9614 (at epoch 96)
+
+lr: 0.0050249
+Is_training: True. [100,199][1,1200], imps: 523.43, est: 9.17h, G_loss: 0.06499, running_mf1: 0.96641
+Is_training: True. [100,199][1001,1200], imps: 523.73, est: 9.09h, G_loss: 0.03512, running_mf1: 0.97843
+Is_training: True. Epoch 100 / 199, epoch_mF1= 0.97274
+acc: 0.97505 miou: 0.94704 mf1: 0.97274 iou_0: 0.96207 iou_1: 0.93200 F1_0: 0.98067 F1_1: 0.96480 precision_0: 0.98010 precision_1: 0.96582 recall_0: 0.98124 recall_1: 0.96379 
+
+Begin evaluation（val）...
+Is_training: False. [100,199][1,114], imps: 518.52, est: 9.26h, G_loss: 0.04799, running_mf1: 0.97360
+Is_training: False. Epoch 100 / 199, epoch_mF1= 0.96358
+acc: 0.96784 miou: 0.93000 mf1: 0.96358 iou_0: 0.95320 iou_1: 0.90679 F1_0: 0.97604 F1_1: 0.95112 precision_0: 0.98227 precision_1: 0.93898 recall_0: 0.96989 recall_1: 0.96358 
+
+Lastest model updated. Epoch_acc=0.9636, Historical_best_acc=0.9614 (at epoch 96)
+
+**********Best model updated!
+
+lr: 0.0049751
+Is_training: True. [101,199][1,1200], imps: 523.45, est: 9.08h, G_loss: 0.04402, running_mf1: 0.98227
+Is_training: True. [101,199][1001,1200], imps: 523.72, est: 9.00h, G_loss: 0.04093, running_mf1: 0.97937
+Is_training: True. Epoch 101 / 199, epoch_mF1= 0.97535
+acc: 0.97743 miou: 0.95198 mf1: 0.97535 iou_0: 0.96564 iou_1: 0.93833 F1_0: 0.98252 F1_1: 0.96818 precision_0: 0.98198 precision_1: 0.96915 recall_0: 0.98305 recall_1: 0.96722 
+
+Begin evaluation（val）...
+Is_training: False. [101,199][1,114], imps: 518.57, est: 9.16h, G_loss: 0.12313, running_mf1: 0.94956
+Is_training: False. Epoch 101 / 199, epoch_mF1= 0.95324
+acc: 0.95839 miou: 0.91107 mf1: 0.95324 iou_0: 0.93942 iou_1: 0.88272 F1_0: 0.96876 F1_1: 0.93771 precision_0: 0.98250 precision_1: 0.91228 recall_0: 0.95541 recall_1: 0.96459 
+
+Lastest model updated. Epoch_acc=0.9532, Historical_best_acc=0.9636 (at epoch 100)
+
+lr: 0.0049254
+Is_training: True. [102,199][1,1200], imps: 523.45, est: 8.99h, G_loss: 0.04849, running_mf1: 0.98075
+Is_training: True. [102,199][1001,1200], imps: 523.74, est: 8.91h, G_loss: 0.05950, running_mf1: 0.97549
+Is_training: True. Epoch 102 / 199, epoch_mF1= 0.97543
+acc: 0.97750 miou: 0.95213 mf1: 0.97543 iou_0: 0.96574 iou_1: 0.93852 F1_0: 0.98257 F1_1: 0.96829 precision_0: 0.98196 precision_1: 0.96938 recall_0: 0.98318 recall_1: 0.96720 
+
+Begin evaluation（val）...
+Is_training: False. [102,199][1,114], imps: 518.64, est: 9.07h, G_loss: 0.07056, running_mf1: 0.96457
+Is_training: False. Epoch 102 / 199, epoch_mF1= 0.95879
+acc: 0.96349 miou: 0.92119 mf1: 0.95879 iou_0: 0.94685 iou_1: 0.89552 F1_0: 0.97270 F1_1: 0.94488 precision_0: 0.98235 precision_1: 0.92651 recall_0: 0.96324 recall_1: 0.96400 
+
+Lastest model updated. Epoch_acc=0.9588, Historical_best_acc=0.9636 (at epoch 100)
+
+lr: 0.0048756
+Is_training: True. [103,199][1,1200], imps: 523.47, est: 8.89h, G_loss: 0.04373, running_mf1: 0.98057
+Is_training: True. [103,199][1001,1200], imps: 523.75, est: 8.81h, G_loss: 0.07379, running_mf1: 0.96723
+Is_training: True. Epoch 103 / 199, epoch_mF1= 0.97551
+acc: 0.97759 miou: 0.95228 mf1: 0.97551 iou_0: 0.96588 iou_1: 0.93867 F1_0: 0.98264 F1_1: 0.96837 precision_0: 0.98208 precision_1: 0.96938 recall_0: 0.98321 recall_1: 0.96735 
+
+Begin evaluation（val）...
+Is_training: False. [103,199][1,114], imps: 518.70, est: 8.98h, G_loss: 0.05249, running_mf1: 0.95360
+Is_training: False. Epoch 103 / 199, epoch_mF1= 0.95976
+acc: 0.96434 miou: 0.92297 mf1: 0.95976 iou_0: 0.94806 iou_1: 0.89787 F1_0: 0.97334 F1_1: 0.94619 precision_0: 0.98309 precision_1: 0.92761 recall_0: 0.96378 recall_1: 0.96552 
+
+Lastest model updated. Epoch_acc=0.9598, Historical_best_acc=0.9636 (at epoch 100)
+
+lr: 0.0048259
+Is_training: True. [104,199][1,1200], imps: 523.49, est: 8.80h, G_loss: 0.06797, running_mf1: 0.97277
+Is_training: True. [104,199][1001,1200], imps: 523.76, est: 8.72h, G_loss: 0.16267, running_mf1: 0.93466
+Is_training: True. Epoch 104 / 199, epoch_mF1= 0.96328
+acc: 0.96640 miou: 0.92936 mf1: 0.96328 iou_0: 0.94929 iou_1: 0.90943 F1_0: 0.97399 F1_1: 0.95257 precision_0: 0.97277 precision_1: 0.95475 recall_0: 0.97521 recall_1: 0.95040 
+
+Begin evaluation（val）...
+Is_training: False. [104,199][1,114], imps: 518.76, est: 8.88h, G_loss: 0.14820, running_mf1: 0.91565
+Is_training: False. Epoch 104 / 199, epoch_mF1= 0.89272
+acc: 0.90383 miou: 0.80799 mf1: 0.89272 iou_0: 0.86434 iou_1: 0.75164 F1_0: 0.92724 F1_1: 0.85821 precision_0: 0.94802 precision_1: 0.82306 recall_0: 0.90735 recall_1: 0.89651 
+
+Lastest model updated. Epoch_acc=0.8927, Historical_best_acc=0.9636 (at epoch 100)
+
+lr: 0.0047761
+Is_training: True. [105,199][1,1200], imps: 523.50, est: 8.71h, G_loss: 0.30531, running_mf1: 0.85019
+Is_training: True. [105,199][1001,1200], imps: 523.78, est: 8.63h, G_loss: 0.06740, running_mf1: 0.96302
+Is_training: True. Epoch 105 / 199, epoch_mF1= 0.96023
+acc: 0.96363 miou: 0.92374 mf1: 0.96023 iou_0: 0.94526 iou_1: 0.90221 F1_0: 0.97186 F1_1: 0.94859 precision_0: 0.97033 precision_1: 0.95133 recall_0: 0.97339 recall_1: 0.94587 
+
+Begin evaluation（val）...
+Is_training: False. [105,199][1,114], imps: 518.82, est: 8.79h, G_loss: 0.07165, running_mf1: 0.97091
+Is_training: False. Epoch 105 / 199, epoch_mF1= 0.96077
+acc: 0.96532 miou: 0.92481 mf1: 0.96077 iou_0: 0.94957 iou_1: 0.90006 F1_0: 0.97413 F1_1: 0.94740 precision_0: 0.98148 precision_1: 0.93319 recall_0: 0.96689 recall_1: 0.96205 
+
+Lastest model updated. Epoch_acc=0.9608, Historical_best_acc=0.9636 (at epoch 100)
+
+lr: 0.0047264
+Is_training: True. [106,199][1,1200], imps: 523.52, est: 8.62h, G_loss: 0.05480, running_mf1: 0.97473
+Is_training: True. [106,199][1001,1200], imps: 523.79, est: 8.54h, G_loss: 0.06524, running_mf1: 0.96387
+Is_training: True. Epoch 106 / 199, epoch_mF1= 0.97451
+acc: 0.97667 miou: 0.95038 mf1: 0.97451 iou_0: 0.96449 iou_1: 0.93627 F1_0: 0.98192 F1_1: 0.96709 precision_0: 0.98140 precision_1: 0.96803 recall_0: 0.98245 recall_1: 0.96615 
+
+Begin evaluation（val）...
+Is_training: False. [106,199][1,114], imps: 518.88, est: 8.70h, G_loss: 0.07313, running_mf1: 0.97527
+Is_training: False. Epoch 106 / 199, epoch_mF1= 0.94850
+acc: 0.95463 miou: 0.90258 mf1: 0.94850 iou_0: 0.93474 iou_1: 0.87042 F1_0: 0.96627 F1_1: 0.93072 precision_0: 0.97030 precision_1: 0.92284 recall_0: 0.96227 recall_1: 0.93874 
+
+Lastest model updated. Epoch_acc=0.9485, Historical_best_acc=0.9636 (at epoch 100)
+
+lr: 0.0046766
+Is_training: True. [107,199][1,1200], imps: 523.54, est: 8.53h, G_loss: 0.07458, running_mf1: 0.96853
+Is_training: True. [107,199][1001,1200], imps: 523.81, est: 8.45h, G_loss: 0.05936, running_mf1: 0.97225
+Is_training: True. Epoch 107 / 199, epoch_mF1= 0.97520
+acc: 0.97730 miou: 0.95171 mf1: 0.97520 iou_0: 0.96543 iou_1: 0.93798 F1_0: 0.98241 F1_1: 0.96800 precision_0: 0.98192 precision_1: 0.96888 recall_0: 0.98290 recall_1: 0.96712 
+
+Begin evaluation（val）...
+Is_training: False. [107,199][1,114], imps: 518.95, est: 8.60h, G_loss: 0.06507, running_mf1: 0.94991
+Is_training: False. Epoch 107 / 199, epoch_mF1= 0.96195
+acc: 0.96626 miou: 0.92699 mf1: 0.96195 iou_0: 0.95074 iou_1: 0.90323 F1_0: 0.97475 F1_1: 0.94915 precision_0: 0.98530 precision_1: 0.92912 recall_0: 0.96442 recall_1: 0.97007 
+
+Lastest model updated. Epoch_acc=0.9620, Historical_best_acc=0.9636 (at epoch 100)
+
+lr: 0.0046269
+Is_training: True. [108,199][1,1200], imps: 523.56, est: 8.43h, G_loss: 0.07045, running_mf1: 0.96597
+Is_training: True. [108,199][1001,1200], imps: 523.83, est: 8.35h, G_loss: 0.03221, running_mf1: 0.98160
+Is_training: True. Epoch 108 / 199, epoch_mF1= 0.97586
+acc: 0.97790 miou: 0.95296 mf1: 0.97586 iou_0: 0.96634 iou_1: 0.93957 F1_0: 0.98288 F1_1: 0.96885 precision_0: 0.98245 precision_1: 0.96963 recall_0: 0.98332 recall_1: 0.96807 
+
+Begin evaluation（val）...
+Is_training: False. [108,199][1,114], imps: 519.01, est: 8.51h, G_loss: 0.05740, running_mf1: 0.96898
+Is_training: False. Epoch 108 / 199, epoch_mF1= 0.96643
+acc: 0.97035 miou: 0.93527 mf1: 0.96643 iou_0: 0.95676 iou_1: 0.91378 F1_0: 0.97790 F1_1: 0.95495 precision_0: 0.98436 precision_1: 0.94235 recall_0: 0.97154 recall_1: 0.96788 
+
+Lastest model updated. Epoch_acc=0.9664, Historical_best_acc=0.9636 (at epoch 100)
+
+**********Best model updated!
+
+lr: 0.0045771
+Is_training: True. [109,199][1,1200], imps: 523.57, est: 8.34h, G_loss: 0.05133, running_mf1: 0.96692
+Is_training: True. [109,199][1001,1200], imps: 523.84, est: 8.26h, G_loss: 0.07332, running_mf1: 0.96892
+Is_training: True. Epoch 109 / 199, epoch_mF1= 0.97773
+acc: 0.97962 miou: 0.95652 mf1: 0.97773 iou_0: 0.96892 iou_1: 0.94411 F1_0: 0.98422 F1_1: 0.97125 precision_0: 0.98378 precision_1: 0.97205 recall_0: 0.98466 recall_1: 0.97046 
+
+Begin evaluation（val）...
+Is_training: False. [109,199][1,114], imps: 519.06, est: 8.42h, G_loss: 0.06287, running_mf1: 0.94039
+Is_training: False. Epoch 109 / 199, epoch_mF1= 0.96145
+acc: 0.96589 miou: 0.92606 mf1: 0.96145 iou_0: 0.95032 iou_1: 0.90179 F1_0: 0.97453 F1_1: 0.94836 precision_0: 0.98284 precision_1: 0.93238 recall_0: 0.96636 recall_1: 0.96490 
+
+Lastest model updated. Epoch_acc=0.9614, Historical_best_acc=0.9664 (at epoch 108)
+
+lr: 0.0045274
+Is_training: True. [110,199][1,1200], imps: 523.59, est: 8.25h, G_loss: 0.04998, running_mf1: 0.97752
+Is_training: True. [110,199][1001,1200], imps: 523.86, est: 8.17h, G_loss: 0.10392, running_mf1: 0.95171
+Is_training: True. Epoch 110 / 199, epoch_mF1= 0.97137
+acc: 0.97382 miou: 0.94446 mf1: 0.97137 iou_0: 0.96029 iou_1: 0.92862 F1_0: 0.97974 F1_1: 0.96299 precision_0: 0.97897 precision_1: 0.96438 recall_0: 0.98052 recall_1: 0.96160 
+
+Begin evaluation（val）...
+Is_training: False. [110,199][1,114], imps: 519.12, est: 8.32h, G_loss: 0.06652, running_mf1: 0.96778
+Is_training: False. Epoch 110 / 199, epoch_mF1= 0.94702
+acc: 0.95307 miou: 0.89993 mf1: 0.94702 iou_0: 0.93221 iou_1: 0.86764 F1_0: 0.96492 F1_1: 0.92913 precision_0: 0.97433 precision_1: 0.91134 recall_0: 0.95568 recall_1: 0.94763 
+
+Lastest model updated. Epoch_acc=0.9470, Historical_best_acc=0.9664 (at epoch 108)
+
+lr: 0.0044776
+Is_training: True. [111,199][1,1200], imps: 523.61, est: 8.16h, G_loss: 0.07653, running_mf1: 0.96336
+Is_training: True. [111,199][1001,1200], imps: 523.87, est: 8.08h, G_loss: 0.06175, running_mf1: 0.96891
+Is_training: True. Epoch 111 / 199, epoch_mF1= 0.96160
+acc: 0.96486 miou: 0.92627 mf1: 0.96160 iou_0: 0.94701 iou_1: 0.90552 F1_0: 0.97278 F1_1: 0.95042 precision_0: 0.97201 precision_1: 0.95180 recall_0: 0.97356 recall_1: 0.94904 
+
+Begin evaluation（val）...
+Is_training: False. [111,199][1,114], imps: 519.17, est: 8.23h, G_loss: 0.04544, running_mf1: 0.95848
+Is_training: False. Epoch 111 / 199, epoch_mF1= 0.96013
+acc: 0.96482 miou: 0.92365 mf1: 0.96013 iou_0: 0.94895 iou_1: 0.89836 F1_0: 0.97381 F1_1: 0.94646 precision_0: 0.97940 precision_1: 0.93555 recall_0: 0.96828 recall_1: 0.95763 
+
+Lastest model updated. Epoch_acc=0.9601, Historical_best_acc=0.9664 (at epoch 108)
+
+lr: 0.0044279
+Is_training: True. [112,199][1,1200], imps: 523.62, est: 8.07h, G_loss: 0.06123, running_mf1: 0.97256
+Is_training: True. [112,199][1001,1200], imps: 523.88, est: 7.99h, G_loss: 0.04519, running_mf1: 0.97961
+Is_training: True. Epoch 112 / 199, epoch_mF1= 0.97430
+acc: 0.97647 miou: 0.94999 mf1: 0.97430 iou_0: 0.96419 iou_1: 0.93580 F1_0: 0.98177 F1_1: 0.96683 precision_0: 0.98116 precision_1: 0.96793 recall_0: 0.98238 recall_1: 0.96574 
+
+Begin evaluation（val）...
+Is_training: False. [112,199][1,114], imps: 519.23, est: 8.14h, G_loss: 0.06321, running_mf1: 0.97416
+Is_training: False. Epoch 112 / 199, epoch_mF1= 0.95546
+acc: 0.96035 miou: 0.91510 mf1: 0.95546 iou_0: 0.94215 iou_1: 0.88805 F1_0: 0.97021 F1_1: 0.94070 precision_0: 0.98458 precision_1: 0.91415 recall_0: 0.95626 recall_1: 0.96884 
+
+Lastest model updated. Epoch_acc=0.9555, Historical_best_acc=0.9664 (at epoch 108)
+
+lr: 0.0043781
+Is_training: True. [113,199][1,1200], imps: 523.64, est: 7.97h, G_loss: 0.03844, running_mf1: 0.98444
+Is_training: True. [113,199][1001,1200], imps: 523.89, est: 7.89h, G_loss: 0.08416, running_mf1: 0.96406
+Is_training: True. Epoch 113 / 199, epoch_mF1= 0.96353
+acc: 0.96664 miou: 0.92983 mf1: 0.96353 iou_0: 0.94968 iou_1: 0.90998 F1_0: 0.97419 F1_1: 0.95287 precision_0: 0.97302 precision_1: 0.95497 recall_0: 0.97536 recall_1: 0.95078 
+
+Begin evaluation（val）...
+Is_training: False. [113,199][1,114], imps: 519.28, est: 8.04h, G_loss: 0.06288, running_mf1: 0.97019
+Is_training: False. Epoch 113 / 199, epoch_mF1= 0.96244
+acc: 0.96677 miou: 0.92788 mf1: 0.96244 iou_0: 0.95161 iou_1: 0.90416 F1_0: 0.97520 F1_1: 0.94967 precision_0: 0.98313 precision_1: 0.93437 recall_0: 0.96740 recall_1: 0.96548 
+
+Lastest model updated. Epoch_acc=0.9624, Historical_best_acc=0.9664 (at epoch 108)
+
+lr: 0.0043284
+Is_training: True. [114,199][1,1200], imps: 523.65, est: 7.88h, G_loss: 0.05682, running_mf1: 0.97245
+Is_training: True. [114,199][1001,1200], imps: 523.90, est: 7.80h, G_loss: 0.04984, running_mf1: 0.97538
+Is_training: True. Epoch 114 / 199, epoch_mF1= 0.97627
+acc: 0.97829 miou: 0.95373 mf1: 0.97627 iou_0: 0.96693 iou_1: 0.94054 F1_0: 0.98319 F1_1: 0.96936 precision_0: 0.98260 precision_1: 0.97042 recall_0: 0.98377 recall_1: 0.96830 
+
+Begin evaluation（val）...
+Is_training: False. [114,199][1,114], imps: 519.33, est: 7.95h, G_loss: 0.04430, running_mf1: 0.96289
+Is_training: False. Epoch 114 / 199, epoch_mF1= 0.96219
+acc: 0.96642 miou: 0.92743 mf1: 0.96219 iou_0: 0.95091 iou_1: 0.90394 F1_0: 0.97484 F1_1: 0.94955 precision_0: 0.98681 precision_1: 0.92700 recall_0: 0.96315 recall_1: 0.97322 
+
+Lastest model updated. Epoch_acc=0.9622, Historical_best_acc=0.9664 (at epoch 108)
+
+lr: 0.0042786
+Is_training: True. [115,199][1,1200], imps: 523.66, est: 7.79h, G_loss: 0.08498, running_mf1: 0.95133
+Is_training: True. [115,199][1001,1200], imps: 523.91, est: 7.71h, G_loss: 0.04135, running_mf1: 0.98119
+Is_training: True. Epoch 115 / 199, epoch_mF1= 0.97792
+acc: 0.97979 miou: 0.95688 mf1: 0.97792 iou_0: 0.96917 iou_1: 0.94458 F1_0: 0.98435 F1_1: 0.97150 precision_0: 0.98392 precision_1: 0.97226 recall_0: 0.98477 recall_1: 0.97074 
+
+Begin evaluation（val）...
+Is_training: False. [115,199][1,114], imps: 519.38, est: 7.86h, G_loss: 0.06115, running_mf1: 0.95108
+Is_training: False. Epoch 115 / 199, epoch_mF1= 0.95407
+acc: 0.95893 miou: 0.91256 mf1: 0.95407 iou_0: 0.93989 iou_1: 0.88524 F1_0: 0.96901 F1_1: 0.93913 precision_0: 0.98790 precision_1: 0.90513 recall_0: 0.95083 recall_1: 0.97577 
+
+Lastest model updated. Epoch_acc=0.9541, Historical_best_acc=0.9664 (at epoch 108)
+
+lr: 0.0042289
+Is_training: True. [116,199][1,1200], imps: 523.68, est: 7.70h, G_loss: 0.03186, running_mf1: 0.98225
+Is_training: True. [116,199][1001,1200], imps: 523.92, est: 7.62h, G_loss: 0.05573, running_mf1: 0.97695
+Is_training: True. Epoch 116 / 199, epoch_mF1= 0.97881
+acc: 0.98061 miou: 0.95858 mf1: 0.97881 iou_0: 0.97040 iou_1: 0.94676 F1_0: 0.98498 F1_1: 0.97265 precision_0: 0.98456 precision_1: 0.97340 recall_0: 0.98539 recall_1: 0.97190 
+
+Begin evaluation（val）...
+Is_training: False. [116,199][1,114], imps: 519.42, est: 7.76h, G_loss: 0.07302, running_mf1: 0.95928
+Is_training: False. Epoch 116 / 199, epoch_mF1= 0.96821
+acc: 0.97192 miou: 0.93860 mf1: 0.96821 iou_0: 0.95899 iou_1: 0.91821 F1_0: 0.97907 F1_1: 0.95736 precision_0: 0.98584 precision_1: 0.94416 recall_0: 0.97239 recall_1: 0.97094 
+
+Lastest model updated. Epoch_acc=0.9682, Historical_best_acc=0.9664 (at epoch 108)
+
+**********Best model updated!
+
+lr: 0.0041791
+Is_training: True. [117,199][1,1200], imps: 523.68, est: 7.61h, G_loss: 0.03248, running_mf1: 0.97971
+Is_training: True. [117,199][1001,1200], imps: 523.92, est: 7.53h, G_loss: 0.06054, running_mf1: 0.97608
+Is_training: True. Epoch 117 / 199, epoch_mF1= 0.97711
+acc: 0.97905 miou: 0.95534 mf1: 0.97711 iou_0: 0.96805 iou_1: 0.94262 F1_0: 0.98377 F1_1: 0.97046 precision_0: 0.98326 precision_1: 0.97138 recall_0: 0.98428 recall_1: 0.96955 
+
+Begin evaluation（val）...
+Is_training: False. [117,199][1,114], imps: 519.46, est: 7.67h, G_loss: 0.04047, running_mf1: 0.97419
+Is_training: False. Epoch 117 / 199, epoch_mF1= 0.96450
+acc: 0.96850 miou: 0.93169 mf1: 0.96450 iou_0: 0.95392 iou_1: 0.90945 F1_0: 0.97642 F1_1: 0.95258 precision_0: 0.98746 precision_1: 0.93164 recall_0: 0.96563 recall_1: 0.97448 
+
+Lastest model updated. Epoch_acc=0.9645, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0041294
+Is_training: True. [118,199][1,1200], imps: 523.68, est: 7.52h, G_loss: 0.04785, running_mf1: 0.97275
+Is_training: True. [118,199][1001,1200], imps: 523.93, est: 7.44h, G_loss: 0.05440, running_mf1: 0.97764
+Is_training: True. Epoch 118 / 199, epoch_mF1= 0.97939
+acc: 0.98113 miou: 0.95968 mf1: 0.97939 iou_0: 0.97119 iou_1: 0.94817 F1_0: 0.98538 F1_1: 0.97340 precision_0: 0.98495 precision_1: 0.97419 recall_0: 0.98582 recall_1: 0.97261 
+
+Begin evaluation（val）...
+Is_training: False. [118,199][1,114], imps: 519.51, est: 7.58h, G_loss: 0.05836, running_mf1: 0.95239
+Is_training: False. Epoch 118 / 199, epoch_mF1= 0.96781
+acc: 0.97154 miou: 0.93785 mf1: 0.96781 iou_0: 0.95840 iou_1: 0.91730 F1_0: 0.97876 F1_1: 0.95686 precision_0: 0.98653 precision_1: 0.94180 recall_0: 0.97111 recall_1: 0.97242 
+
+Lastest model updated. Epoch_acc=0.9678, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0040796
+Is_training: True. [119,199][1,1200], imps: 523.69, est: 7.42h, G_loss: 0.04923, running_mf1: 0.97938
+Is_training: True. [119,199][1001,1200], imps: 523.93, est: 7.34h, G_loss: 0.10369, running_mf1: 0.96279
+Is_training: True. Epoch 119 / 199, epoch_mF1= 0.95974
+acc: 0.96319 miou: 0.92285 mf1: 0.95974 iou_0: 0.94462 iou_1: 0.90109 F1_0: 0.97152 F1_1: 0.94797 precision_0: 0.96972 precision_1: 0.95119 recall_0: 0.97332 recall_1: 0.94477 
+
+Begin evaluation（val）...
+Is_training: False. [119,199][1,114], imps: 519.55, est: 7.48h, G_loss: 0.09292, running_mf1: 0.91697
+Is_training: False. Epoch 119 / 199, epoch_mF1= 0.87309
+acc: 0.88171 miou: 0.77630 mf1: 0.87309 iou_0: 0.82841 iou_1: 0.72418 F1_0: 0.90616 F1_1: 0.84003 precision_0: 0.97595 precision_1: 0.74875 recall_0: 0.84568 recall_1: 0.95666 
+
+Lastest model updated. Epoch_acc=0.8731, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0040299
+Is_training: True. [120,199][1,1200], imps: 523.70, est: 7.33h, G_loss: 0.12655, running_mf1: 0.94943
+Is_training: True. [120,199][1001,1200], imps: 523.94, est: 7.25h, G_loss: 0.04959, running_mf1: 0.97427
+Is_training: True. Epoch 120 / 199, epoch_mF1= 0.96500
+acc: 0.96798 miou: 0.93255 mf1: 0.96500 iou_0: 0.95163 iou_1: 0.91348 F1_0: 0.97522 F1_1: 0.95478 precision_0: 0.97423 precision_1: 0.95655 recall_0: 0.97621 recall_1: 0.95302 
+
+Begin evaluation（val）...
+Is_training: False. [120,199][1,114], imps: 519.59, est: 7.39h, G_loss: 0.05634, running_mf1: 0.95274
+Is_training: False. Epoch 120 / 199, epoch_mF1= 0.96262
+acc: 0.96689 miou: 0.92822 mf1: 0.96262 iou_0: 0.95171 iou_1: 0.90474 F1_0: 0.97526 F1_1: 0.94999 precision_0: 0.98457 precision_1: 0.93216 recall_0: 0.96611 recall_1: 0.96852 
+
+Lastest model updated. Epoch_acc=0.9626, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0039801
+Is_training: True. [121,199][1,1200], imps: 523.71, est: 7.24h, G_loss: 0.07245, running_mf1: 0.96511
+Is_training: True. [121,199][1001,1200], imps: 523.94, est: 7.16h, G_loss: 0.06374, running_mf1: 0.97265
+Is_training: True. Epoch 121 / 199, epoch_mF1= 0.97658
+acc: 0.97855 miou: 0.95432 mf1: 0.97658 iou_0: 0.96730 iou_1: 0.94134 F1_0: 0.98338 F1_1: 0.96978 precision_0: 0.98301 precision_1: 0.97045 recall_0: 0.98375 recall_1: 0.96911 
+
+Begin evaluation（val）...
+Is_training: False. [121,199][1,114], imps: 519.63, est: 7.30h, G_loss: 0.05580, running_mf1: 0.95140
+Is_training: False. Epoch 121 / 199, epoch_mF1= 0.96066
+acc: 0.96501 miou: 0.92460 mf1: 0.96066 iou_0: 0.94883 iou_1: 0.90036 F1_0: 0.97374 F1_1: 0.94757 precision_0: 0.98713 precision_1: 0.92258 recall_0: 0.96071 recall_1: 0.97395 
+
+Lastest model updated. Epoch_acc=0.9607, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0039303
+Is_training: True. [122,199][1,1200], imps: 523.72, est: 7.15h, G_loss: 0.08203, running_mf1: 0.95843
+Is_training: True. [122,199][1001,1200], imps: 523.95, est: 7.07h, G_loss: 0.06155, running_mf1: 0.97391
+Is_training: True. Epoch 122 / 199, epoch_mF1= 0.97928
+acc: 0.98104 miou: 0.95947 mf1: 0.97928 iou_0: 0.97106 iou_1: 0.94788 F1_0: 0.98532 F1_1: 0.97324 precision_0: 0.98492 precision_1: 0.97396 recall_0: 0.98572 recall_1: 0.97253 
+
+Begin evaluation（val）...
+Is_training: False. [122,199][1,114], imps: 519.68, est: 7.20h, G_loss: 0.03192, running_mf1: 0.96209
+Is_training: False. Epoch 122 / 199, epoch_mF1= 0.96584
+acc: 0.96976 miou: 0.93418 mf1: 0.96584 iou_0: 0.95581 iou_1: 0.91254 F1_0: 0.97741 F1_1: 0.95427 precision_0: 0.98630 precision_1: 0.93718 recall_0: 0.96868 recall_1: 0.97200 
+
+Lastest model updated. Epoch_acc=0.9658, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0038806
+Is_training: True. [123,199][1,1200], imps: 523.73, est: 7.06h, G_loss: 0.04269, running_mf1: 0.98052
+Is_training: True. [123,199][1001,1200], imps: 523.81, est: 6.98h, G_loss: 0.04112, running_mf1: 0.98172
+Is_training: True. Epoch 123 / 199, epoch_mF1= 0.97974
+acc: 0.98146 miou: 0.96035 mf1: 0.97974 iou_0: 0.97168 iou_1: 0.94902 F1_0: 0.98564 F1_1: 0.97385 precision_0: 0.98520 precision_1: 0.97463 recall_0: 0.98607 recall_1: 0.97306 
+
+Begin evaluation（val）...
+Is_training: False. [123,199][1,114], imps: 519.55, est: 7.11h, G_loss: 0.06029, running_mf1: 0.93923
+Is_training: False. Epoch 123 / 199, epoch_mF1= 0.96769
+acc: 0.97143 miou: 0.93762 mf1: 0.96769 iou_0: 0.95824 iou_1: 0.91701 F1_0: 0.97868 F1_1: 0.95671 precision_0: 0.98656 precision_1: 0.94144 recall_0: 0.97092 recall_1: 0.97248 
+
+Lastest model updated. Epoch_acc=0.9677, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0038308
+Is_training: True. [124,199][1,1200], imps: 523.56, est: 6.97h, G_loss: 0.04346, running_mf1: 0.98054
+Is_training: True. [124,199][1001,1200], imps: 523.65, est: 6.89h, G_loss: 0.04287, running_mf1: 0.97443
+Is_training: True. Epoch 124 / 199, epoch_mF1= 0.97991
+acc: 0.98161 miou: 0.96067 mf1: 0.97991 iou_0: 0.97191 iou_1: 0.94943 F1_0: 0.98575 F1_1: 0.97406 precision_0: 0.98536 precision_1: 0.97476 recall_0: 0.98614 recall_1: 0.97336 
+
+Begin evaluation（val）...
+Is_training: False. [124,199][1,114], imps: 519.42, est: 7.02h, G_loss: 0.08430, running_mf1: 0.92455
+Is_training: False. Epoch 124 / 199, epoch_mF1= 0.93896
+acc: 0.94499 miou: 0.88556 mf1: 0.93896 iou_0: 0.91965 iou_1: 0.85148 F1_0: 0.95814 F1_1: 0.91978 precision_0: 0.98549 precision_1: 0.87335 recall_0: 0.93227 recall_1: 0.97144 
+
+Lastest model updated. Epoch_acc=0.9390, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0037811
+Is_training: True. [125,199][1,1200], imps: 523.39, est: 6.88h, G_loss: 0.07356, running_mf1: 0.95591
+Is_training: True. [125,199][1001,1200], imps: 523.49, est: 6.80h, G_loss: 0.09774, running_mf1: 0.95495
+Is_training: True. Epoch 125 / 199, epoch_mF1= 0.97648
+acc: 0.97847 miou: 0.95412 mf1: 0.97648 iou_0: 0.96720 iou_1: 0.94104 F1_0: 0.98333 F1_1: 0.96962 precision_0: 0.98275 precision_1: 0.97067 recall_0: 0.98391 recall_1: 0.96858 
+
+Begin evaluation（val）...
+Is_training: False. [125,199][1,114], imps: 519.28, est: 6.93h, G_loss: 0.08620, running_mf1: 0.96184
+Is_training: False. Epoch 125 / 199, epoch_mF1= 0.95669
+acc: 0.96148 miou: 0.91734 mf1: 0.95669 iou_0: 0.94381 iou_1: 0.89087 F1_0: 0.97109 F1_1: 0.94229 precision_0: 0.98449 precision_1: 0.91736 recall_0: 0.95805 recall_1: 0.96861 
+
+Lastest model updated. Epoch_acc=0.9567, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0037313
+Is_training: True. [126,199][1,1200], imps: 523.22, est: 6.79h, G_loss: 0.09120, running_mf1: 0.96291
+Is_training: True. [126,199][1001,1200], imps: 523.31, est: 6.71h, G_loss: 0.03879, running_mf1: 0.98377
+Is_training: True. Epoch 126 / 199, epoch_mF1= 0.97386
+acc: 0.97608 miou: 0.94915 mf1: 0.97386 iou_0: 0.96363 iou_1: 0.93467 F1_0: 0.98148 F1_1: 0.96623 precision_0: 0.98087 precision_1: 0.96733 recall_0: 0.98209 recall_1: 0.96514 
+
+Begin evaluation（val）...
+Is_training: False. [126,199][1,114], imps: 519.11, est: 6.84h, G_loss: 0.06359, running_mf1: 0.97885
+Is_training: False. Epoch 126 / 199, epoch_mF1= 0.96053
+acc: 0.96492 miou: 0.92436 mf1: 0.96053 iou_0: 0.94874 iou_1: 0.89998 F1_0: 0.97370 F1_1: 0.94736 precision_0: 0.98632 precision_1: 0.92369 recall_0: 0.96139 recall_1: 0.97227 
+
+Lastest model updated. Epoch_acc=0.9605, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0036816
+Is_training: True. [127,199][1,1200], imps: 523.03, est: 6.70h, G_loss: 0.04416, running_mf1: 0.98184
+Is_training: True. [127,199][1001,1200], imps: 523.08, est: 6.62h, G_loss: 0.02975, running_mf1: 0.98592
+Is_training: True. Epoch 127 / 199, epoch_mF1= 0.97943
+acc: 0.98117 miou: 0.95976 mf1: 0.97943 iou_0: 0.97124 iou_1: 0.94828 F1_0: 0.98541 F1_1: 0.97345 precision_0: 0.98501 precision_1: 0.97417 recall_0: 0.98581 recall_1: 0.97273 
+
+Begin evaluation（val）...
+Is_training: False. [127,199][1,114], imps: 518.94, est: 6.75h, G_loss: 0.03465, running_mf1: 0.97144
+Is_training: False. Epoch 127 / 199, epoch_mF1= 0.96518
+acc: 0.96909 miou: 0.93294 mf1: 0.96518 iou_0: 0.95476 iou_1: 0.91113 F1_0: 0.97685 F1_1: 0.95350 precision_0: 0.98822 precision_1: 0.93197 recall_0: 0.96575 recall_1: 0.97605 
+
+Lastest model updated. Epoch_acc=0.9652, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0036318
+Is_training: True. [128,199][1,1200], imps: 522.82, est: 6.61h, G_loss: 0.06005, running_mf1: 0.97196
+Is_training: True. [128,199][1001,1200], imps: 522.77, est: 6.53h, G_loss: 0.05918, running_mf1: 0.97619
+Is_training: True. Epoch 128 / 199, epoch_mF1= 0.97882
+acc: 0.98061 miou: 0.95859 mf1: 0.97882 iou_0: 0.97040 iou_1: 0.94678 F1_0: 0.98498 F1_1: 0.97266 precision_0: 0.98455 precision_1: 0.97343 recall_0: 0.98541 recall_1: 0.97189 
+
+Begin evaluation（val）...
+Is_training: False. [128,199][1,114], imps: 518.68, est: 6.66h, G_loss: 0.05267, running_mf1: 0.93561
+Is_training: False. Epoch 128 / 199, epoch_mF1= 0.94686
+acc: 0.95241 miou: 0.89960 mf1: 0.94686 iou_0: 0.93056 iou_1: 0.86863 F1_0: 0.96403 F1_1: 0.92970 precision_0: 0.98455 precision_1: 0.89331 recall_0: 0.94435 recall_1: 0.96917 
+
+Lastest model updated. Epoch_acc=0.9469, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0035821
+Is_training: True. [129,199][1,1200], imps: 522.52, est: 6.52h, G_loss: 0.06514, running_mf1: 0.96999
+Is_training: True. [129,199][1001,1200], imps: 522.59, est: 6.44h, G_loss: 0.02661, running_mf1: 0.98522
+Is_training: True. Epoch 129 / 199, epoch_mF1= 0.96773
+acc: 0.97048 miou: 0.93764 mf1: 0.96773 iou_0: 0.95530 iou_1: 0.91998 F1_0: 0.97714 F1_1: 0.95833 precision_0: 0.97619 precision_1: 0.96002 recall_0: 0.97809 recall_1: 0.95663 
+
+Begin evaluation（val）...
+Is_training: False. [129,199][1,114], imps: 518.52, est: 6.57h, G_loss: 0.05479, running_mf1: 0.95409
+Is_training: False. Epoch 129 / 199, epoch_mF1= 0.96045
+acc: 0.96488 miou: 0.92423 mf1: 0.96045 iou_0: 0.94870 iou_1: 0.89975 F1_0: 0.97368 F1_1: 0.94723 precision_0: 0.98573 precision_1: 0.92457 recall_0: 0.96192 recall_1: 0.97103 
+
+Lastest model updated. Epoch_acc=0.9605, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0035323
+Is_training: True. [130,199][1,1200], imps: 522.34, est: 6.43h, G_loss: 0.03419, running_mf1: 0.98449
+Is_training: True. [130,199][1001,1200], imps: 522.51, est: 6.35h, G_loss: 0.02129, running_mf1: 0.99079
+Is_training: True. Epoch 130 / 199, epoch_mF1= 0.97831
+acc: 0.98016 miou: 0.95761 mf1: 0.97831 iou_0: 0.96974 iou_1: 0.94549 F1_0: 0.98464 F1_1: 0.97198 precision_0: 0.98417 precision_1: 0.97281 recall_0: 0.98510 recall_1: 0.97114 
+
+Begin evaluation（val）...
+Is_training: False. [130,199][1,114], imps: 518.49, est: 6.48h, G_loss: 0.04520, running_mf1: 0.96629
+Is_training: False. Epoch 130 / 199, epoch_mF1= 0.95980
+acc: 0.96411 miou: 0.92302 mf1: 0.95980 iou_0: 0.94735 iou_1: 0.89870 F1_0: 0.97296 F1_1: 0.94665 precision_0: 0.99038 precision_1: 0.91490 recall_0: 0.95615 recall_1: 0.98068 
+
+Lastest model updated. Epoch_acc=0.9598, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0034826
+Is_training: True. [131,199][1,1200], imps: 522.28, est: 6.34h, G_loss: 0.04689, running_mf1: 0.97808
+Is_training: True. [131,199][1001,1200], imps: 522.35, est: 6.26h, G_loss: 0.04381, running_mf1: 0.98270
+Is_training: True. Epoch 131 / 199, epoch_mF1= 0.98058
+acc: 0.98223 miou: 0.96196 mf1: 0.98058 iou_0: 0.97284 iou_1: 0.95109 F1_0: 0.98623 F1_1: 0.97493 precision_0: 0.98587 precision_1: 0.97558 recall_0: 0.98659 recall_1: 0.97429 
+
+Begin evaluation（val）...
+Is_training: False. [131,199][1,114], imps: 518.34, est: 6.39h, G_loss: 0.03705, running_mf1: 0.95126
+Is_training: False. Epoch 131 / 199, epoch_mF1= 0.96671
+acc: 0.97054 miou: 0.93580 mf1: 0.96671 iou_0: 0.95695 iou_1: 0.91466 F1_0: 0.97800 F1_1: 0.95543 precision_0: 0.98650 precision_1: 0.93904 recall_0: 0.96965 recall_1: 0.97240 
+
+Lastest model updated. Epoch_acc=0.9667, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0034328
+Is_training: True. [132,199][1,1200], imps: 522.10, est: 6.25h, G_loss: 0.02836, running_mf1: 0.98598
+Is_training: True. [132,199][1001,1200], imps: 522.23, est: 6.17h, G_loss: 0.03518, running_mf1: 0.98298
+Is_training: True. Epoch 132 / 199, epoch_mF1= 0.98140
+acc: 0.98297 miou: 0.96353 mf1: 0.98140 iou_0: 0.97396 iou_1: 0.95309 F1_0: 0.98681 F1_1: 0.97598 precision_0: 0.98647 precision_1: 0.97659 recall_0: 0.98715 recall_1: 0.97537 
+
+Begin evaluation（val）...
+Is_training: False. [132,199][1,114], imps: 518.27, est: 6.30h, G_loss: 0.03711, running_mf1: 0.95380
+Is_training: False. Epoch 132 / 199, epoch_mF1= 0.95948
+acc: 0.96382 miou: 0.92243 mf1: 0.95948 iou_0: 0.94693 iou_1: 0.89794 F1_0: 0.97274 F1_1: 0.94623 precision_0: 0.99026 precision_1: 0.91432 recall_0: 0.95583 recall_1: 0.98044 
+
+Lastest model updated. Epoch_acc=0.9595, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0033831
+Is_training: True. [133,199][1,1200], imps: 521.99, est: 6.16h, G_loss: 0.06123, running_mf1: 0.97260
+Is_training: True. [133,199][1001,1200], imps: 522.14, est: 6.08h, G_loss: 0.03637, running_mf1: 0.98481
+Is_training: True. Epoch 133 / 199, epoch_mF1= 0.98216
+acc: 0.98366 miou: 0.96499 mf1: 0.98216 iou_0: 0.97500 iou_1: 0.95498 F1_0: 0.98734 F1_1: 0.97697 precision_0: 0.98706 precision_1: 0.97749 recall_0: 0.98763 recall_1: 0.97646 
+
+Begin evaluation（val）...
+Is_training: False. [133,199][1,114], imps: 518.22, est: 6.21h, G_loss: 0.04792, running_mf1: 0.96188
+Is_training: False. Epoch 133 / 199, epoch_mF1= 0.96639
+acc: 0.97023 miou: 0.93521 mf1: 0.96639 iou_0: 0.95647 iou_1: 0.91394 F1_0: 0.97775 F1_1: 0.95504 precision_0: 0.98714 precision_1: 0.93702 recall_0: 0.96853 recall_1: 0.97376 
+
+Lastest model updated. Epoch_acc=0.9664, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0033333
+Is_training: True. [134,199][1,1200], imps: 521.91, est: 6.07h, G_loss: 0.03311, running_mf1: 0.98192
+Is_training: True. [134,199][1001,1200], imps: 522.06, est: 5.99h, G_loss: 0.04470, running_mf1: 0.98124
+Is_training: True. Epoch 134 / 199, epoch_mF1= 0.98213
+acc: 0.98364 miou: 0.96493 mf1: 0.98213 iou_0: 0.97497 iou_1: 0.95489 F1_0: 0.98733 F1_1: 0.97693 precision_0: 0.98698 precision_1: 0.97755 recall_0: 0.98767 recall_1: 0.97630 
+
+Begin evaluation（val）...
+Is_training: False. [134,199][1,114], imps: 518.10, est: 6.11h, G_loss: 0.08048, running_mf1: 0.97156
+Is_training: False. Epoch 134 / 199, epoch_mF1= 0.95080
+acc: 0.95648 miou: 0.90670 mf1: 0.95080 iou_0: 0.93708 iou_1: 0.87632 F1_0: 0.96752 F1_1: 0.93409 precision_0: 0.97544 precision_1: 0.91894 recall_0: 0.95973 recall_1: 0.94974 
+
+Lastest model updated. Epoch_acc=0.9508, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0032836
+Is_training: True. [135,199][1,1200], imps: 521.70, est: 5.98h, G_loss: 0.05792, running_mf1: 0.96806
+Is_training: True. [135,199][1001,1200], imps: 521.85, est: 5.90h, G_loss: 0.11167, running_mf1: 0.88602
+Is_training: True. Epoch 135 / 199, epoch_mF1= 0.95082
+acc: 0.95504 miou: 0.90661 mf1: 0.95082 iou_0: 0.93280 iou_1: 0.88041 F1_0: 0.96523 F1_1: 0.93640 precision_0: 0.96324 precision_1: 0.93995 recall_0: 0.96723 recall_1: 0.93288 
+
+Begin evaluation（val）...
+Is_training: False. [135,199][1,114], imps: 517.98, est: 6.02h, G_loss: 0.03052, running_mf1: 0.94528
+Is_training: False. Epoch 135 / 199, epoch_mF1= 0.95852
+acc: 0.96314 miou: 0.92068 mf1: 0.95852 iou_0: 0.94623 iou_1: 0.89513 F1_0: 0.97237 F1_1: 0.94466 precision_0: 0.98471 precision_1: 0.92154 recall_0: 0.96034 recall_1: 0.96898 
+
+Lastest model updated. Epoch_acc=0.9585, Historical_best_acc=0.9682 (at epoch 116)
+
+lr: 0.0032338
+Is_training: True. [136,199][1,1200], imps: 521.61, est: 5.89h, G_loss: 0.04315, running_mf1: 0.97722
+Is_training: True. [136,199][1001,1200], imps: 521.71, est: 5.81h, G_loss: 0.04982, running_mf1: 0.97863
+Is_training: True. Epoch 136 / 199, epoch_mF1= 0.97932
+acc: 0.98108 miou: 0.95955 mf1: 0.97932 iou_0: 0.97111 iou_1: 0.94800 F1_0: 0.98534 F1_1: 0.97331 precision_0: 0.98498 precision_1: 0.97396 recall_0: 0.98571 recall_1: 0.97265 
+
+Begin evaluation（val）...
+Is_training: False. [136,199][1,114], imps: 517.87, est: 5.93h, G_loss: 0.04929, running_mf1: 0.97163
+Is_training: False. Epoch 136 / 199, epoch_mF1= 0.97045
+acc: 0.97393 miou: 0.94278 mf1: 0.97045 iou_0: 0.96193 iou_1: 0.92363 F1_0: 0.98060 F1_1: 0.96030 precision_0: 0.98592 precision_1: 0.94980 recall_0: 0.97533 recall_1: 0.97103 
+
+Lastest model updated. Epoch_acc=0.9704, Historical_best_acc=0.9682 (at epoch 116)
+
+**********Best model updated!
+
+lr: 0.0031841
+Is_training: True. [137,199][1,1200], imps: 521.48, est: 5.80h, G_loss: 0.02759, running_mf1: 0.98938
+Is_training: True. [137,199][1001,1200], imps: 521.59, est: 5.72h, G_loss: 0.04904, running_mf1: 0.97453
+Is_training: True. Epoch 137 / 199, epoch_mF1= 0.98130
+acc: 0.98288 miou: 0.96333 mf1: 0.98130 iou_0: 0.97383 iou_1: 0.95284 F1_0: 0.98674 F1_1: 0.97585 precision_0: 0.98641 precision_1: 0.97645 recall_0: 0.98707 recall_1: 0.97526 
+
+Begin evaluation（val）...
+Is_training: False. [137,199][1,114], imps: 517.76, est: 5.84h, G_loss: 0.05721, running_mf1: 0.95638
+Is_training: False. Epoch 137 / 199, epoch_mF1= 0.96913
+acc: 0.97280 miou: 0.94031 mf1: 0.96913 iou_0: 0.96035 iou_1: 0.92027 F1_0: 0.97978 F1_1: 0.95848 precision_0: 0.98401 precision_1: 0.95009 recall_0: 0.97558 recall_1: 0.96702 
+
+Lastest model updated. Epoch_acc=0.9691, Historical_best_acc=0.9704 (at epoch 136)
+
+lr: 0.0031343
+Is_training: True. [138,199][1,1200], imps: 521.34, est: 5.71h, G_loss: 0.03774, running_mf1: 0.98459
+Is_training: True. [138,199][1001,1200], imps: 521.48, est: 5.63h, G_loss: 0.04964, running_mf1: 0.97977
+Is_training: True. Epoch 138 / 199, epoch_mF1= 0.98195
+acc: 0.98348 miou: 0.96459 mf1: 0.98195 iou_0: 0.97473 iou_1: 0.95446 F1_0: 0.98720 F1_1: 0.97670 precision_0: 0.98683 precision_1: 0.97738 recall_0: 0.98758 recall_1: 0.97602 
+
+Begin evaluation（val）...
+Is_training: False. [138,199][1,114], imps: 517.70, est: 5.75h, G_loss: 0.05315, running_mf1: 0.95207
+Is_training: False. Epoch 138 / 199, epoch_mF1= 0.96657
+acc: 0.97040 miou: 0.93553 mf1: 0.96657 iou_0: 0.95672 iou_1: 0.91434 F1_0: 0.97788 F1_1: 0.95525 precision_0: 0.98690 precision_1: 0.93792 recall_0: 0.96903 recall_1: 0.97324 
+
+Lastest model updated. Epoch_acc=0.9666, Historical_best_acc=0.9704 (at epoch 136)
+
+lr: 0.0030846
+Is_training: True. [139,199][1,1200], imps: 521.25, est: 5.62h, G_loss: 0.03241, running_mf1: 0.98336
+Is_training: True. [139,199][1001,1200], imps: 521.44, est: 5.54h, G_loss: 0.03379, running_mf1: 0.98518
+Is_training: True. Epoch 139 / 199, epoch_mF1= 0.98252
+acc: 0.98400 miou: 0.96570 mf1: 0.98252 iou_0: 0.97552 iou_1: 0.95588 F1_0: 0.98761 F1_1: 0.97744 precision_0: 0.98728 precision_1: 0.97804 recall_0: 0.98794 recall_1: 0.97684 
+
+Begin evaluation（val）...
+Is_training: False. [139,199][1,114], imps: 517.69, est: 5.66h, G_loss: 0.04172, running_mf1: 0.93829
+Is_training: False. Epoch 139 / 199, epoch_mF1= 0.96686
+acc: 0.97062 miou: 0.93607 mf1: 0.96686 iou_0: 0.95700 iou_1: 0.91515 F1_0: 0.97803 F1_1: 0.95569 precision_0: 0.98814 precision_1: 0.93638 recall_0: 0.96812 recall_1: 0.97582 
+
+Lastest model updated. Epoch_acc=0.9669, Historical_best_acc=0.9704 (at epoch 136)
+
+lr: 0.0030348
+Is_training: True. [140,199][1,1200], imps: 521.23, est: 5.53h, G_loss: 0.05405, running_mf1: 0.97822
+Is_training: True. [140,199][1001,1200], imps: 521.41, est: 5.45h, G_loss: 0.05608, running_mf1: 0.97554
+Is_training: True. Epoch 140 / 199, epoch_mF1= 0.98236
+acc: 0.98386 miou: 0.96539 mf1: 0.98236 iou_0: 0.97531 iou_1: 0.95546 F1_0: 0.98750 F1_1: 0.97722 precision_0: 0.98717 precision_1: 0.97782 recall_0: 0.98783 recall_1: 0.97663 
+
+Begin evaluation（val）...
+Is_training: False. [140,199][1,114], imps: 517.69, est: 5.56h, G_loss: 0.03904, running_mf1: 0.97725
+Is_training: False. Epoch 140 / 199, epoch_mF1= 0.97183
+acc: 0.97514 miou: 0.94538 mf1: 0.97183 iou_0: 0.96365 iou_1: 0.92711 F1_0: 0.98149 F1_1: 0.96218 precision_0: 0.98729 precision_1: 0.95077 recall_0: 0.97576 recall_1: 0.97386 
+
+Lastest model updated. Epoch_acc=0.9718, Historical_best_acc=0.9704 (at epoch 136)
+
+**********Best model updated!
+
+lr: 0.0029851
+Is_training: True. [141,199][1,1200], imps: 521.20, est: 5.43h, G_loss: 0.03072, running_mf1: 0.98419
+Is_training: True. [141,199][1001,1200], imps: 521.38, est: 5.35h, G_loss: 0.03451, running_mf1: 0.98550
+Is_training: True. Epoch 141 / 199, epoch_mF1= 0.98213
+acc: 0.98364 miou: 0.96494 mf1: 0.98213 iou_0: 0.97497 iou_1: 0.95492 F1_0: 0.98733 F1_1: 0.97694 precision_0: 0.98694 precision_1: 0.97764 recall_0: 0.98772 recall_1: 0.97624 
+
+Begin evaluation（val）...
+Is_training: False. [141,199][1,114], imps: 517.68, est: 5.47h, G_loss: 0.05253, running_mf1: 0.97966
+Is_training: False. Epoch 141 / 199, epoch_mF1= 0.96464
+acc: 0.96867 miou: 0.93195 mf1: 0.96464 iou_0: 0.95422 iou_1: 0.90968 F1_0: 0.97657 F1_1: 0.95270 precision_0: 0.98628 precision_1: 0.93414 recall_0: 0.96705 recall_1: 0.97202 
+
+Lastest model updated. Epoch_acc=0.9646, Historical_best_acc=0.9718 (at epoch 140)
+
+lr: 0.0029353
+Is_training: True. [142,199][1,1200], imps: 521.17, est: 5.34h, G_loss: 0.04055, running_mf1: 0.98180
+Is_training: True. [142,199][1001,1200], imps: 521.36, est: 5.26h, G_loss: 0.03249, running_mf1: 0.98512
+Is_training: True. Epoch 142 / 199, epoch_mF1= 0.98340
+acc: 0.98481 miou: 0.96739 mf1: 0.98340 iou_0: 0.97673 iou_1: 0.95805 F1_0: 0.98823 F1_1: 0.97857 precision_0: 0.98792 precision_1: 0.97914 recall_0: 0.98854 recall_1: 0.97801 
+
+Begin evaluation（val）...
+Is_training: False. [142,199][1,114], imps: 517.69, est: 5.38h, G_loss: 0.04330, running_mf1: 0.95633
+Is_training: False. Epoch 142 / 199, epoch_mF1= 0.96723
+acc: 0.97093 miou: 0.93676 mf1: 0.96723 iou_0: 0.95742 iou_1: 0.91611 F1_0: 0.97824 F1_1: 0.95622 precision_0: 0.98905 precision_1: 0.93566 recall_0: 0.96768 recall_1: 0.97771 
+
+Lastest model updated. Epoch_acc=0.9672, Historical_best_acc=0.9718 (at epoch 140)
+
+lr: 0.0028856
+Is_training: True. [143,199][1,1200], imps: 521.16, est: 5.25h, G_loss: 0.02736, running_mf1: 0.98912
+Is_training: True. [143,199][1001,1200], imps: 521.34, est: 5.17h, G_loss: 0.04649, running_mf1: 0.97742
+Is_training: True. Epoch 143 / 199, epoch_mF1= 0.98335
+acc: 0.98476 miou: 0.96729 mf1: 0.98335 iou_0: 0.97667 iou_1: 0.95790 F1_0: 0.98820 F1_1: 0.97850 precision_0: 0.98787 precision_1: 0.97908 recall_0: 0.98852 recall_1: 0.97791 
+
+Begin evaluation（val）...
+Is_training: False. [143,199][1,114], imps: 517.70, est: 5.28h, G_loss: 0.02470, running_mf1: 0.97474
+Is_training: False. Epoch 143 / 199, epoch_mF1= 0.96935
+acc: 0.97289 miou: 0.94071 mf1: 0.96935 iou_0: 0.96033 iou_1: 0.92110 F1_0: 0.97977 F1_1: 0.95893 precision_0: 0.98772 precision_1: 0.94350 recall_0: 0.97194 recall_1: 0.97486 
+
+Lastest model updated. Epoch_acc=0.9693, Historical_best_acc=0.9718 (at epoch 140)
+
+lr: 0.0028358
+Is_training: True. [144,199][1,1200], imps: 521.14, est: 5.16h, G_loss: 0.03672, running_mf1: 0.97804
+Is_training: True. [144,199][1001,1200], imps: 521.33, est: 5.08h, G_loss: 0.04478, running_mf1: 0.97214
+Is_training: True. Epoch 144 / 199, epoch_mF1= 0.98297
+acc: 0.98441 miou: 0.96656 mf1: 0.98297 iou_0: 0.97614 iou_1: 0.95698 F1_0: 0.98793 F1_1: 0.97801 precision_0: 0.98761 precision_1: 0.97859 recall_0: 0.98825 recall_1: 0.97744 
+
+Begin evaluation（val）...
+Is_training: False. [144,199][1,114], imps: 517.71, est: 5.19h, G_loss: 0.04199, running_mf1: 0.97063
+Is_training: False. Epoch 144 / 199, epoch_mF1= 0.96966
+acc: 0.97317 miou: 0.94130 mf1: 0.96966 iou_0: 0.96075 iou_1: 0.92185 F1_0: 0.97998 F1_1: 0.95933 precision_0: 0.98763 precision_1: 0.94448 recall_0: 0.97245 recall_1: 0.97467 
+
+Lastest model updated. Epoch_acc=0.9697, Historical_best_acc=0.9718 (at epoch 140)
+
+lr: 0.0027861
+Is_training: True. [145,199][1,1200], imps: 521.13, est: 5.07h, G_loss: 0.04381, running_mf1: 0.98141
+Is_training: True. [145,199][1001,1200], imps: 521.31, est: 4.99h, G_loss: 0.03362, running_mf1: 0.98270
+Is_training: True. Epoch 145 / 199, epoch_mF1= 0.98336
+acc: 0.98477 miou: 0.96732 mf1: 0.98336 iou_0: 0.97667 iou_1: 0.95796 F1_0: 0.98820 F1_1: 0.97853 precision_0: 0.98788 precision_1: 0.97911 recall_0: 0.98852 recall_1: 0.97795 
+
+Begin evaluation（val）...
+Is_training: False. [145,199][1,114], imps: 517.72, est: 5.10h, G_loss: 0.03074, running_mf1: 0.97393
+Is_training: False. Epoch 145 / 199, epoch_mF1= 0.96823
+acc: 0.97182 miou: 0.93863 mf1: 0.96823 iou_0: 0.95870 iou_1: 0.91856 F1_0: 0.97891 F1_1: 0.95755 precision_0: 0.98965 precision_1: 0.93709 recall_0: 0.96840 recall_1: 0.97893 
+
+Lastest model updated. Epoch_acc=0.9682, Historical_best_acc=0.9718 (at epoch 140)
+
+lr: 0.0027363
+Is_training: True. [146,199][1,1200], imps: 521.11, est: 4.97h, G_loss: 0.03158, running_mf1: 0.98659
+Is_training: True. [146,199][1001,1200], imps: 521.29, est: 4.90h, G_loss: 0.12749, running_mf1: 0.94335
+Is_training: True. Epoch 146 / 199, epoch_mF1= 0.96784
+acc: 0.97059 miou: 0.93785 mf1: 0.96784 iou_0: 0.95551 iou_1: 0.92018 F1_0: 0.97725 F1_1: 0.95843 precision_0: 0.97577 precision_1: 0.96110 recall_0: 0.97874 recall_1: 0.95578 
+
+Begin evaluation（val）...
+Is_training: False. [146,199][1,114], imps: 517.73, est: 5.01h, G_loss: 0.06698, running_mf1: 0.94321
+Is_training: False. Epoch 146 / 199, epoch_mF1= 0.93721
+acc: 0.94377 miou: 0.88252 mf1: 0.93721 iou_0: 0.91848 iou_1: 0.84656 F1_0: 0.95751 F1_1: 0.91690 precision_0: 0.97771 precision_1: 0.88130 recall_0: 0.93813 recall_1: 0.95551 
+
+Lastest model updated. Epoch_acc=0.9372, Historical_best_acc=0.9718 (at epoch 140)
+
+lr: 0.0026866
+Is_training: True. [147,199][1,1200], imps: 521.09, est: 4.88h, G_loss: 0.09983, running_mf1: 0.96142
+Is_training: True. [147,199][1001,1200], imps: 521.28, est: 4.80h, G_loss: 0.04085, running_mf1: 0.98003
+Is_training: True. Epoch 147 / 199, epoch_mF1= 0.97735
+acc: 0.97927 miou: 0.95579 mf1: 0.97735 iou_0: 0.96839 iou_1: 0.94318 F1_0: 0.98394 F1_1: 0.97076 precision_0: 0.98353 precision_1: 0.97151 recall_0: 0.98436 recall_1: 0.97002 
+
+Begin evaluation（val）...
+Is_training: False. [147,199][1,114], imps: 517.74, est: 4.91h, G_loss: 0.03927, running_mf1: 0.96923
+Is_training: False. Epoch 147 / 199, epoch_mF1= 0.96868
+acc: 0.97227 miou: 0.93946 mf1: 0.96868 iou_0: 0.95941 iou_1: 0.91951 F1_0: 0.97929 F1_1: 0.95807 precision_0: 0.98811 precision_1: 0.94105 recall_0: 0.97062 recall_1: 0.97571 
+
+Lastest model updated. Epoch_acc=0.9687, Historical_best_acc=0.9718 (at epoch 140)
+
+lr: 0.0026368
+Is_training: True. [148,199][1,1200], imps: 521.08, est: 4.79h, G_loss: 0.04445, running_mf1: 0.98283
+Is_training: True. [148,199][1001,1200], imps: 521.26, est: 4.71h, G_loss: 0.04129, running_mf1: 0.98144
+Is_training: True. Epoch 148 / 199, epoch_mF1= 0.98238
+acc: 0.98387 miou: 0.96542 mf1: 0.98238 iou_0: 0.97531 iou_1: 0.95553 F1_0: 0.98750 F1_1: 0.97726 precision_0: 0.98718 precision_1: 0.97783 recall_0: 0.98782 recall_1: 0.97668 
+
+Begin evaluation（val）...
+Is_training: False. [148,199][1,114], imps: 517.74, est: 4.82h, G_loss: 0.02891, running_mf1: 0.98035
+Is_training: False. Epoch 148 / 199, epoch_mF1= 0.96115
+acc: 0.96536 miou: 0.92550 mf1: 0.96115 iou_0: 0.94919 iou_1: 0.90181 F1_0: 0.97393 F1_1: 0.94837 precision_0: 0.99007 precision_1: 0.91871 recall_0: 0.95831 recall_1: 0.98001 
+
+Lastest model updated. Epoch_acc=0.9612, Historical_best_acc=0.9718 (at epoch 140)
+
+lr: 0.0025871
+Is_training: True. [149,199][1,1200], imps: 521.07, est: 4.70h, G_loss: 0.03920, running_mf1: 0.98151
+Is_training: True. [149,199][1001,1200], imps: 521.25, est: 4.62h, G_loss: 0.02949, running_mf1: 0.98638
+Is_training: True. Epoch 149 / 199, epoch_mF1= 0.98366
+acc: 0.98505 miou: 0.96789 mf1: 0.98366 iou_0: 0.97710 iou_1: 0.95868 F1_0: 0.98842 F1_1: 0.97890 precision_0: 0.98818 precision_1: 0.97933 recall_0: 0.98865 recall_1: 0.97848 
+
+Begin evaluation（val）...
+Is_training: False. [149,199][1,114], imps: 517.75, est: 4.73h, G_loss: 0.04991, running_mf1: 0.97512
+Is_training: False. Epoch 149 / 199, epoch_mF1= 0.97346
+acc: 0.97654 miou: 0.94844 mf1: 0.97346 iou_0: 0.96560 iou_1: 0.93129 F1_0: 0.98250 F1_1: 0.96442 precision_0: 0.98999 precision_1: 0.94980 recall_0: 0.97511 recall_1: 0.97950 
+
+Lastest model updated. Epoch_acc=0.9735, Historical_best_acc=0.9718 (at epoch 140)
+
+**********Best model updated!
+
+lr: 0.0025373
+Is_training: True. [150,199][1,1200], imps: 521.05, est: 4.61h, G_loss: 0.09235, running_mf1: 0.96727
+Is_training: True. [150,199][1001,1200], imps: 521.23, est: 4.53h, G_loss: 0.04416, running_mf1: 0.98085
+Is_training: True. Epoch 150 / 199, epoch_mF1= 0.98366
+acc: 0.98504 miou: 0.96788 mf1: 0.98366 iou_0: 0.97709 iou_1: 0.95868 F1_0: 0.98841 F1_1: 0.97890 precision_0: 0.98815 precision_1: 0.97937 recall_0: 0.98867 recall_1: 0.97843 
+
+Begin evaluation（val）...
+Is_training: False. [150,199][1,114], imps: 517.76, est: 4.64h, G_loss: 0.03044, running_mf1: 0.97630
+Is_training: False. Epoch 150 / 199, epoch_mF1= 0.97309
+acc: 0.97630 miou: 0.94776 mf1: 0.97309 iou_0: 0.96537 iou_1: 0.93015 F1_0: 0.98238 F1_1: 0.96381 precision_0: 0.98652 precision_1: 0.95557 recall_0: 0.97827 recall_1: 0.97220 
+
+Lastest model updated. Epoch_acc=0.9731, Historical_best_acc=0.9735 (at epoch 149)
+
+lr: 0.0024876
+Is_training: True. [151,199][1,1200], imps: 521.03, est: 4.51h, G_loss: 0.03210, running_mf1: 0.98583
+Is_training: True. [151,199][1001,1200], imps: 521.21, est: 4.44h, G_loss: 0.03806, running_mf1: 0.98257
+Is_training: True. Epoch 151 / 199, epoch_mF1= 0.98317
+acc: 0.98459 miou: 0.96694 mf1: 0.98317 iou_0: 0.97641 iou_1: 0.95747 F1_0: 0.98807 F1_1: 0.97827 precision_0: 0.98776 precision_1: 0.97882 recall_0: 0.98837 recall_1: 0.97773 
+
+Begin evaluation（val）...
+Is_training: False. [151,199][1,114], imps: 517.77, est: 4.54h, G_loss: 0.03793, running_mf1: 0.96395
+Is_training: False. Epoch 151 / 199, epoch_mF1= 0.97110
+acc: 0.97445 miou: 0.94401 mf1: 0.97110 iou_0: 0.96260 iou_1: 0.92542 F1_0: 0.98094 F1_1: 0.96126 precision_0: 0.98846 precision_1: 0.94663 recall_0: 0.97354 recall_1: 0.97636 
+
+Lastest model updated. Epoch_acc=0.9711, Historical_best_acc=0.9735 (at epoch 149)
+
+lr: 0.0024378
+Is_training: True. [152,199][1,1200], imps: 521.02, est: 4.42h, G_loss: 0.04300, running_mf1: 0.97762
+Is_training: True. [152,199][1001,1200], imps: 521.10, est: 4.34h, G_loss: 0.02680, running_mf1: 0.98645
+Is_training: True. Epoch 152 / 199, epoch_mF1= 0.98385
+acc: 0.98522 miou: 0.96826 mf1: 0.98385 iou_0: 0.97735 iou_1: 0.95917 F1_0: 0.98855 F1_1: 0.97916 precision_0: 0.98827 precision_1: 0.97965 recall_0: 0.98882 recall_1: 0.97867 
+
+Begin evaluation（val）...
+Is_training: False. [152,199][1,114], imps: 517.66, est: 4.45h, G_loss: 0.03636, running_mf1: 0.97590
+Is_training: False. Epoch 152 / 199, epoch_mF1= 0.96934
+acc: 0.97283 miou: 0.94071 mf1: 0.96934 iou_0: 0.96018 iou_1: 0.92124 F1_0: 0.97968 F1_1: 0.95900 precision_0: 0.98958 precision_1: 0.94003 recall_0: 0.96998 recall_1: 0.97876 
+
+Lastest model updated. Epoch_acc=0.9693, Historical_best_acc=0.9735 (at epoch 149)
+
+lr: 0.0023881
+Is_training: True. [153,199][1,1200], imps: 520.90, est: 4.33h, G_loss: 0.03957, running_mf1: 0.98430
+Is_training: True. [153,199][1001,1200], imps: 521.06, est: 4.25h, G_loss: 0.04326, running_mf1: 0.98205
+Is_training: True. Epoch 153 / 199, epoch_mF1= 0.98407
+acc: 0.98541 miou: 0.96868 mf1: 0.98407 iou_0: 0.97765 iou_1: 0.95970 F1_0: 0.98870 F1_1: 0.97944 precision_0: 0.98847 precision_1: 0.97985 recall_0: 0.98893 recall_1: 0.97903 
+
+Begin evaluation（val）...
+Is_training: False. [153,199][1,114], imps: 517.65, est: 4.36h, G_loss: 0.05067, running_mf1: 0.94867
+Is_training: False. Epoch 153 / 199, epoch_mF1= 0.96928
+acc: 0.97277 miou: 0.94059 mf1: 0.96928 iou_0: 0.96008 iou_1: 0.92110 F1_0: 0.97963 F1_1: 0.95893 precision_0: 0.98978 precision_1: 0.93952 recall_0: 0.96970 recall_1: 0.97917 
+
+Lastest model updated. Epoch_acc=0.9693, Historical_best_acc=0.9735 (at epoch 149)
+
+lr: 0.0023383
+Is_training: True. [154,199][1,1200], imps: 520.86, est: 4.24h, G_loss: 0.03947, running_mf1: 0.98263
+Is_training: True. [154,199][1001,1200], imps: 515.82, est: 4.20h, G_loss: 0.02098, running_mf1: 0.98821
+Is_training: True. Epoch 154 / 199, epoch_mF1= 0.98467
+acc: 0.98596 miou: 0.96983 mf1: 0.98467 iou_0: 0.97848 iou_1: 0.96118 F1_0: 0.98912 F1_1: 0.98021 precision_0: 0.98889 precision_1: 0.98063 recall_0: 0.98936 recall_1: 0.97979 
+
+Begin evaluation（val）...
+Is_training: False. [154,199][1,114], imps: 512.42, est: 4.31h, G_loss: 0.03622, running_mf1: 0.97278
+Is_training: False. Epoch 154 / 199, epoch_mF1= 0.97524
+acc: 0.97818 miou: 0.95181 mf1: 0.97524 iou_0: 0.96805 iou_1: 0.93558 F1_0: 0.98376 F1_1: 0.96672 precision_0: 0.98846 precision_1: 0.95739 recall_0: 0.97911 recall_1: 0.97622 
+
+Lastest model updated. Epoch_acc=0.9752, Historical_best_acc=0.9735 (at epoch 149)
+
+**********Best model updated!
+
+lr: 0.0022886
+Is_training: True. [155,199][1,1200], imps: 515.53, est: 4.19h, G_loss: 0.03048, running_mf1: 0.98515
+================ (Tue Feb 24 23:36:44 2026) ================
+gpu_ids: [0] project_name: DSIFN_CE_Run checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: DSIFN batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: ce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\DSIFN_CE_Run vis_dir: vis\DSIFN_CE_Run loading last checkpoint...
+Epoch_to_start = 155, Historical_best_acc = 0.9735 (at epoch 149)
+
+lr: 0.0022886
+Is_training: True. [155,199][1,1200], imps: 42.45, est: 50.88h, G_loss: 0.03402, running_mf1: 0.98604
+================ (Wed Feb 25 07:08:12 2026) ================
+gpu_ids: [0] project_name: DSIFN_CE_Run checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: DSIFN batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: ce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\DSIFN_CE_Run vis_dir: vis\DSIFN_CE_Run loading last checkpoint...
+Epoch_to_start = 155, Historical_best_acc = 0.9735 (at epoch 149)
+
+lr: 0.0022886
+Is_training: True. [155,199][1,1200], imps: 45.38, est: 47.59h, G_loss: 0.03796, running_mf1: 0.98259
+Is_training: True. [155,199][1001,1200], imps: 528.83, est: 4.01h, G_loss: 0.04035, running_mf1: 0.97768
+Is_training: True. Epoch 155 / 199, epoch_mF1= 0.98507
+acc: 0.98633 miou: 0.97061 mf1: 0.98507 iou_0: 0.97905 iou_1: 0.96218 F1_0: 0.98941 F1_1: 0.98072 precision_0: 0.98919 precision_1: 0.98113 recall_0: 0.98964 recall_1: 0.98032 
+
+Begin evaluation（val）...
+Is_training: False. [155,199][1,114], imps: 0.86, est: 2506.16h, G_loss: 0.03616, running_mf1: 0.96818
+Is_training: False. Epoch 155 / 199, epoch_mF1= 0.97510
+acc: 0.97802 miou: 0.95155 mf1: 0.97510 iou_0: 0.96778 iou_1: 0.93531 F1_0: 0.98363 F1_1: 0.96657 precision_0: 0.98965 precision_1: 0.95470 recall_0: 0.97768 recall_1: 0.97874 
+
+Lastest model updated. Epoch_acc=0.9751, Historical_best_acc=0.9735 (at epoch 149)
+
+**********Best model updated!
+
+lr: 0.0022388
+Is_training: True. [156,199][1,1200], imps: 487.47, est: 4.33h, G_loss: 0.02303, running_mf1: 0.99075
+Is_training: True. [156,199][1001,1200], imps: 505.99, est: 4.09h, G_loss: 0.03644, running_mf1: 0.98407
+Is_training: True. Epoch 156 / 199, epoch_mF1= 0.98505
+acc: 0.98632 miou: 0.97059 mf1: 0.98505 iou_0: 0.97902 iou_1: 0.96215 F1_0: 0.98940 F1_1: 0.98071 precision_0: 0.98914 precision_1: 0.98117 recall_0: 0.98965 recall_1: 0.98025 
+
+Begin evaluation（val）...
+Is_training: False. [156,199][1,114], imps: 252.16, est: 8.38h, G_loss: 0.02517, running_mf1: 0.97631
+Is_training: False. Epoch 156 / 199, epoch_mF1= 0.97358
+acc: 0.97676 miou: 0.94867 mf1: 0.97358 iou_0: 0.96608 iou_1: 0.93126 F1_0: 0.98274 F1_1: 0.96441 precision_0: 0.98544 precision_1: 0.95900 recall_0: 0.98007 recall_1: 0.96988 
+
+Lastest model updated. Epoch_acc=0.9736, Historical_best_acc=0.9751 (at epoch 155)
+
+lr: 0.0021891
+Is_training: True. [157,199][1,1200], imps: 491.65, est: 4.20h, G_loss: 0.02872, running_mf1: 0.98648
+Is_training: True. [157,199][1001,1200], imps: 501.99, est: 4.03h, G_loss: 0.01829, running_mf1: 0.99176
+Is_training: True. Epoch 157 / 199, epoch_mF1= 0.98521
+acc: 0.98646 miou: 0.97088 mf1: 0.98521 iou_0: 0.97923 iou_1: 0.96253 F1_0: 0.98951 F1_1: 0.98091 precision_0: 0.98925 precision_1: 0.98137 recall_0: 0.98976 recall_1: 0.98045 
+
+Begin evaluation（val）...
+Is_training: False. [157,199][1,114], imps: 333.79, est: 6.18h, G_loss: 0.02837, running_mf1: 0.98561
+Is_training: False. Epoch 157 / 199, epoch_mF1= 0.97531
+acc: 0.97821 miou: 0.95195 mf1: 0.97531 iou_0: 0.96807 iou_1: 0.93582 F1_0: 0.98378 F1_1: 0.96685 precision_0: 0.98954 precision_1: 0.95548 recall_0: 0.97808 recall_1: 0.97849 
+
+Lastest model updated. Epoch_acc=0.9753, Historical_best_acc=0.9751 (at epoch 155)
+
+**********Best model updated!
+
+lr: 0.0021393
+Is_training: True. [158,199][1,1200], imps: 492.38, est: 4.09h, G_loss: 0.04111, running_mf1: 0.98274
+Is_training: True. [158,199][1001,1200], imps: 499.41, est: 3.96h, G_loss: 0.10625, running_mf1: 0.94557
+Is_training: True. Epoch 158 / 199, epoch_mF1= 0.96926
+acc: 0.97188 miou: 0.94050 mf1: 0.96926 iou_0: 0.95741 iou_1: 0.92360 F1_0: 0.97824 F1_1: 0.96028 precision_0: 0.97723 precision_1: 0.96210 recall_0: 0.97925 recall_1: 0.95847 
+
+Begin evaluation（val）...
+Is_training: False. [158,199][1,114], imps: 373.91, est: 5.39h, G_loss: 0.06638, running_mf1: 0.87962
+Is_training: False. Epoch 158 / 199, epoch_mF1= 0.92420
+acc: 0.93160 miou: 0.85998 mf1: 0.92420 iou_0: 0.90093 iou_1: 0.81903 F1_0: 0.94788 F1_1: 0.90051 precision_0: 0.97630 precision_1: 0.85311 recall_0: 0.92108 recall_1: 0.95348 
+
+Lastest model updated. Epoch_acc=0.9242, Historical_best_acc=0.9753 (at epoch 157)
+
+lr: 0.0020896
+Is_training: True. [159,199][1,1200], imps: 492.39, est: 4.00h, G_loss: 0.10461, running_mf1: 0.94941
+Is_training: True. [159,199][1001,1200], imps: 497.77, est: 3.87h, G_loss: 0.03373, running_mf1: 0.98295
+Is_training: True. Epoch 159 / 199, epoch_mF1= 0.97929
+acc: 0.98104 miou: 0.95948 mf1: 0.97929 iou_0: 0.97107 iou_1: 0.94790 F1_0: 0.98532 F1_1: 0.97325 precision_0: 0.98492 precision_1: 0.97398 recall_0: 0.98572 recall_1: 0.97253 
+
+Begin evaluation（val）...
+Is_training: False. [159,199][1,114], imps: 397.66, est: 4.95h, G_loss: 0.03772, running_mf1: 0.97899
+Is_training: False. Epoch 159 / 199, epoch_mF1= 0.97342
+acc: 0.97661 miou: 0.94838 mf1: 0.97342 iou_0: 0.96583 iou_1: 0.93093 F1_0: 0.98262 F1_1: 0.96423 precision_0: 0.98606 precision_1: 0.95736 recall_0: 0.97921 recall_1: 0.97120 
+
+Lastest model updated. Epoch_acc=0.9734, Historical_best_acc=0.9753 (at epoch 157)
+
+lr: 0.0020398
+Is_training: True. [160,199][1,1200], imps: 492.19, est: 3.90h, G_loss: 0.02421, running_mf1: 0.98920
+Is_training: True. [160,199][1001,1200], imps: 496.57, est: 3.79h, G_loss: 0.03071, running_mf1: 0.98554
+Is_training: True. Epoch 160 / 199, epoch_mF1= 0.98281
+acc: 0.98425 miou: 0.96624 mf1: 0.98281 iou_0: 0.97588 iou_1: 0.95660 F1_0: 0.98779 F1_1: 0.97782 precision_0: 0.98752 precision_1: 0.97831 recall_0: 0.98807 recall_1: 0.97733 
+
+Begin evaluation（val）...
+Is_training: False. [160,199][1,114], imps: 413.34, est: 4.64h, G_loss: 0.03717, running_mf1: 0.97013
+Is_training: False. Epoch 160 / 199, epoch_mF1= 0.97349
+acc: 0.97660 miou: 0.94849 mf1: 0.97349 iou_0: 0.96574 iou_1: 0.93125 F1_0: 0.98257 F1_1: 0.96440 precision_0: 0.98850 precision_1: 0.95273 recall_0: 0.97671 recall_1: 0.97637 
+
+Lastest model updated. Epoch_acc=0.9735, Historical_best_acc=0.9753 (at epoch 157)
+
+lr: 0.0019900
+Is_training: True. [161,199][1,1200], imps: 491.95, est: 3.81h, G_loss: 0.04704, running_mf1: 0.97985
+Is_training: True. [161,199][1001,1200], imps: 495.80, est: 3.69h, G_loss: 0.03082, running_mf1: 0.98163
+Is_training: True. Epoch 161 / 199, epoch_mF1= 0.98494
+acc: 0.98622 miou: 0.97037 mf1: 0.98494 iou_0: 0.97888 iou_1: 0.96187 F1_0: 0.98933 F1_1: 0.98056 precision_0: 0.98913 precision_1: 0.98092 recall_0: 0.98952 recall_1: 0.98021 
+
+Begin evaluation（val）...
+Is_training: False. [161,199][1,114], imps: 424.57, est: 4.41h, G_loss: 0.04159, running_mf1: 0.96931
+Is_training: False. Epoch 161 / 199, epoch_mF1= 0.97371
+acc: 0.97678 miou: 0.94892 mf1: 0.97371 iou_0: 0.96596 iou_1: 0.93188 F1_0: 0.98269 F1_1: 0.96474 precision_0: 0.98954 precision_1: 0.95133 recall_0: 0.97593 recall_1: 0.97853 
+
+Lastest model updated. Epoch_acc=0.9737, Historical_best_acc=0.9753 (at epoch 157)
+
+lr: 0.0019403
+Is_training: True. [162,199][1,1200], imps: 491.82, est: 3.71h, G_loss: 0.05129, running_mf1: 0.97541
+Is_training: True. [162,199][1001,1200], imps: 495.06, est: 3.60h, G_loss: 0.05727, running_mf1: 0.97522
+Is_training: True. Epoch 162 / 199, epoch_mF1= 0.98487
+acc: 0.98615 miou: 0.97023 mf1: 0.98487 iou_0: 0.97878 iou_1: 0.96168 F1_0: 0.98928 F1_1: 0.98046 precision_0: 0.98910 precision_1: 0.98079 recall_0: 0.98946 recall_1: 0.98014 
+
+Begin evaluation（val）...
+Is_training: False. [162,199][1,114], imps: 432.82, est: 4.21h, G_loss: 0.03092, running_mf1: 0.96573
+Is_training: False. Epoch 162 / 199, epoch_mF1= 0.97062
+acc: 0.97400 miou: 0.94309 mf1: 0.97062 iou_0: 0.96191 iou_1: 0.92427 F1_0: 0.98059 F1_1: 0.96065 precision_0: 0.98897 precision_1: 0.94442 recall_0: 0.97235 recall_1: 0.97744 
+
+Lastest model updated. Epoch_acc=0.9706, Historical_best_acc=0.9753 (at epoch 157)
+
+lr: 0.0018905
+Is_training: True. [163,199][1,1200], imps: 491.62, est: 3.61h, G_loss: 0.03307, running_mf1: 0.98579
+Is_training: True. [163,199][1001,1200], imps: 494.53, est: 3.51h, G_loss: 0.03549, running_mf1: 0.98510
+Is_training: True. Epoch 163 / 199, epoch_mF1= 0.98574
+acc: 0.98695 miou: 0.97191 mf1: 0.98574 iou_0: 0.97998 iou_1: 0.96385 F1_0: 0.98989 F1_1: 0.98159 precision_0: 0.98969 precision_1: 0.98194 recall_0: 0.99008 recall_1: 0.98124 
+
+Begin evaluation（val）...
+Is_training: False. [163,199][1,114], imps: 439.28, est: 4.04h, G_loss: 0.02704, running_mf1: 0.98524
+Is_training: False. Epoch 163 / 199, epoch_mF1= 0.97495
+acc: 0.97791 miou: 0.95126 mf1: 0.97495 iou_0: 0.96764 iou_1: 0.93488 F1_0: 0.98355 F1_1: 0.96635 precision_0: 0.98884 precision_1: 0.95589 recall_0: 0.97832 recall_1: 0.97704 
+
+Lastest model updated. Epoch_acc=0.9749, Historical_best_acc=0.9753 (at epoch 157)
+
+lr: 0.0018408
+Is_training: True. [164,199][1,1200], imps: 491.50, est: 3.52h, G_loss: 0.03293, running_mf1: 0.98613
+================ (Wed Feb 25 19:49:39 2026) ================
+gpu_ids: [0] project_name: DSIFN_CE_Run checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: DSIFN batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: ce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\DSIFN_CE_Run vis_dir: vis\DSIFN_CE_Run loading last checkpoint...
+Epoch_to_start = 164, Historical_best_acc = 0.9753 (at epoch 157)
+
+lr: 0.0018408
+Is_training: True. [164,199][1,1200], imps: 42.75, est: 40.41h, G_loss: 0.02517, running_mf1: 0.98471
+Is_training: True. [164,199][1001,1200], imps: 395.84, est: 4.26h, G_loss: 0.02324, running_mf1: 0.98994
+Is_training: True. Epoch 164 / 199, epoch_mF1= 0.98617
+acc: 0.98733 miou: 0.97275 mf1: 0.98617 iou_0: 0.98055 iou_1: 0.96495 F1_0: 0.99018 F1_1: 0.98216 precision_0: 0.99001 precision_1: 0.98247 recall_0: 0.99035 recall_1: 0.98185 
+
+Begin evaluation（val）...
+Is_training: False. [164,199][1,114], imps: 0.65, est: 2656.40h, G_loss: 0.03383, running_mf1: 0.97541
+Is_training: False. Epoch 164 / 199, epoch_mF1= 0.97596
+acc: 0.97885 miou: 0.95318 mf1: 0.97596 iou_0: 0.96909 iou_1: 0.93727 F1_0: 0.98430 F1_1: 0.96762 precision_0: 0.98703 precision_1: 0.96212 recall_0: 0.98158 recall_1: 0.97318 
+
+Lastest model updated. Epoch_acc=0.9760, Historical_best_acc=0.9753 (at epoch 157)
+
+**********Best model updated!
+
+lr: 0.0017910
+Is_training: True. [165,199][1,1200], imps: 371.49, est: 4.52h, G_loss: 0.04645, running_mf1: 0.98065
+Is_training: True. [165,199][1001,1200], imps: 427.73, est: 3.83h, G_loss: 0.02419, running_mf1: 0.98882
+Is_training: True. Epoch 165 / 199, epoch_mF1= 0.98634
+acc: 0.98750 miou: 0.97308 mf1: 0.98634 iou_0: 0.98081 iou_1: 0.96536 F1_0: 0.99031 F1_1: 0.98237 precision_0: 0.99013 precision_1: 0.98271 recall_0: 0.99049 recall_1: 0.98204 
+
+Begin evaluation（val）...
+Is_training: False. [165,199][1,114], imps: 216.53, est: 7.76h, G_loss: 0.02427, running_mf1: 0.97978
+Is_training: False. Epoch 165 / 199, epoch_mF1= 0.97350
+acc: 0.97654 miou: 0.94852 mf1: 0.97350 iou_0: 0.96555 iou_1: 0.93149 F1_0: 0.98247 F1_1: 0.96453 precision_0: 0.99144 precision_1: 0.94719 recall_0: 0.97367 recall_1: 0.98251 
+
+Lastest model updated. Epoch_acc=0.9735, Historical_best_acc=0.9760 (at epoch 164)
+
+lr: 0.0017413
+Is_training: True. [166,199][1,1200], imps: 423.72, est: 3.85h, G_loss: 0.02171, running_mf1: 0.99007
+Is_training: True. [166,199][1001,1200], imps: 77.74, est: 20.48h, G_loss: 0.02936, running_mf1: 0.98694
+Is_training: True. Epoch 166 / 199, epoch_mF1= 0.98645
+acc: 0.98760 miou: 0.97329 mf1: 0.98645 iou_0: 0.98096 iou_1: 0.96562 F1_0: 0.99039 F1_1: 0.98251 precision_0: 0.99024 precision_1: 0.98278 recall_0: 0.99054 recall_1: 0.98224 
+
+Begin evaluation（val）...
+Is_training: False. [166,199][1,114], imps: 54.40, est: 30.00h, G_loss: 0.03090, running_mf1: 0.97578
+Is_training: False. Epoch 166 / 199, epoch_mF1= 0.97379
+acc: 0.97684 miou: 0.94907 mf1: 0.97379 iou_0: 0.96605 iou_1: 0.93209 F1_0: 0.98273 F1_1: 0.96485 precision_0: 0.98981 precision_1: 0.95100 recall_0: 0.97575 recall_1: 0.97910 
+
+Lastest model updated. Epoch_acc=0.9738, Historical_best_acc=0.9760 (at epoch 164)
+
+lr: 0.0016915
+Is_training: True. [167,199][1,1200], imps: 81.37, est: 19.47h, G_loss: 0.03000, running_mf1: 0.98543
+Is_training: True. [167,199][1001,1200], imps: 99.84, est: 15.46h, G_loss: 0.03601, running_mf1: 0.98449
+Is_training: True. Epoch 167 / 199, epoch_mF1= 0.98671
+acc: 0.98784 miou: 0.97379 mf1: 0.98671 iou_0: 0.98134 iou_1: 0.96625 F1_0: 0.99058 F1_1: 0.98284 precision_0: 0.99041 precision_1: 0.98315 recall_0: 0.99075 recall_1: 0.98252 
+
+Begin evaluation（val）...
+Is_training: False. [167,199][1,114], imps: 77.40, est: 20.46h, G_loss: 0.02695, running_mf1: 0.97863
+Is_training: False. Epoch 167 / 199, epoch_mF1= 0.97533
+acc: 0.97823 miou: 0.95199 mf1: 0.97533 iou_0: 0.96809 iou_1: 0.93588 F1_0: 0.98379 F1_1: 0.96688 precision_0: 0.98965 precision_1: 0.95533 recall_0: 0.97800 recall_1: 0.97872 
+
+Lastest model updated. Epoch_acc=0.9753, Historical_best_acc=0.9760 (at epoch 164)
+
+lr: 0.0016418
+Is_training: True. [168,199][1,1200], imps: 102.82, est: 14.94h, G_loss: 0.02675, running_mf1: 0.98671
+Is_training: True. [168,199][1001,1200], imps: 119.42, est: 12.53h, G_loss: 0.01771, running_mf1: 0.99277
+Is_training: True. Epoch 168 / 199, epoch_mF1= 0.98698
+acc: 0.98808 miou: 0.97432 mf1: 0.98698 iou_0: 0.98170 iou_1: 0.96694 F1_0: 0.99077 F1_1: 0.98319 precision_0: 0.99059 precision_1: 0.98351 recall_0: 0.99095 recall_1: 0.98287 
+
+Begin evaluation（val）...
+Is_training: False. [168,199][1,114], imps: 98.00, est: 15.67h, G_loss: 0.03302, running_mf1: 0.96318
+Is_training: False. Epoch 168 / 199, epoch_mF1= 0.97359
+acc: 0.97661 miou: 0.94869 mf1: 0.97359 iou_0: 0.96564 iou_1: 0.93174 F1_0: 0.98252 F1_1: 0.96467 precision_0: 0.99183 precision_1: 0.94671 recall_0: 0.97339 recall_1: 0.98332 
+
+Lastest model updated. Epoch_acc=0.9736, Historical_best_acc=0.9760 (at epoch 164)
+
+lr: 0.0015920
+Is_training: True. [169,199][1,1200], imps: 122.21, est: 12.17h, G_loss: 0.02502, running_mf1: 0.98733
+Is_training: True. [169,199][1001,1200], imps: 137.35, est: 10.54h, G_loss: 0.02001, running_mf1: 0.98299
+Is_training: True. Epoch 169 / 199, epoch_mF1= 0.98702
+acc: 0.98812 miou: 0.97441 mf1: 0.98702 iou_0: 0.98175 iou_1: 0.96707 F1_0: 0.99079 F1_1: 0.98326 precision_0: 0.99062 precision_1: 0.98357 recall_0: 0.99097 recall_1: 0.98294 
+
+Begin evaluation（val）...
+Is_training: False. [169,199][1,114], imps: 116.79, est: 12.74h, G_loss: 0.02268, running_mf1: 0.97318
+Is_training: False. Epoch 169 / 199, epoch_mF1= 0.97524
+acc: 0.97811 miou: 0.95182 mf1: 0.97524 iou_0: 0.96785 iou_1: 0.93578 F1_0: 0.98366 F1_1: 0.96682 precision_0: 0.99149 precision_1: 0.95157 recall_0: 0.97596 recall_1: 0.98258 
+
+Lastest model updated. Epoch_acc=0.9752, Historical_best_acc=0.9760 (at epoch 164)
+
+lr: 0.0015423
+Is_training: True. [170,199][1,1200], imps: 139.83, est: 10.30h, G_loss: 0.03853, running_mf1: 0.98468
+Is_training: True. [170,199][1001,1200], imps: 153.88, est: 9.10h, G_loss: 0.03567, running_mf1: 0.98468
+Is_training: True. Epoch 170 / 199, epoch_mF1= 0.98718
+acc: 0.98826 miou: 0.97470 mf1: 0.98718 iou_0: 0.98198 iou_1: 0.96743 F1_0: 0.99091 F1_1: 0.98344 precision_0: 0.99074 precision_1: 0.98375 recall_0: 0.99108 recall_1: 0.98313 
+
+Begin evaluation（val）...
+Is_training: False. [170,199][1,114], imps: 134.13, est: 10.74h, G_loss: 0.02769, running_mf1: 0.97870
+Is_training: False. Epoch 170 / 199, epoch_mF1= 0.97785
+acc: 0.98047 miou: 0.95677 mf1: 0.97785 iou_0: 0.97135 iou_1: 0.94219 F1_0: 0.98547 F1_1: 0.97024 precision_0: 0.99054 precision_1: 0.96017 recall_0: 0.98045 recall_1: 0.98052 
+
+Lastest model updated. Epoch_acc=0.9779, Historical_best_acc=0.9760 (at epoch 164)
+
+**********Best model updated!
+
+lr: 0.0014925
+Is_training: True. [171,199][1,1200], imps: 156.15, est: 8.91h, G_loss: 0.02961, running_mf1: 0.98499
+Is_training: True. [171,199][1001,1200], imps: 169.09, est: 8.00h, G_loss: 0.01665, running_mf1: 0.99326
+Is_training: True. Epoch 171 / 199, epoch_mF1= 0.98724
+acc: 0.98832 miou: 0.97483 mf1: 0.98724 iou_0: 0.98206 iou_1: 0.96761 F1_0: 0.99095 F1_1: 0.98354 precision_0: 0.99077 precision_1: 0.98385 recall_0: 0.99112 recall_1: 0.98322 
+
+Begin evaluation（val）...
+Is_training: False. [171,199][1,114], imps: 150.02, est: 9.28h, G_loss: 0.03768, running_mf1: 0.97717
+Is_training: False. Epoch 171 / 199, epoch_mF1= 0.97874
+acc: 0.98126 miou: 0.95847 mf1: 0.97874 iou_0: 0.97251 iou_1: 0.94443 F1_0: 0.98606 F1_1: 0.97142 precision_0: 0.99071 precision_1: 0.96217 recall_0: 0.98146 recall_1: 0.98085 
+
+Lastest model updated. Epoch_acc=0.9787, Historical_best_acc=0.9779 (at epoch 170)
+
+**********Best model updated!
+
+lr: 0.0014428
+Is_training: True. [172,199][1,1200], imps: 171.09, est: 7.85h, G_loss: 0.03604, running_mf1: 0.98079
+Is_training: True. [172,199][1001,1200], imps: 182.97, est: 7.13h, G_loss: 0.03001, running_mf1: 0.98641
+Is_training: True. Epoch 172 / 199, epoch_mF1= 0.98753
+acc: 0.98858 miou: 0.97540 mf1: 0.98753 iou_0: 0.98246 iou_1: 0.96833 F1_0: 0.99115 F1_1: 0.98391 precision_0: 0.99099 precision_1: 0.98420 recall_0: 0.99131 recall_1: 0.98362 
+
+Begin evaluation（val）...
+Is_training: False. [172,199][1,114], imps: 164.60, est: 8.16h, G_loss: 0.02248, running_mf1: 0.98711
+Is_training: False. Epoch 172 / 199, epoch_mF1= 0.97640
+acc: 0.97914 miou: 0.95401 mf1: 0.97640 iou_0: 0.96936 iou_1: 0.93865 F1_0: 0.98444 F1_1: 0.96835 precision_0: 0.99169 precision_1: 0.95418 recall_0: 0.97731 recall_1: 0.98295 
+
+Lastest model updated. Epoch_acc=0.9764, Historical_best_acc=0.9787 (at epoch 171)
+
+lr: 0.0013930
+Is_training: True. [173,199][1,1200], imps: 184.81, est: 7.01h, G_loss: 0.03271, running_mf1: 0.98479
+Is_training: True. [173,199][1001,1200], imps: 195.91, est: 6.41h, G_loss: 0.02922, running_mf1: 0.98610
+Is_training: True. Epoch 173 / 199, epoch_mF1= 0.98768
+acc: 0.98873 miou: 0.97569 mf1: 0.98768 iou_0: 0.98269 iou_1: 0.96869 F1_0: 0.99127 F1_1: 0.98409 precision_0: 0.99109 precision_1: 0.98441 recall_0: 0.99145 recall_1: 0.98377 
+
+Begin evaluation（val）...
+Is_training: False. [173,199][1,114], imps: 178.15, est: 7.27h, G_loss: 0.02447, running_mf1: 0.97882
+Is_training: False. Epoch 173 / 199, epoch_mF1= 0.97639
+acc: 0.97916 miou: 0.95400 mf1: 0.97639 iou_0: 0.96941 iou_1: 0.93858 F1_0: 0.98447 F1_1: 0.96832 precision_0: 0.99079 precision_1: 0.95587 recall_0: 0.97823 recall_1: 0.98109 
+
+Lastest model updated. Epoch_acc=0.9764, Historical_best_acc=0.9787 (at epoch 171)
+
+lr: 0.0013433
+Is_training: True. [174,199][1,1200], imps: 197.57, est: 6.32h, G_loss: 0.02971, running_mf1: 0.98759
+Is_training: True. [174,199][1001,1200], imps: 207.86, est: 5.81h, G_loss: 0.03745, running_mf1: 0.98232
+Is_training: True. Epoch 174 / 199, epoch_mF1= 0.98782
+acc: 0.98885 miou: 0.97596 mf1: 0.98782 iou_0: 0.98286 iou_1: 0.96906 F1_0: 0.99136 F1_1: 0.98429 precision_0: 0.99120 precision_1: 0.98458 recall_0: 0.99152 recall_1: 0.98399 
+
+Begin evaluation（val）...
+Is_training: False. [174,199][1,114], imps: 190.65, est: 6.55h, G_loss: 0.01445, running_mf1: 0.97432
+Is_training: False. Epoch 174 / 199, epoch_mF1= 0.97690
+acc: 0.97960 miou: 0.95496 mf1: 0.97690 iou_0: 0.97004 iou_1: 0.93988 F1_0: 0.98479 F1_1: 0.96901 precision_0: 0.99147 precision_1: 0.95590 recall_0: 0.97821 recall_1: 0.98249 
+
+Lastest model updated. Epoch_acc=0.9769, Historical_best_acc=0.9787 (at epoch 171)
+
+lr: 0.0012935
+Is_training: True. [175,199][1,1200], imps: 209.33, est: 5.73h, G_loss: 0.04447, running_mf1: 0.98014
+Is_training: True. [175,199][1001,1200], imps: 218.83, est: 5.30h, G_loss: 0.02644, running_mf1: 0.98704
+Is_training: True. Epoch 175 / 199, epoch_mF1= 0.98782
+acc: 0.98885 miou: 0.97596 mf1: 0.98782 iou_0: 0.98287 iou_1: 0.96906 F1_0: 0.99136 F1_1: 0.98428 precision_0: 0.99120 precision_1: 0.98457 recall_0: 0.99152 recall_1: 0.98400 
+
+Begin evaluation（val）...
+Is_training: False. [175,199][1,114], imps: 202.18, est: 5.93h, G_loss: 0.02869, running_mf1: 0.98076
+Is_training: False. Epoch 175 / 199, epoch_mF1= 0.97799
+acc: 0.98058 miou: 0.95704 mf1: 0.97799 iou_0: 0.97148 iou_1: 0.94259 F1_0: 0.98553 F1_1: 0.97045 precision_0: 0.99139 precision_1: 0.95887 recall_0: 0.97974 recall_1: 0.98231 
+
+Lastest model updated. Epoch_acc=0.9780, Historical_best_acc=0.9787 (at epoch 171)
+
+lr: 0.0012438
+Is_training: True. [176,199][1,1200], imps: 220.17, est: 5.23h, G_loss: 0.02849, running_mf1: 0.98726
+Is_training: True. [176,199][1001,1200], imps: 229.02, est: 4.86h, G_loss: 0.03635, running_mf1: 0.98469
+Is_training: True. Epoch 176 / 199, epoch_mF1= 0.98796
+acc: 0.98897 miou: 0.97623 mf1: 0.98796 iou_0: 0.98305 iou_1: 0.96940 F1_0: 0.99145 F1_1: 0.98446 precision_0: 0.99130 precision_1: 0.98475 recall_0: 0.99161 recall_1: 0.98418 
+
+Begin evaluation（val）...
+Is_training: False. [176,199][1,114], imps: 212.88, est: 5.41h, G_loss: 0.02823, running_mf1: 0.98560
+Is_training: False. Epoch 176 / 199, epoch_mF1= 0.97596
+acc: 0.97875 miou: 0.95318 mf1: 0.97596 iou_0: 0.96880 iou_1: 0.93755 F1_0: 0.98415 F1_1: 0.96777 precision_0: 0.99142 precision_1: 0.95355 recall_0: 0.97699 recall_1: 0.98242 
+
+Lastest model updated. Epoch_acc=0.9760, Historical_best_acc=0.9787 (at epoch 171)
+
+lr: 0.0011940
+Is_training: True. [177,199][1,1200], imps: 230.23, est: 4.79h, G_loss: 0.02705, running_mf1: 0.98744
+Is_training: True. [177,199][1001,1200], imps: 238.53, est: 4.46h, G_loss: 0.03955, running_mf1: 0.98257
+Is_training: True. Epoch 177 / 199, epoch_mF1= 0.98816
+acc: 0.98916 miou: 0.97662 mf1: 0.98816 iou_0: 0.98334 iou_1: 0.96990 F1_0: 0.99160 F1_1: 0.98472 precision_0: 0.99143 precision_1: 0.98504 recall_0: 0.99178 recall_1: 0.98440 
+
+Begin evaluation（val）...
+Is_training: False. [177,199][1,114], imps: 222.89, est: 4.95h, G_loss: 0.01495, running_mf1: 0.97466
+Is_training: False. Epoch 177 / 199, epoch_mF1= 0.97316
+acc: 0.97620 miou: 0.94787 mf1: 0.97316 iou_0: 0.96501 iou_1: 0.93073 F1_0: 0.98219 F1_1: 0.96412 precision_0: 0.99263 precision_1: 0.94413 recall_0: 0.97198 recall_1: 0.98498 
+
+Lastest model updated. Epoch_acc=0.9732, Historical_best_acc=0.9787 (at epoch 171)
+
+lr: 0.0011443
+Is_training: True. [178,199][1,1200], imps: 239.64, est: 4.41h, G_loss: 0.02599, running_mf1: 0.98787
+Is_training: True. [178,199][1001,1200], imps: 247.54, est: 4.10h, G_loss: 0.03547, running_mf1: 0.98326
+Is_training: True. Epoch 178 / 199, epoch_mF1= 0.98814
+acc: 0.98915 miou: 0.97659 mf1: 0.98814 iou_0: 0.98332 iou_1: 0.96985 F1_0: 0.99159 F1_1: 0.98469 precision_0: 0.99146 precision_1: 0.98494 recall_0: 0.99173 recall_1: 0.98445 
+
+Begin evaluation（val）...
+Is_training: False. [178,199][1,114], imps: 232.36, est: 4.54h, G_loss: 0.03043, running_mf1: 0.97822
+Is_training: False. Epoch 178 / 199, epoch_mF1= 0.98023
+acc: 0.98259 miou: 0.96131 mf1: 0.98023 iou_0: 0.97445 iou_1: 0.94818 F1_0: 0.98706 F1_1: 0.97340 precision_0: 0.99095 precision_1: 0.96560 recall_0: 0.98319 recall_1: 0.98132 
+
+Lastest model updated. Epoch_acc=0.9802, Historical_best_acc=0.9787 (at epoch 171)
+
+**********Best model updated!
+
+lr: 0.0010945
+Is_training: True. [179,199][1,1200], imps: 248.57, est: 4.05h, G_loss: 0.03441, running_mf1: 0.98551
+Is_training: True. [179,199][1001,1200], imps: 255.93, est: 3.78h, G_loss: 0.02634, running_mf1: 0.98536
+Is_training: True. Epoch 179 / 199, epoch_mF1= 0.98845
+acc: 0.98942 miou: 0.97718 mf1: 0.98845 iou_0: 0.98374 iou_1: 0.97063 F1_0: 0.99180 F1_1: 0.98509 precision_0: 0.99166 precision_1: 0.98535 recall_0: 0.99194 recall_1: 0.98484 
+
+Begin evaluation（val）...
+Is_training: False. [179,199][1,114], imps: 241.16, est: 4.18h, G_loss: 0.02568, running_mf1: 0.98554
+Is_training: False. Epoch 179 / 199, epoch_mF1= 0.97931
+acc: 0.98176 miou: 0.95955 mf1: 0.97931 iou_0: 0.97324 iou_1: 0.94587 F1_0: 0.98644 F1_1: 0.97218 precision_0: 0.99101 precision_1: 0.96307 recall_0: 0.98191 recall_1: 0.98147 
+
+Lastest model updated. Epoch_acc=0.9793, Historical_best_acc=0.9802 (at epoch 178)
+
+lr: 0.0010448
+Is_training: True. [180,199][1,1200], imps: 256.83, est: 3.74h, G_loss: 0.02054, running_mf1: 0.99103
+Is_training: True. [180,199][1001,1200], imps: 263.85, est: 3.49h, G_loss: 0.03093, running_mf1: 0.98443
+Is_training: True. Epoch 180 / 199, epoch_mF1= 0.98856
+acc: 0.98953 miou: 0.97740 mf1: 0.98856 iou_0: 0.98390 iou_1: 0.97089 F1_0: 0.99189 F1_1: 0.98523 precision_0: 0.99174 precision_1: 0.98549 recall_0: 0.99203 recall_1: 0.98497 
+
+Begin evaluation（val）...
+Is_training: False. [180,199][1,114], imps: 249.51, est: 3.85h, G_loss: 0.02434, running_mf1: 0.97867
+Is_training: False. Epoch 180 / 199, epoch_mF1= 0.97687
+acc: 0.97956 miou: 0.95490 mf1: 0.97687 iou_0: 0.96999 iou_1: 0.93980 F1_0: 0.98477 F1_1: 0.96897 precision_0: 0.99160 precision_1: 0.95556 recall_0: 0.97803 recall_1: 0.98276 
+
+Lastest model updated. Epoch_acc=0.9769, Historical_best_acc=0.9802 (at epoch 178)
+
+lr: 0.0009950
+Is_training: True. [181,199][1,1200], imps: 264.71, est: 3.44h, G_loss: 0.02981, running_mf1: 0.98729
+Is_training: True. [181,199][1001,1200], imps: 271.36, est: 3.21h, G_loss: 0.02737, running_mf1: 0.98783
+Is_training: True. Epoch 181 / 199, epoch_mF1= 0.98861
+acc: 0.98957 miou: 0.97750 mf1: 0.98861 iou_0: 0.98397 iou_1: 0.97103 F1_0: 0.99192 F1_1: 0.98530 precision_0: 0.99178 precision_1: 0.98556 recall_0: 0.99206 recall_1: 0.98504 
+
+Begin evaluation（val）...
+Is_training: False. [181,199][1,114], imps: 257.40, est: 3.54h, G_loss: 0.03218, running_mf1: 0.97791
+Is_training: False. Epoch 181 / 199, epoch_mF1= 0.97828
+acc: 0.98083 miou: 0.95759 mf1: 0.97828 iou_0: 0.97186 iou_1: 0.94332 F1_0: 0.98573 F1_1: 0.97083 precision_0: 0.99147 precision_1: 0.95948 recall_0: 0.98006 recall_1: 0.98245 
+
+Lastest model updated. Epoch_acc=0.9783, Historical_best_acc=0.9802 (at epoch 178)
+
+lr: 0.0009453
+Is_training: True. [182,199][1,1200], imps: 272.15, est: 3.17h, G_loss: 0.01938, running_mf1: 0.99140
+Is_training: True. [182,199][1001,1200], imps: 278.47, est: 2.96h, G_loss: 0.02569, running_mf1: 0.98835
+Is_training: True. Epoch 182 / 199, epoch_mF1= 0.98880
+acc: 0.98974 miou: 0.97786 mf1: 0.98880 iou_0: 0.98424 iou_1: 0.97149 F1_0: 0.99205 F1_1: 0.98554 precision_0: 0.99192 precision_1: 0.98577 recall_0: 0.99219 recall_1: 0.98530 
+
+Begin evaluation（val）...
+Is_training: False. [182,199][1,114], imps: 264.87, est: 3.26h, G_loss: 0.01962, running_mf1: 0.98083
+Is_training: False. Epoch 182 / 199, epoch_mF1= 0.97230
+acc: 0.97544 miou: 0.94625 mf1: 0.97230 iou_0: 0.96391 iou_1: 0.92860 F1_0: 0.98162 F1_1: 0.96298 precision_0: 0.99209 precision_1: 0.94294 recall_0: 0.97138 recall_1: 0.98389 
+
+Lastest model updated. Epoch_acc=0.9723, Historical_best_acc=0.9802 (at epoch 178)
+
+lr: 0.0008955
+Is_training: True. [183,199][1,1200], imps: 279.20, est: 2.92h, G_loss: 0.02278, running_mf1: 0.98744
+Is_training: True. [183,199][1001,1200], imps: 285.20, est: 2.72h, G_loss: 0.02129, running_mf1: 0.98939
+Is_training: True. Epoch 183 / 199, epoch_mF1= 0.98893
+acc: 0.98986 miou: 0.97811 mf1: 0.98893 iou_0: 0.98441 iou_1: 0.97182 F1_0: 0.99214 F1_1: 0.98571 precision_0: 0.99202 precision_1: 0.98593 recall_0: 0.99227 recall_1: 0.98548 
+
+Begin evaluation（val）...
+Is_training: False. [183,199][1,114], imps: 271.94, est: 3.00h, G_loss: 0.03042, running_mf1: 0.97287
+Is_training: False. Epoch 183 / 199, epoch_mF1= 0.97663
+acc: 0.97932 miou: 0.95444 mf1: 0.97663 iou_0: 0.96957 iou_1: 0.93931 F1_0: 0.98455 F1_1: 0.96871 precision_0: 0.99322 precision_1: 0.95189 recall_0: 0.97604 recall_1: 0.98613 
+
+Lastest model updated. Epoch_acc=0.9766, Historical_best_acc=0.9802 (at epoch 178)
+
+lr: 0.0008458
+Is_training: True. [184,199][1,1200], imps: 285.87, est: 2.69h, G_loss: 0.02530, running_mf1: 0.98951
+Is_training: True. [184,199][1001,1200], imps: 291.57, est: 2.50h, G_loss: 0.01761, running_mf1: 0.99182
+Is_training: True. Epoch 184 / 199, epoch_mF1= 0.98892
+acc: 0.98985 miou: 0.97810 mf1: 0.98892 iou_0: 0.98439 iou_1: 0.97180 F1_0: 0.99214 F1_1: 0.98570 precision_0: 0.99200 precision_1: 0.98594 recall_0: 0.99227 recall_1: 0.98546 
+
+Begin evaluation（val）...
+Is_training: False. [184,199][1,114], imps: 278.64, est: 2.76h, G_loss: 0.02266, running_mf1: 0.99102
+Is_training: False. Epoch 184 / 199, epoch_mF1= 0.97695
+acc: 0.97965 miou: 0.95505 mf1: 0.97695 iou_0: 0.97015 iou_1: 0.93995 F1_0: 0.98485 F1_1: 0.96904 precision_0: 0.99071 precision_1: 0.95747 recall_0: 0.97905 recall_1: 0.98090 
+
+Lastest model updated. Epoch_acc=0.9769, Historical_best_acc=0.9802 (at epoch 178)
+
+lr: 0.0007960
+Is_training: True. [185,199][1,1200], imps: 292.18, est: 2.46h, G_loss: 0.03561, running_mf1: 0.98477
+Is_training: True. [185,199][1001,1200], imps: 297.62, est: 2.28h, G_loss: 0.01225, running_mf1: 0.99439
+Is_training: True. Epoch 185 / 199, epoch_mF1= 0.98911
+acc: 0.99004 miou: 0.97848 mf1: 0.98911 iou_0: 0.98469 iou_1: 0.97228 F1_0: 0.99228 F1_1: 0.98594 precision_0: 0.99213 precision_1: 0.98622 recall_0: 0.99244 recall_1: 0.98567 
+
+Begin evaluation（val）...
+Is_training: False. [185,199][1,114], imps: 285.00, est: 2.53h, G_loss: 0.02494, running_mf1: 0.98311
+Is_training: False. Epoch 185 / 199, epoch_mF1= 0.97994
+acc: 0.98231 miou: 0.96075 mf1: 0.97994 iou_0: 0.97402 iou_1: 0.94748 F1_0: 0.98684 F1_1: 0.97303 precision_0: 0.99172 precision_1: 0.96332 recall_0: 0.98201 recall_1: 0.98294 
+
+Lastest model updated. Epoch_acc=0.9799, Historical_best_acc=0.9802 (at epoch 178)
+
+lr: 0.0007463
+Is_training: True. [186,199][1,1200], imps: 298.19, est: 2.25h, G_loss: 0.02998, running_mf1: 0.98679
+Is_training: True. [186,199][1001,1200], imps: 303.36, est: 2.08h, G_loss: 0.02769, running_mf1: 0.98732
+Is_training: True. Epoch 186 / 199, epoch_mF1= 0.98924
+acc: 0.99015 miou: 0.97872 mf1: 0.98924 iou_0: 0.98484 iou_1: 0.97261 F1_0: 0.99236 F1_1: 0.98611 precision_0: 0.99224 precision_1: 0.98634 recall_0: 0.99249 recall_1: 0.98589 
+
+Begin evaluation（val）...
+Is_training: False. [186,199][1,114], imps: 291.04, est: 2.31h, G_loss: 0.02499, running_mf1: 0.97984
+Is_training: False. Epoch 186 / 199, epoch_mF1= 0.97943
+acc: 0.98184 miou: 0.95978 mf1: 0.97943 iou_0: 0.97331 iou_1: 0.94626 F1_0: 0.98647 F1_1: 0.97239 precision_0: 0.99263 precision_1: 0.96024 recall_0: 0.98040 recall_1: 0.98485 
+
+Lastest model updated. Epoch_acc=0.9794, Historical_best_acc=0.9802 (at epoch 178)
+
+lr: 0.0006965
+Is_training: True. [187,199][1,1200], imps: 303.89, est: 2.05h, G_loss: 0.01996, running_mf1: 0.99110
+Is_training: True. [187,199][1001,1200], imps: 308.83, est: 1.89h, G_loss: 0.02595, running_mf1: 0.98936
+Is_training: True. Epoch 187 / 199, epoch_mF1= 0.98940
+acc: 0.99029 miou: 0.97904 mf1: 0.98940 iou_0: 0.98507 iou_1: 0.97300 F1_0: 0.99248 F1_1: 0.98632 precision_0: 0.99235 precision_1: 0.98656 recall_0: 0.99261 recall_1: 0.98608 
+
+Begin evaluation（val）...
+Is_training: False. [187,199][1,114], imps: 296.78, est: 2.10h, G_loss: 0.03020, running_mf1: 0.97652
+Is_training: False. Epoch 187 / 199, epoch_mF1= 0.97964
+acc: 0.98203 miou: 0.96018 mf1: 0.97964 iou_0: 0.97360 iou_1: 0.94676 F1_0: 0.98662 F1_1: 0.97265 precision_0: 0.99223 precision_1: 0.96154 recall_0: 0.98108 recall_1: 0.98402 
+
+Lastest model updated. Epoch_acc=0.9796, Historical_best_acc=0.9802 (at epoch 178)
+
+lr: 0.0006468
+Is_training: True. [188,199][1,1200], imps: 309.31, est: 1.86h, G_loss: 0.02561, running_mf1: 0.98901
+Is_training: True. [188,199][1001,1200], imps: 314.00, est: 1.71h, G_loss: 0.02425, running_mf1: 0.99049
+Is_training: True. Epoch 188 / 199, epoch_mF1= 0.98945
+acc: 0.99034 miou: 0.97913 mf1: 0.98945 iou_0: 0.98515 iou_1: 0.97311 F1_0: 0.99252 F1_1: 0.98637 precision_0: 0.99239 precision_1: 0.98661 recall_0: 0.99265 recall_1: 0.98613 
+
+Begin evaluation（val）...
+Is_training: False. [188,199][1,114], imps: 302.21, est: 1.91h, G_loss: 0.02669, running_mf1: 0.98636
+Is_training: False. Epoch 188 / 199, epoch_mF1= 0.97979
+acc: 0.98219 miou: 0.96048 mf1: 0.97979 iou_0: 0.97384 iou_1: 0.94711 F1_0: 0.98675 F1_1: 0.97284 precision_0: 0.99157 precision_1: 0.96325 recall_0: 0.98198 recall_1: 0.98263 
+
+Lastest model updated. Epoch_acc=0.9798, Historical_best_acc=0.9802 (at epoch 178)
+
+lr: 0.0005970
+Is_training: True. [189,199][1,1200], imps: 314.43, est: 1.68h, G_loss: 0.02996, running_mf1: 0.98761
+Is_training: True. [189,199][1001,1200], imps: 318.94, est: 1.53h, G_loss: 0.02239, running_mf1: 0.98952
+Is_training: True. Epoch 189 / 199, epoch_mF1= 0.98945
+acc: 0.99033 miou: 0.97913 mf1: 0.98945 iou_0: 0.98513 iou_1: 0.97313 F1_0: 0.99251 F1_1: 0.98638 precision_0: 0.99238 precision_1: 0.98661 recall_0: 0.99263 recall_1: 0.98616 
+
+Begin evaluation（val）...
+Is_training: False. [189,199][1,114], imps: 307.41, est: 1.72h, G_loss: 0.02045, running_mf1: 0.98288
+Is_training: False. Epoch 189 / 199, epoch_mF1= 0.98116
+acc: 0.98340 miou: 0.96309 mf1: 0.98116 iou_0: 0.97562 iou_1: 0.95055 F1_0: 0.98766 F1_1: 0.97465 precision_0: 0.99167 precision_1: 0.96661 recall_0: 0.98368 recall_1: 0.98282 
+
+Lastest model updated. Epoch_acc=0.9812, Historical_best_acc=0.9802 (at epoch 178)
+
+**********Best model updated!
+
+lr: 0.0005473
+Is_training: True. [190,199][1,1200], imps: 319.34, est: 1.50h, G_loss: 0.02609, running_mf1: 0.98917
+Is_training: True. [190,199][1001,1200], imps: 323.65, est: 1.36h, G_loss: 0.02485, running_mf1: 0.98825
+Is_training: True. Epoch 190 / 199, epoch_mF1= 0.98962
+acc: 0.99049 miou: 0.97946 mf1: 0.98962 iou_0: 0.98537 iou_1: 0.97356 F1_0: 0.99263 F1_1: 0.98660 precision_0: 0.99251 precision_1: 0.98682 recall_0: 0.99275 recall_1: 0.98638 
+
+Begin evaluation（val）...
+Is_training: False. [190,199][1,114], imps: 312.37, est: 1.54h, G_loss: 0.01712, running_mf1: 0.98929
+Is_training: False. Epoch 190 / 199, epoch_mF1= 0.97960
+acc: 0.98202 miou: 0.96011 mf1: 0.97960 iou_0: 0.97360 iou_1: 0.94661 F1_0: 0.98662 F1_1: 0.97257 precision_0: 0.99133 precision_1: 0.96320 recall_0: 0.98196 recall_1: 0.98213 
+
+Lastest model updated. Epoch_acc=0.9796, Historical_best_acc=0.9812 (at epoch 189)
+
+lr: 0.0004975
+Is_training: True. [191,199][1,1200], imps: 324.02, est: 1.33h, G_loss: 0.02813, running_mf1: 0.98758
+Is_training: True. [191,199][1001,1200], imps: 328.16, est: 1.19h, G_loss: 0.02411, running_mf1: 0.99002
+Is_training: True. Epoch 191 / 199, epoch_mF1= 0.98972
+acc: 0.99059 miou: 0.97966 mf1: 0.98972 iou_0: 0.98552 iou_1: 0.97381 F1_0: 0.99271 F1_1: 0.98673 precision_0: 0.99258 precision_1: 0.98697 recall_0: 0.99284 recall_1: 0.98649 
+
+Begin evaluation（val）...
+Is_training: False. [191,199][1,114], imps: 317.12, est: 1.36h, G_loss: 0.02576, running_mf1: 0.98017
+Is_training: False. Epoch 191 / 199, epoch_mF1= 0.97827
+acc: 0.98080 miou: 0.95756 mf1: 0.97827 iou_0: 0.97179 iou_1: 0.94334 F1_0: 0.98569 F1_1: 0.97084 precision_0: 0.99241 precision_1: 0.95764 recall_0: 0.97906 recall_1: 0.98442 
+
+Lastest model updated. Epoch_acc=0.9783, Historical_best_acc=0.9812 (at epoch 189)
+
+lr: 0.0004478
+Is_training: True. [192,199][1,1200], imps: 328.50, est: 1.17h, G_loss: 0.01963, running_mf1: 0.99184
+Is_training: True. [192,199][1001,1200], imps: 332.47, est: 1.03h, G_loss: 0.02702, running_mf1: 0.98815
+Is_training: True. Epoch 192 / 199, epoch_mF1= 0.98891
+acc: 0.98985 miou: 0.97808 mf1: 0.98891 iou_0: 0.98439 iou_1: 0.97178 F1_0: 0.99213 F1_1: 0.98569 precision_0: 0.99197 precision_1: 0.98598 recall_0: 0.99229 recall_1: 0.98540 
+
+Begin evaluation（val）...
+Is_training: False. [192,199][1,114], imps: 321.65, est: 1.19h, G_loss: 0.03533, running_mf1: 0.97254
+Is_training: False. Epoch 192 / 199, epoch_mF1= 0.97859
+acc: 0.98109 miou: 0.95817 mf1: 0.97859 iou_0: 0.97220 iou_1: 0.94414 F1_0: 0.98590 F1_1: 0.97127 precision_0: 0.99255 precision_1: 0.95820 recall_0: 0.97935 recall_1: 0.98470 
+
+Lastest model updated. Epoch_acc=0.9786, Historical_best_acc=0.9812 (at epoch 189)
+
+lr: 0.0003980
+Is_training: True. [193,199][1,1200], imps: 332.78, est: 1.01h, G_loss: 0.03083, running_mf1: 0.98799
+Is_training: True. [193,199][1001,1200], imps: 336.59, est: 0.88h, G_loss: 0.02704, running_mf1: 0.98810
+Is_training: True. Epoch 193 / 199, epoch_mF1= 0.98969
+acc: 0.99056 miou: 0.97962 mf1: 0.98969 iou_0: 0.98547 iou_1: 0.97376 F1_0: 0.99268 F1_1: 0.98671 precision_0: 0.99254 precision_1: 0.98697 recall_0: 0.99283 recall_1: 0.98644 
+
+Begin evaluation（val）...
+Is_training: False. [193,199][1,114], imps: 325.99, est: 1.03h, G_loss: 0.02246, running_mf1: 0.97276
+Is_training: False. Epoch 193 / 199, epoch_mF1= 0.97868
+acc: 0.98116 miou: 0.95835 mf1: 0.97868 iou_0: 0.97229 iou_1: 0.94441 F1_0: 0.98595 F1_1: 0.97141 precision_0: 0.99314 precision_1: 0.95732 recall_0: 0.97887 recall_1: 0.98593 
+
+Lastest model updated. Epoch_acc=0.9787, Historical_best_acc=0.9812 (at epoch 189)
+
+lr: 0.0003483
+Is_training: True. [194,199][1,1200], imps: 336.87, est: 0.85h, G_loss: 0.02827, running_mf1: 0.98626
+Is_training: True. [194,199][1001,1200], imps: 340.54, est: 0.73h, G_loss: 0.01270, running_mf1: 0.99444
+Is_training: True. Epoch 194 / 199, epoch_mF1= 0.98989
+acc: 0.99074 miou: 0.97999 mf1: 0.98989 iou_0: 0.98574 iou_1: 0.97424 F1_0: 0.99282 F1_1: 0.98695 precision_0: 0.99268 precision_1: 0.98721 recall_0: 0.99296 recall_1: 0.98669 
+
+Begin evaluation（val）...
+Is_training: False. [194,199][1,114], imps: 330.15, est: 0.87h, G_loss: 0.01942, running_mf1: 0.97691
+Is_training: False. Epoch 194 / 199, epoch_mF1= 0.97968
+acc: 0.98206 miou: 0.96026 mf1: 0.97968 iou_0: 0.97363 iou_1: 0.94689 F1_0: 0.98664 F1_1: 0.97272 precision_0: 0.99270 precision_1: 0.96075 recall_0: 0.98066 recall_1: 0.98499 
+
+Lastest model updated. Epoch_acc=0.9797, Historical_best_acc=0.9812 (at epoch 189)
+
+lr: 0.0002985
+Is_training: True. [195,199][1,1200], imps: 340.80, est: 0.70h, G_loss: 0.02652, running_mf1: 0.98857
+Is_training: True. [195,199][1001,1200], imps: 344.32, est: 0.58h, G_loss: 0.02993, running_mf1: 0.98763
+Is_training: True. Epoch 195 / 199, epoch_mF1= 0.98996
+acc: 0.99080 miou: 0.98013 mf1: 0.98996 iou_0: 0.98584 iou_1: 0.97441 F1_0: 0.99287 F1_1: 0.98704 precision_0: 0.99275 precision_1: 0.98727 recall_0: 0.99300 recall_1: 0.98681 
+
+Begin evaluation（val）...
+Is_training: False. [195,199][1,114], imps: 334.13, est: 0.72h, G_loss: 0.02296, running_mf1: 0.98728
+Is_training: False. Epoch 195 / 199, epoch_mF1= 0.98038
+acc: 0.98269 miou: 0.96160 mf1: 0.98038 iou_0: 0.97454 iou_1: 0.94866 F1_0: 0.98711 F1_1: 0.97365 precision_0: 0.99289 precision_1: 0.96220 recall_0: 0.98139 recall_1: 0.98539 
+
+Lastest model updated. Epoch_acc=0.9804, Historical_best_acc=0.9812 (at epoch 189)
+
+lr: 0.0002488
+Is_training: True. [196,199][1,1200], imps: 344.57, est: 0.56h, G_loss: 0.02074, running_mf1: 0.99062
+Is_training: True. [196,199][1001,1200], imps: 347.96, est: 0.44h, G_loss: 0.01561, running_mf1: 0.99084
+Is_training: True. Epoch 196 / 199, epoch_mF1= 0.99002
+acc: 0.99087 miou: 0.98026 mf1: 0.99002 iou_0: 0.98595 iou_1: 0.97456 F1_0: 0.99293 F1_1: 0.98712 precision_0: 0.99278 precision_1: 0.98738 recall_0: 0.99307 recall_1: 0.98685 
+
+Begin evaluation（val）...
+Is_training: False. [196,199][1,114], imps: 337.97, est: 0.57h, G_loss: 0.01773, running_mf1: 0.97908
+Is_training: False. Epoch 196 / 199, epoch_mF1= 0.98026
+acc: 0.98259 miou: 0.96137 mf1: 0.98026 iou_0: 0.97442 iou_1: 0.94833 F1_0: 0.98704 F1_1: 0.97348 precision_0: 0.99233 precision_1: 0.96298 recall_0: 0.98181 recall_1: 0.98421 
+
+Lastest model updated. Epoch_acc=0.9803, Historical_best_acc=0.9812 (at epoch 189)
+
+lr: 0.0001990
+Is_training: True. [197,199][1,1200], imps: 348.18, est: 0.41h, G_loss: 0.02664, running_mf1: 0.98851
+Is_training: True. [197,199][1001,1200], imps: 351.45, est: 0.30h, G_loss: 0.01864, running_mf1: 0.99108
+Is_training: True. Epoch 197 / 199, epoch_mF1= 0.99012
+acc: 0.99095 miou: 0.98045 mf1: 0.99012 iou_0: 0.98608 iou_1: 0.97481 F1_0: 0.99299 F1_1: 0.98725 precision_0: 0.99284 precision_1: 0.98751 recall_0: 0.99314 recall_1: 0.98698 
+
+Begin evaluation（val）...
+Is_training: False. [197,199][1,114], imps: 341.64, est: 0.42h, G_loss: 0.01801, running_mf1: 0.97025
+Is_training: False. Epoch 197 / 199, epoch_mF1= 0.97985
+acc: 0.98222 miou: 0.96059 mf1: 0.97985 iou_0: 0.97386 iou_1: 0.94732 F1_0: 0.98676 F1_1: 0.97295 precision_0: 0.99262 precision_1: 0.96135 recall_0: 0.98097 recall_1: 0.98483 
+
+Lastest model updated. Epoch_acc=0.9799, Historical_best_acc=0.9812 (at epoch 189)
+
+lr: 0.0001493
+Is_training: True. [198,199][1,1200], imps: 351.66, est: 0.27h, G_loss: 0.01798, running_mf1: 0.99224
+Is_training: True. [198,199][1001,1200], imps: 354.81, est: 0.16h, G_loss: 0.01524, running_mf1: 0.99349
+Is_training: True. Epoch 198 / 199, epoch_mF1= 0.99017
+acc: 0.99100 miou: 0.98055 mf1: 0.99017 iou_0: 0.98614 iou_1: 0.97495 F1_0: 0.99302 F1_1: 0.98732 precision_0: 0.99289 precision_1: 0.98756 recall_0: 0.99316 recall_1: 0.98708 
+
+Begin evaluation（val）...
+Is_training: False. [198,199][1,114], imps: 345.18, est: 0.28h, G_loss: 0.02633, running_mf1: 0.98393
+Is_training: False. Epoch 198 / 199, epoch_mF1= 0.97893
+acc: 0.98139 miou: 0.95884 mf1: 0.97893 iou_0: 0.97264 iou_1: 0.94503 F1_0: 0.98613 F1_1: 0.97174 precision_0: 0.99277 precision_1: 0.95867 recall_0: 0.97958 recall_1: 0.98516 
+
+Lastest model updated. Epoch_acc=0.9789, Historical_best_acc=0.9812 (at epoch 189)
+
+lr: 0.0000995
+Is_training: True. [199,199][1,1200], imps: 355.00, est: 0.13h, G_loss: 0.02210, running_mf1: 0.98968
+Is_training: True. [199,199][1001,1200], imps: 358.05, est: 0.02h, G_loss: 0.02787, running_mf1: 0.98772
+Is_training: True. Epoch 199 / 199, epoch_mF1= 0.99030
+acc: 0.99112 miou: 0.98079 mf1: 0.99030 iou_0: 0.98633 iou_1: 0.97526 F1_0: 0.99312 F1_1: 0.98747 precision_0: 0.99299 precision_1: 0.98771 recall_0: 0.99325 recall_1: 0.98724 
+
+Begin evaluation（val）...
+Is_training: False. [199,199][1,114], imps: 348.58, est: 0.14h, G_loss: 0.02878, running_mf1: 0.97868
+Is_training: False. Epoch 199 / 199, epoch_mF1= 0.97807
+acc: 0.98061 miou: 0.95719 mf1: 0.97807 iou_0: 0.97147 iou_1: 0.94291 F1_0: 0.98553 F1_1: 0.97062 precision_0: 0.99338 precision_1: 0.95528 recall_0: 0.97780 recall_1: 0.98645 
+
+Lastest model updated. Epoch_acc=0.9781, Historical_best_acc=0.9812 (at epoch 189)
+
+================ (Thu Feb 26 06:24:51 2026) ================
+gpu_ids: [0] project_name: DSIFN_CE_Run checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: DSIFN batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: ce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\DSIFN_CE_Run vis_dir: vis\DSIFN_CE_Run loading last checkpoint...
+Epoch_to_start = 200, Historical_best_acc = 0.9812 (at epoch 189)
+

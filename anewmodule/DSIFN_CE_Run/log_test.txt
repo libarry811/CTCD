@@ -1,0 +1,16 @@
+================ (Thu Feb 26 00:39:02 2026) ================
+gpu_ids: [0] project_name: DSIFN_CE_Run checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: DSIFN batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: ce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\DSIFN_CE_Run vis_dir: vis\DSIFN_CE_Run loading last checkpoint...
+Eval Historical_best_acc = 0.9812 (at epoch 189)
+
+Begin evaluation...
+Is_training: False. [1,24],  running_mf1: 0.78038
+acc: 0.81399 miou: 0.59884 mf1: 0.73168 iou_0: 0.78618 iou_1: 0.41149 F1_0: 0.88029 F1_1: 0.58306 precision_0: 0.94493 precision_1: 0.47088 recall_0: 0.82394 recall_1: 0.76541 
+
+================ (Thu Feb 26 06:24:51 2026) ================
+gpu_ids: [0] project_name: DSIFN_CE_Run checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: DSIFN batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: ce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\DSIFN_CE_Run vis_dir: vis\DSIFN_CE_Run loading last checkpoint...
+Eval Historical_best_acc = 0.9812 (at epoch 189)
+
+Begin evaluation...
+Is_training: False. [1,24],  running_mf1: 0.78038
+acc: 0.81399 miou: 0.59884 mf1: 0.73168 iou_0: 0.78618 iou_1: 0.41149 F1_0: 0.88029 F1_1: 0.58306 precision_0: 0.94493 precision_1: 0.47088 recall_0: 0.82394 recall_1: 0.76541 
+

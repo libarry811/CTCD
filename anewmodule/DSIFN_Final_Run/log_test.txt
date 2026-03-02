@@ -1,0 +1,8 @@
+================ (Tue Feb 17 04:48:18 2026) ================
+gpu_ids: [0] project_name: DSIFN_Final_Run checkpoint_root: anewmodule num_workers: 2 dataset: CDDataset data_name: DSIFN batch_size: 12 split: train split_val: val img_size: 256 n_class: 2 net_G: transunet loss: bce optimizer: sgd lr: 0.01 max_epochs: 200 lr_policy: linear lr_decay_iters: 100 checkpoint_dir: anewmodule\DSIFN_Final_Run vis_dir: vis\DSIFN_Final_Run loading last checkpoint...
+Eval Historical_best_acc = 0.9791 (at epoch 198)
+
+Begin evaluation...
+Is_training: False. [1,24],  running_mf1: 0.78207
+acc: 0.84544 miou: 0.63442 mf1: 0.75971 iou_0: 0.82355 iou_1: 0.44528 F1_0: 0.90324 F1_1: 0.61619 precision_0: 0.94023 precision_1: 0.53301 recall_0: 0.86905 recall_1: 0.73013 
+
